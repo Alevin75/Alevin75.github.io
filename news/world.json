@@ -1,182 +1,182 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-11-29T00:17:29.486712+00:00",
+ "updated": "2026-11-29T08:27:31.742728+00:00",
  "count": 25,
  "items": [
   {
-   "id": "rossiyanam-dali-sovet-na-sluchay-vzloma-ih-gosuslug",
-   "title": "Россиянам дали совет на случай взлома «Госуслуг»",
-   "link": "https://lenta.ru/news/2026/11/29/rossiyanam-dali-sovet-na-sluchay-vzloma-ih-gosuslug/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-29T00:12:50+00:00"
+   "id": "bruklin-obygral-sharlott-v-matche-nba",
+   "title": "«Бруклин» обыграл «Шарлотт» в матче НБА",
+   "link": "https://lenta.ru/news/2026/11/29/bruklin-obygral-sharlott-v-matche-nba/",
+   "category": "Спорт",
+   "date": "2026-11-29T08:26:00+00:00"
   },
   {
-   "id": "v-mintranse-raskryli-plany-po-borbe-s-aviadeboshirami",
-   "title": "В Минтрансе раскрыли планы по борьбе с авиадебоширами",
-   "link": "https://lenta.ru/news/2026/11/29/v-mintranse-raskryli-plany-po-borbe-s-aviadeboshirami/",
+   "id": "kolorado-obygral-san-hose-v-matche-regulyarnogo-chempionata-nhl",
+   "title": "«Колорадо» обыграл «Сан-Хосе» в матче регулярного чемпионата НХЛ",
+   "link": "https://lenta.ru/news/2026/11/29/kolorado-obygral-san-hose-v-matche-regulyarnogo-chempionata-nhl/",
+   "category": "Спорт",
+   "date": "2026-11-29T08:23:00+00:00"
+  },
+  {
+   "id": "vashington-uizards-uvolil-glavnogo-trenera-brayana-kifa",
+   "title": "«Вашингтон Уизардс» уволил главного тренера Брайана Кифа",
+   "link": "https://lenta.ru/news/2026/11/29/vashington-uizards-uvolil-glavnogo-trenera-brayana-kifa/",
+   "category": "Спорт",
+   "date": "2026-11-29T08:18:00+00:00"
+  },
+  {
+   "id": "kabayel-nokautiroval-hisu-i-zaschitil-titul-wbc",
+   "title": "Кабайел нокаутировал Хису и защитил титул WBC",
+   "link": "https://lenta.ru/news/2026/11/29/kabayel-nokautiroval-hisu-i-zaschitil-titul-wbc/",
+   "category": "Спорт",
+   "date": "2026-11-29T08:14:00+00:00"
+  },
+  {
+   "id": "michkov-propustil-vtoroy-match-flayerz-podryad",
+   "title": "Мичков пропустил второй матч «Флайерз» подряд",
+   "link": "https://lenta.ru/news/2026/11/29/michkov-propustil-vtoroy-match-flayerz-podryad/",
+   "category": "Спорт",
+   "date": "2026-11-29T08:11:00+00:00"
+  },
+  {
+   "id": "vasilevskiy-pomog-tampe-obygrat-floridu",
+   "title": "Василевский помог «Тампе» обыграть «Флориду»",
+   "link": "https://lenta.ru/news/2026/11/29/vasilevskiy-pomog-tampe-obygrat-floridu/",
+   "category": "Спорт",
+   "date": "2026-11-29T08:10:00+00:00"
+  },
+  {
+   "id": "hyuston-razgromil-filadelfiyu-v-matche-nba",
+   "title": "«Хьюстон» разгромил «Филадельфию» в матче НБА",
+   "link": "https://lenta.ru/news/2026/11/29/hyuston-razgromil-filadelfiyu-v-matche-nba/",
+   "category": "Спорт",
+   "date": "2026-11-29T08:08:55+00:00"
+  },
+  {
+   "id": "konnelli-pobil-klubnyy-rekord-dorofeeva-v-nhl",
+   "title": "Коннелли побил клубный рекорд Дорофеева в НХЛ",
+   "link": "https://lenta.ru/news/2026/11/29/konnelli-pobil-klubnyy-rekord-dorofeeva-v-nhl/",
+   "category": "Спорт",
+   "date": "2026-11-29T08:02:00+00:00"
+  },
+  {
+   "id": "mourinyu-raskritikoval-sudyu-posle-udaleniya-bellingema",
+   "title": "Моуринью раскритиковал судью после удаления Беллингема",
+   "link": "https://lenta.ru/news/2026/11/29/mourinyu-raskritikoval-sudyu-posle-udaleniya-bellingema/",
+   "category": "Спорт",
+   "date": "2026-11-29T08:01:00+00:00"
+  },
+  {
+   "id": "rossiyanin-pobedil-travmirovavshego-ego-amerikantsa-v-drake-v-matche-nhl",
+   "title": "Россиянин победил травмировавшего его американца в драке в матче НХЛ",
+   "link": "https://lenta.ru/news/2026/11/29/rossiyanin-pobedil-travmirovavshego-ego-amerikantsa-v-drake-v-matche-nhl/",
+   "category": "Спорт",
+   "date": "2026-11-29T08:01:00+00:00"
+  },
+  {
+   "id": "avtora-hita-meduza-otkazalis-vozvraschat-na-stsenu-dazhe-za-dvoynoy-gonorar",
+   "title": "Автора хита «Медуза» отказались возвращать на сцену даже за двойной гонорар",
+   "link": "https://lenta.ru/news/2026/11/29/avtora-hita-meduza-otkazalis-vozvraschat-na-stsenu-dazhe-za-dvoynoy-gonorar/",
+   "category": "Культура",
+   "date": "2026-11-29T07:59:00+00:00"
+  },
+  {
+   "id": "molniya-udarila-v-rossiyskiy-samolet-vo-vremya-posadki",
+   "title": "Молния ударила в российский самолет во время посадки",
+   "link": "https://lenta.ru/news/2026/11/29/molniya-udarila-v-rossiyskiy-samolet-vo-vremya-posadki/",
    "category": "Путешествия",
-   "date": "2026-11-29T00:06:00+00:00"
+   "date": "2026-11-29T07:35:00+00:00"
   },
   {
-   "id": "solist-tri-dnya-dozhdya-v-ocherednoy-raz-popal-v-reabilitatsionnyy-tsentr",
-   "title": "Солист «Три дня дождя» в очередной раз попал в реабилитационный центр",
-   "link": "https://lenta.ru/news/2026/11/29/solist-tri-dnya-dozhdya-v-ocherednoy-raz-popal-v-reabilitatsionnyy-tsentr/",
-   "category": "Культура",
-   "date": "2026-11-28T22:34:38+00:00"
-  },
-  {
-   "id": "v-fifa-zahoteli-uprazdnit-premiyu-mira-iz-za-svyazi-s-trampom",
-   "title": "В ФИФА захотели упразднить Премию мира из-за связи с Трампом",
-   "link": "https://lenta.ru/news/2026/11/29/v-fifa-zahoteli-uprazdnit-premiyu-mira-iz-za-svyazi-s-trampom/",
-   "category": "Спорт",
-   "date": "2026-11-28T22:14:02+00:00"
-  },
-  {
-   "id": "predlozhennye-soedinennymi-shtatami-garantii-bezopasnosti-dlya-ukrainy-sochli-bespoleznymi",
-   "title": "Предложенные Соединенными Штатами гарантии безопасности для Украины сочли бесполезными",
-   "link": "https://lenta.ru/news/2026/11/29/predlozhennye-soedinennymi-shtatami-garantii-bezopasnosti-dlya-ukrainy-sochli-bespoleznymi/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-28T21:56:28+00:00"
-  },
-  {
-   "id": "dzhigurda-rasskazal-o-pohudenii-pochti-na-20-kilogrammov-posle-infarkta",
-   "title": "Джигурда рассказал о похудении почти на 20 килограммов после инфаркта",
-   "link": "https://lenta.ru/news/2026/11/29/dzhigurda-rasskazal-o-pohudenii-pochti-na-20-kilogrammov-posle-infarkta/",
-   "category": "Культура",
-   "date": "2026-11-28T21:35:23+00:00"
-  },
-  {
-   "id": "passazhir-povredil-oborudovanie-aeroporta-sheremetievo-i-propustil-reys",
-   "title": "Пассажир повредил оборудование аэропорта Шереметьево и пропустил рейс",
-   "link": "https://lenta.ru/news/2026/11/29/passazhir-povredil-oborudovanie-aeroporta-sheremetievo-i-propustil-reys/",
+   "id": "rossiyanka-perechislila-pyat-pereotsenennyh-blyud-turtsii",
+   "title": "Россиянка перечислила пять переоцененных блюд Турции",
+   "link": "https://lenta.ru/news/2026/11/29/rossiyanka-perechislila-pyat-pereotsenennyh-blyud-turtsii/",
    "category": "Путешествия",
-   "date": "2026-11-28T21:34:00+00:00"
+   "date": "2026-11-29T07:31:00+00:00"
   },
   {
-   "id": "raskryty-novye-podrobnosti-draki-dvalishvili-s-bratom-nurmagomedova",
-   "title": "Раскрыты новые подробности драки Двалишвили с братом Нурмагомедова",
-   "link": "https://lenta.ru/news/2026/11/29/raskryty-novye-podrobnosti-draki-dvalishvili-s-bratom-nurmagomedova/",
+   "id": "kanadu-lishili-dvuh-turnirov-iz-za-nedopuska-rossiyskih-sportsmenov",
+   "title": "Канаду лишили двух турниров из-за недопуска российских спортсменов",
+   "link": "https://lenta.ru/news/2026/11/29/kanadu-lishili-dvuh-turnirov-iz-za-nedopuska-rossiyskih-sportsmenov/",
    "category": "Спорт",
-   "date": "2026-11-28T21:11:24+00:00"
+   "date": "2026-11-29T07:24:05+00:00"
   },
   {
-   "id": "long-fabric-details",
-   "title": "Мем про «fabric и details» стал классикой рунета. Как сейчас живет его героиня?",
-   "link": "https://lenta.ru/news/2026/11/29/long-fabric-details/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-28T21:02:21+00:00"
-  },
-  {
-   "id": "durov-odolel-makrona-v-videoigre",
-   "title": "Дуров одолел Макрона в видеоигре",
-   "link": "https://lenta.ru/news/2026/11/28/durov-odolel-makrona-v-videoigre/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-28T20:57:00+00:00"
-  },
-  {
-   "id": "v-slovenii-hakery-atakovali-morozilnik-s-kolbasoy",
-   "title": "В Словении хакеры атаковали морозильник с колбасой",
-   "link": "https://lenta.ru/news/2026/11/28/v-slovenii-hakery-atakovali-morozilnik-s-kolbasoy/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-28T20:21:00+00:00"
-  },
-  {
-   "id": "opublikovana-motivirovochnaya-chast-resheniya-o-dopuske-rossiyskih-hokkeistov-na-turniry",
-   "title": "Опубликована мотивировочная часть решения о допуске российских хоккеистов на турниры",
-   "link": "https://lenta.ru/news/2026/11/28/opublikovana-motivirovochnaya-chast-resheniya-o-dopuske-rossiyskih-hokkeistov-na-turniry/",
-   "category": "Спорт",
-   "date": "2026-11-28T20:21:00+00:00"
-  },
-  {
-   "id": "otsenena-veroyatnost-ronaldu-zabit-gol-na-chempionate-mira-2030-goda",
-   "title": "Оценена вероятность Роналду забить гол на чемпионате мира 2030 года",
-   "link": "https://lenta.ru/news/2026/11/28/otsenena-veroyatnost-ronaldu-zabit-gol-na-chempionate-mira-2030-goda/",
-   "category": "Спорт",
-   "date": "2026-11-28T19:56:00+00:00"
-  },
-  {
-   "id": "manchester-yunayted-proigral-brentfordu-doma",
-   "title": "«Манчестер Юнайтед» проиграл «Брентфорду» дома",
-   "link": "https://lenta.ru/news/2026/11/28/manchester-yunayted-proigral-brentfordu-doma/",
-   "category": "Спорт",
-   "date": "2026-11-28T19:52:00+00:00"
-  },
-  {
-   "id": "rossiyanin-postavil-na-matchi-ligi-chempionov-i-vyigral-bolee-3-2-milliona-rubley",
-   "title": "Россиянин поставил на матчи Лиги чемпионов и выиграл более 3,2 миллиона рублей",
-   "link": "https://lenta.ru/news/2026/11/28/rossiyanin-postavil-na-matchi-ligi-chempionov-i-vyigral-bolee-3-2-milliona-rubley/",
-   "category": "Спорт",
-   "date": "2026-11-28T18:59:25+00:00"
-  },
-  {
-   "id": "zhurova-zayavila-o-beshenstve-inostrannyh-lyzhnikov-iz-za-rossiyan",
-   "title": "Журова заявила о бешенстве иностранных лыжников из-за россиян",
-   "link": "https://lenta.ru/news/2026/11/28/zhurova-zayavila-o-beshenstve-inostrannyh-lyzhnikov-iz-za-rossiyan/",
-   "category": "Спорт",
-   "date": "2026-11-28T17:51:00+00:00"
-  },
-  {
-   "id": "rossiyanam-rasskazali-o-rabote-i-registratsii-telefona-v-imei-baze",
-   "title": "Россиянам рассказали о работе и регистрации телефона в IMEI-базе",
-   "link": "https://lenta.ru/news/2026/11/28/rossiyanam-rasskazali-o-rabote-i-registratsii-telefona-v-imei-baze/",
-   "category": "Наука и техника",
-   "date": "2026-11-28T16:56:00+00:00"
-  },
-  {
-   "id": "poyavilis-podrobnosti-massovoy-draki-vo-vremya-futbolnogo-matcha-v-rossii",
-   "title": "Появились подробности массовой драки во время футбольного матча в России",
-   "link": "https://lenta.ru/news/2026/11/28/poyavilis-podrobnosti-massovoy-draki-vo-vremya-futbolnogo-matcha-v-rossii/",
-   "category": "Спорт",
-   "date": "2026-11-28T16:48:00+00:00"
-  },
-  {
-   "id": "kashtanov-otsenil-massovuyu-draku-fanatov-na-matche-torpedo",
-   "title": "Каштанов оценил массовую драку фанатов на матче «Торпедо»",
-   "link": "https://lenta.ru/news/2026/11/28/kashtanov-otsenil-massovuyu-draku-fanatov-na-matche-torpedo/",
-   "category": "Спорт",
-   "date": "2026-11-28T16:42:00+00:00"
-  },
-  {
-   "id": "vladeltsam-smartfonov-nazvali-ugrozhayuschuyu-lichnoy-informatsii-privychku",
-   "title": "Владельцам смартфонов назвали угрожающую личной информации привычку",
-   "link": "https://lenta.ru/news/2026/11/28/vladeltsam-smartfonov-nazvali-ugrozhayuschuyu-lichnoy-informatsii-privychku/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-28T16:25:00+00:00"
-  },
-  {
-   "id": "shvetsiya-vyigrala-supermikst-na-pervom-etape-kubka-mira",
-   "title": "Швеция выиграла супермикст на первом этапе Кубка мира",
-   "link": "https://lenta.ru/news/2026/11/28/shvetsiya-vyigrala-supermikst-na-pervom-etape-kubka-mira/",
-   "category": "Спорт",
-   "date": "2026-11-28T16:09:00+00:00"
-  },
-  {
-   "id": "trusova-edinstvennoy-iz-rossiyan-otobralas-v-final-gran-pri",
-   "title": "Трусова единственной из россиян отобралась в финал Гран-при",
-   "link": "https://lenta.ru/news/2026/11/28/trusova-edinstvennoy-iz-rossiyan-otobralas-v-final-gran-pri/",
-   "category": "Спорт",
-   "date": "2026-11-28T15:33:00+00:00"
-  },
-  {
-   "id": "zenit-razgromil-tsska-v-matche-rpl",
-   "title": "«Зенит» разгромил ЦСКА в матче РПЛ",
-   "link": "https://lenta.ru/news/2026/11/28/zenit-razgromil-tsska-v-matche-rpl/",
-   "category": "Спорт",
-   "date": "2026-11-28T15:26:00+00:00"
-  },
-  {
-   "id": "iz-knigi-o-mire-garri-pottera-uberut-predislovie-rouling",
-   "title": "Из книги о мире Гарри Поттера уберут предисловие Роулинг",
-   "link": "https://lenta.ru/news/2026/11/28/iz-knigi-o-mire-garri-pottera-uberut-predislovie-rouling/",
+   "id": "shaman-zayavil-o-zakaznom-haraktere-skandala-vokrug-ego-kontserta-v-kremle",
+   "title": "SHAMAN заявил о заказном характере скандала вокруг его концерта в Кремле",
+   "link": "https://lenta.ru/news/2026/11/29/shaman-zayavil-o-zakaznom-haraktere-skandala-vokrug-ego-kontserta-v-kremle/",
    "category": "Культура",
-   "date": "2026-11-28T14:49:00+00:00"
+   "date": "2026-11-29T07:12:00+00:00"
   },
   {
-   "id": "sin-chzhi-a-vyigrala-etap-gran-pri-isu-v-tokio",
-   "title": "Син Чжи А выиграла этап Гран-при ISU в Токио",
-   "link": "https://lenta.ru/news/2026/11/28/sin-chzhi-a-vyigrala-etap-gran-pri-isu-v-tokio/",
+   "id": "nazvany-poleznye-dlya-upotrebleniya-v-pischu-s-kozhuroy-tri-ovoscha",
+   "title": "Названы полезные для употребления в пищу с кожурой три овоща",
+   "link": "https://lenta.ru/news/2026/11/29/nazvany-poleznye-dlya-upotrebleniya-v-pischu-s-kozhuroy-tri-ovoscha/",
+   "category": "Забота о себе",
+   "date": "2026-11-29T07:04:00+00:00"
+  },
+  {
+   "id": "simabukuro-i-han-vyigrali-otbor-na-australian-open",
+   "title": "Симабукуро и Хань выиграли отбор на Australian Open",
+   "link": "https://lenta.ru/news/2026/11/29/simabukuro-i-han-vyigrali-otbor-na-australian-open/",
    "category": "Спорт",
-   "date": "2026-11-28T14:48:00+00:00"
+   "date": "2026-11-29T07:01:00+00:00"
+  },
+  {
+   "id": "gukesh-i-sindarov-sygrali-vnichyu-chetvertuyu-partiyu-podryad",
+   "title": "Гукеш и Синдаров сыграли вничью четвертую партию подряд",
+   "link": "https://lenta.ru/news/2026/11/29/gukesh-i-sindarov-sygrali-vnichyu-chetvertuyu-partiyu-podryad/",
+   "category": "Спорт",
+   "date": "2026-11-29T06:50:00+00:00"
+  },
+  {
+   "id": "rassell-vyigral-kvalifikatsiyu-gran-pri-katara",
+   "title": "Расселл выиграл квалификацию Гран-при Катара",
+   "link": "https://lenta.ru/news/2026/11/29/rassell-vyigral-kvalifikatsiyu-gran-pri-katara/",
+   "category": "Спорт",
+   "date": "2026-11-29T06:47:56+00:00"
+  },
+  {
+   "id": "palmeyras-obygral-estudiantes-v-finale-libertadores",
+   "title": "«Палмейрас» обыграл «Эстудиантес» в финале Либертадорес",
+   "link": "https://lenta.ru/news/2026/11/29/palmeyras-obygral-estudiantes-v-finale-libertadores/",
+   "category": "Спорт",
+   "date": "2026-11-29T06:45:00+00:00"
+  },
+  {
+   "id": "gandbolistki-sbornoy-rossii-vyshli-v-final-kubka-natsiy",
+   "title": "Гандболистки сборной России вышли в финал Кубка наций",
+   "link": "https://lenta.ru/news/2026/11/29/gandbolistki-sbornoy-rossii-vyshli-v-final-kubka-natsiy/",
+   "category": "Спорт",
+   "date": "2026-11-29T06:43:00+00:00"
+  },
+  {
+   "id": "v-ssha-dopustili-uchastie-gollivudskogo-aktera-v-prezidentskih-vyborah",
+   "title": "В США допустили участие голливудского актера в президентских выборах",
+   "link": "https://lenta.ru/news/2026/11/29/v-ssha-dopustili-uchastie-gollivudskogo-aktera-v-prezidentskih-vyborah/",
+   "category": "Культура",
+   "date": "2026-11-29T06:40:48+00:00"
+  },
+  {
+   "id": "nitstsa-razgromila-trua-v-matche-ligi-1",
+   "title": "«Ницца» разгромила «Труа» в матче Лиги 1",
+   "link": "https://lenta.ru/news/2026/11/29/nitstsa-razgromila-trua-v-matche-ligi-1/",
+   "category": "Спорт",
+   "date": "2026-11-29T06:40:00+00:00"
+  },
+  {
+   "id": "atletik-bilbao-vyrval-pobedu-u-malagi-v-matche-chempionata-ispanii",
+   "title": "«Атлетик Бильбао» вырвал победу у «Малаги» в матче чемпионата Испании",
+   "link": "https://lenta.ru/news/2026/11/29/atletik-bilbao-vyrval-pobedu-u-malagi-v-matche-chempionata-ispanii/",
+   "category": "Спорт",
+   "date": "2026-11-29T06:37:00+00:00"
+  },
+  {
+   "id": "artemiy-lebedev-nazval-maksimalno-vostrebovannuyu-v-buduschem-spetsialnost",
+   "title": "Артемий Лебедев назвал максимально востребованную в будущем специальность",
+   "link": "https://lenta.ru/news/2026/11/29/artemiy-lebedev-nazval-maksimalno-vostrebovannuyu-v-buduschem-spetsialnost/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-29T06:35:32+00:00"
   }
  ]
 }
