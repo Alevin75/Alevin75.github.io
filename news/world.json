@@ -1,14 +1,147 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-11-29T17:31:30.393285+00:00",
+ "updated": "2026-11-29T23:50:31.412981+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "tv-buy",
+   "title": "Назван неочевидный совет при покупке телевизора",
+   "link": "https://lenta.ru/news/2026/11/30/tv-buy/",
+   "category": "Наука и техника",
+   "date": "2026-11-29T23:32:47+00:00"
+  },
+  {
+   "id": "shared-a-pic",
+   "title": "Мужчина случайно отправил не то фото в семейный чат и заставил жену сгореть от стыда",
+   "link": "https://lenta.ru/news/2026/11/30/shared-a-pic/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-29T23:32:25+00:00"
+  },
+  {
+   "id": "moshenniki-nachali-rassylat-poddelnye-soobscheniya-ot-imeni-shkol-i-detsadov",
+   "title": "Мошенники начали рассылать поддельные сообщения от имени школ и детсадов",
+   "link": "https://lenta.ru/news/2026/11/30/moshenniki-nachali-rassylat-poddelnye-soobscheniya-ot-imeni-shkol-i-detsadov/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-29T23:29:01+00:00"
+  },
+  {
+   "id": "v-rossii-zadumalis-o-sozdanii-chernogo-spiska-huliganov",
+   "title": "В России задумались о создании «черного списка» хулиганов",
+   "link": "https://lenta.ru/news/2026/11/30/v-rossii-zadumalis-o-sozdanii-chernogo-spiska-huliganov/",
+   "category": "Путешествия",
+   "date": "2026-11-29T22:58:18+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-ob-opasnosti-nochnyh-pohodov-v-tualet-dlya-zhizni",
+   "title": "Россиян предупредили об опасности ночных походов в туалет для жизни",
+   "link": "https://lenta.ru/news/2026/11/30/rossiyan-predupredili-ob-opasnosti-nochnyh-pohodov-v-tualet-dlya-zhizni/",
+   "category": "Забота о себе",
+   "date": "2026-11-29T22:00:49+00:00"
+  },
+  {
+   "id": "coffe",
+   "title": "Разницу между автоматическими и ручными кофемашинами объяснили",
+   "link": "https://lenta.ru/news/2026/11/30/coffe/",
+   "category": "Наука и техника",
+   "date": "2026-11-29T21:30:36+00:00"
+  },
+  {
+   "id": "rossiyskiy-lyzhnik-nazval-dermom-nedopusk-na-kubok-mira-v-norvegiyu",
+   "title": "Российский лыжник назвал дерьмом недопуск на Кубок мира в Норвегию",
+   "link": "https://lenta.ru/news/2026/11/29/rossiyskiy-lyzhnik-nazval-dermom-nedopusk-na-kubok-mira-v-norvegiyu/",
+   "category": "Спорт",
+   "date": "2026-11-29T21:02:21+00:00"
+  },
+  {
+   "id": "v-britanii-priznali-svoyu-negotovnost-k-boyu-s-rossiey",
+   "title": "В Британии оценили свою готовность к бою с Россией",
+   "link": "https://lenta.ru/news/2026/11/29/v-britanii-priznali-svoyu-negotovnost-k-boyu-s-rossiey/",
+   "category": "Наука и техника",
+   "date": "2026-11-29T20:59:00+00:00"
+  },
+  {
+   "id": "germaniya-nachala-rabotu-nad-sobstvennoy-krylatoy-raketoy",
+   "title": "Немецкий оборонный гигант начал работу над своей крылатой ракетой",
+   "link": "https://lenta.ru/news/2026/11/30/germaniya-nachala-rabotu-nad-sobstvennoy-krylatoy-raketoy/",
+   "category": "Наука и техника",
+   "date": "2026-11-29T20:29:00+00:00"
+  },
+  {
+   "id": "na-zapade-predrekli-tragediyu-posle-ugrozy-polshi-v-adres-rossii",
+   "title": "На Западе предрекли трагедию после угрозы Польши в адрес России",
+   "link": "https://lenta.ru/news/2026/11/29/na-zapade-predrekli-tragediyu-posle-ugrozy-polshi-v-adres-rossii/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-29T20:16:00+00:00"
+  },
+  {
+   "id": "dzhigurda-vspomnil-perelet-pered-infarktom",
+   "title": "Джигурда вспомнил перелет перед инфарктом",
+   "link": "https://lenta.ru/news/2026/11/30/dzhigurda-vspomnil-perelet-pered-infarktom/",
+   "category": "Культура",
+   "date": "2026-11-29T19:58:00+00:00"
+  },
+  {
+   "id": "otseneny-shansy-spartaka-obygrat-autsaydera-rpl",
+   "title": "Оценены шансы «Спартака» обыграть аутсайдера РПЛ",
+   "link": "https://lenta.ru/news/2026/11/29/otseneny-shansy-spartaka-obygrat-autsaydera-rpl/",
+   "category": "Спорт",
+   "date": "2026-11-29T19:49:00+00:00"
+  },
+  {
+   "id": "perro-vyigral-sprint-na-pervom-etape-kubka-mira",
+   "title": "Перро выиграл спринт на первом этапе Кубка мира",
+   "link": "https://lenta.ru/news/2026/11/29/perro-vyigral-sprint-na-pervom-etape-kubka-mira/",
+   "category": "Спорт",
+   "date": "2026-11-29T19:34:10+00:00"
+  },
+  {
+   "id": "lokomotiv-vyrval-pobedu-nad-mahachkalinskim-dinamo-v-matche-rpl",
+   "title": "«Локомотив» вырвал победу над махачкалинским «Динамо» в матче РПЛ",
+   "link": "https://lenta.ru/news/2026/11/29/lokomotiv-vyrval-pobedu-nad-mahachkalinskim-dinamo-v-matche-rpl/",
+   "category": "Спорт",
+   "date": "2026-11-29T18:50:00+00:00"
+  },
+  {
+   "id": "v-mid-odnoy-frazoy-otreagirovali-na-nedopusk-rossiyskih-lyzhnikov-na-kubok-mira-v-norvegii",
+   "title": "В МИД одной фразой отреагировали на недопуск российских лыжников на Кубок мира в Норвегии",
+   "link": "https://lenta.ru/news/2026/11/29/v-mid-odnoy-frazoy-otreagirovali-na-nedopusk-rossiyskih-lyzhnikov-na-kubok-mira-v-norvegii/",
+   "category": "Спорт",
+   "date": "2026-11-29T18:29:00+00:00"
+  },
+  {
+   "id": "v-ssha-zabespokoilis-iz-za-novogo-ukaza-zelenskogo",
+   "title": "В США забеспокоились из-за нового указа Зеленского",
+   "link": "https://lenta.ru/news/2026/11/29/v-ssha-zabespokoilis-iz-za-novogo-ukaza-zelenskogo/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-29T18:16:00+00:00"
+  },
+  {
+   "id": "spacex-zapustila-k-mks-gruzovoy-korabl-cygnus-xl",
+   "title": "SpaceX запустила к МКС грузовой корабль Cygnus XL",
+   "link": "https://lenta.ru/news/2026/11/29/spacex-zapustila-k-mks-gruzovoy-korabl-cygnus-xl/",
+   "category": "Наука и техника",
+   "date": "2026-11-29T17:54:00+00:00"
+  },
+  {
+   "id": "federatsiya-vodnyh-vidov-sporta-otsenila-lishenie-kanady-turnirov-iz-za-nedopuska-rossiyan",
+   "title": "Федерация водных видов спорта оценила лишение Канады турниров из-за недопуска россиян",
+   "link": "https://lenta.ru/news/2026/11/29/federatsiya-vodnyh-vidov-sporta-otsenila-lishenie-kanady-turnirov-iz-za-nedopuska-rossiyan/",
+   "category": "Спорт",
+   "date": "2026-11-29T17:46:00+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-neozhidannoy-prichine-krovi-vo-rtu-po-utram",
+   "title": "Россиян предупредили о неожиданной причине крови во рту по утрам",
+   "link": "https://lenta.ru/news/2026/11/29/rossiyan-predupredili-o-neozhidannoy-prichine-krovi-vo-rtu-po-utram/",
+   "category": "Забота о себе",
+   "date": "2026-11-29T17:32:00+00:00"
+  },
   {
    "id": "raskryta-prichina-ekstrennoy-posadki-samoleta-s-passazhirami-v-rossiyskom-gorode",
    "title": "Раскрыта причина экстренной посадки самолета с пассажирами в российском городе",
    "link": "https://lenta.ru/news/2026/11/29/raskryta-prichina-ekstrennoy-posadki-samoleta-s-passazhirami-v-rossiyskom-gorode/",
    "category": "Путешествия",
-   "date": "2026-11-29T17:24:03+00:00"
+   "date": "2026-11-29T17:24:00+00:00"
   },
   {
    "id": "dinamo-sygralo-vnichyu-s-krylyami-sovetov-v-matche-rpl",
@@ -44,139 +177,6 @@
    "link": "https://lenta.ru/news/2026/11/29/nazvana-bezopasnaya-sutochnaya-norma-pomidorov-i-ogurtsov/",
    "category": "Забота о себе",
    "date": "2026-11-29T15:17:20+00:00"
-  },
-  {
-   "id": "v-germanii-zayavili-o-provale-planov-mertsa-po-ukraine",
-   "title": "В Германии заявили о провале планов Мерца по Украине",
-   "link": "https://lenta.ru/news/2026/11/29/v-germanii-zayavili-o-provale-planov-mertsa-po-ukraine/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-29T14:57:58+00:00"
-  },
-  {
-   "id": "v-ispanii-nachalos-rassledovanie-protiv-telegram-iz-za-zayavleniya-durova",
-   "title": "В Испании началось расследование против Telegram из-за заявления Дурова",
-   "link": "https://lenta.ru/news/2026/11/29/v-ispanii-nachalos-rassledovanie-protiv-telegram-iz-za-zayavleniya-durova/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-29T14:32:00+00:00"
-  },
-  {
-   "id": "volga-vyrvala-pobedu-u-leningradtsa-na-poslednih-minutah",
-   "title": "«Волга» вырвала победу у «Ленинградца» на последних минутах",
-   "link": "https://lenta.ru/news/2026/11/29/volga-vyrvala-pobedu-u-leningradtsa-na-poslednih-minutah/",
-   "category": "Спорт",
-   "date": "2026-11-29T14:31:00+00:00"
-  },
-  {
-   "id": "v-germanii",
-   "title": "В Германии раскрыли срок истощения людских ресурсов ВСУ",
-   "link": "https://lenta.ru/news/2026/11/29/v-germanii/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-29T14:31:00+00:00"
-  },
-  {
-   "id": "nazvany-vosem-pravil-dlya-sohraneniya-zdorovya-serdtsa-posle-40-let",
-   "title": "Названы восемь правил для сохранения здоровья сердца после 40 лет",
-   "link": "https://lenta.ru/news/2026/11/29/nazvany-vosem-pravil-dlya-sohraneniya-zdorovya-serdtsa-posle-40-let/",
-   "category": "Забота о себе",
-   "date": "2026-11-29T14:30:00+00:00"
-  },
-  {
-   "id": "rostov-sygral-vnichyu-s-krasnodarom-v-matche-rpl",
-   "title": "«Ростов» сыграл вничью с «Краснодаром» в матче РПЛ",
-   "link": "https://lenta.ru/news/2026/11/29/rostov-sygral-vnichyu-s-krasnodarom-v-matche-rpl/",
-   "category": "Спорт",
-   "date": "2026-11-29T14:16:00+00:00"
-  },
-  {
-   "id": "v-tailande-raskryli-neobychnuyu-shemu-krazhi-veschey-u-turistov-s-pomoschyu-obezyan",
-   "title": "В Таиланде раскрыли необычную схему кражи вещей у туристов с помощью обезьян",
-   "link": "https://lenta.ru/news/2026/11/29/v-tailande-raskryli-neobychnuyu-shemu-krazhi-veschey-u-turistov-s-pomoschyu-obezyan/",
-   "category": "Путешествия",
-   "date": "2026-11-29T13:47:00+00:00"
-  },
-  {
-   "id": "akron-naznachil-vahteeva-ispolnyayuschim-obyazannosti-glavnogo-trenera",
-   "title": "«Акрон» назначил Вахтеева исполняющим обязанности главного тренера",
-   "link": "https://lenta.ru/news/2026/11/29/akron-naznachil-vahteeva-ispolnyayuschim-obyazannosti-glavnogo-trenera/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:44:00+00:00"
-  },
-  {
-   "id": "terentievu-snyali-s-chetvertogo-mesta-za-pomehu-sopernitse",
-   "title": "Терентьеву сняли с четвертого места за помеху сопернице",
-   "link": "https://lenta.ru/news/2026/11/29/terentievu-snyali-s-chetvertogo-mesta-za-pomehu-sopernitse/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:43:55+00:00"
-  },
-  {
-   "id": "shnayder-obygrala-potapovu-na-turnire-v-peterburge",
-   "title": "Шнайдер обыграла Потапову на турнире в Петербурге",
-   "link": "https://lenta.ru/news/2026/11/29/shnayder-obygrala-potapovu-na-turnire-v-peterburge/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:41:26+00:00"
-  },
-  {
-   "id": "klebo-vyigral-mass-start-i-povtoril-rekord-biergen",
-   "title": "Клебо выиграл масс-старт и повторил рекорд Бьерген",
-   "link": "https://lenta.ru/news/2026/11/29/klebo-vyigral-mass-start-i-povtoril-rekord-biergen/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:40:00+00:00"
-  },
-  {
-   "id": "rodina-vyrvala-pobedu-nad-orenburgom-v-16-m-ture-rpl",
-   "title": "«Родина» вырвала победу над «Оренбургом» в 16-м туре РПЛ",
-   "link": "https://lenta.ru/news/2026/11/29/rodina-vyrvala-pobedu-nad-orenburgom-v-16-m-ture-rpl/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:39:00+00:00"
-  },
-  {
-   "id": "stepanova-vyigrala-gonku-na-etape-kubka-rossii",
-   "title": "Степанова выиграла гонку на этапе Кубка России",
-   "link": "https://lenta.ru/news/2026/11/29/stepanova-vyigrala-gonku-na-etape-kubka-rossii/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:38:00+00:00"
-  },
-  {
-   "id": "domichek-vyigral-mass-start-na-kubke-sodruzhestva",
-   "title": "Домичек выиграл масс-старт на Кубке Содружества",
-   "link": "https://lenta.ru/news/2026/11/29/domichek-vyigral-mass-start-na-kubke-sodruzhestva/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:38:00+00:00"
-  },
-  {
-   "id": "sorokin-priznan-pervoy-zvezdoy-matcha-nhl",
-   "title": "Сорокин признан первой звездой матча НХЛ",
-   "link": "https://lenta.ru/news/2026/11/29/sorokin-priznan-pervoy-zvezdoy-matcha-nhl/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:37:00+00:00"
-  },
-  {
-   "id": "yakimushkin-vyigral-gonku-na-15-km-na-kubke-rossii",
-   "title": "Якимушкин выиграл гонку на 15 км на Кубке России",
-   "link": "https://lenta.ru/news/2026/11/29/yakimushkin-vyigral-gonku-na-15-km-na-kubke-rossii/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:36:00+00:00"
-  },
-  {
-   "id": "guseva-i-ovchinnikov-popali-v-final-gran-pri-po-zamene",
-   "title": "Гусева и Овчинников попали в финал Гран-при по замене",
-   "link": "https://lenta.ru/news/2026/11/29/guseva-i-ovchinnikov-popali-v-final-gran-pri-po-zamene/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:34:00+00:00"
-  },
-  {
-   "id": "sima-oformil-penta-trik-v-matche-ligi-1",
-   "title": "Сима оформил пента-трик в матче Лиги 1",
-   "link": "https://lenta.ru/news/2026/11/29/sima-oformil-penta-trik-v-matche-ligi-1/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:32:30+00:00"
-  },
-  {
-   "id": "torpedo-obygralo-spartak-v-matche-khl",
-   "title": "«Торпедо» обыграло «Спартак» в матче КХЛ",
-   "link": "https://lenta.ru/news/2026/11/29/torpedo-obygralo-spartak-v-matche-khl/",
-   "category": "Спорт",
-   "date": "2026-11-29T13:31:00+00:00"
   }
  ]
 }
