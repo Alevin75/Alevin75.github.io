@@ -1,8 +1,113 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-11-28T18:08:17.437577+00:00",
+ "updated": "2026-11-29T00:17:29.486712+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "rossiyanam-dali-sovet-na-sluchay-vzloma-ih-gosuslug",
+   "title": "Россиянам дали совет на случай взлома «Госуслуг»",
+   "link": "https://lenta.ru/news/2026/11/29/rossiyanam-dali-sovet-na-sluchay-vzloma-ih-gosuslug/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-29T00:12:50+00:00"
+  },
+  {
+   "id": "v-mintranse-raskryli-plany-po-borbe-s-aviadeboshirami",
+   "title": "В Минтрансе раскрыли планы по борьбе с авиадебоширами",
+   "link": "https://lenta.ru/news/2026/11/29/v-mintranse-raskryli-plany-po-borbe-s-aviadeboshirami/",
+   "category": "Путешествия",
+   "date": "2026-11-29T00:06:00+00:00"
+  },
+  {
+   "id": "solist-tri-dnya-dozhdya-v-ocherednoy-raz-popal-v-reabilitatsionnyy-tsentr",
+   "title": "Солист «Три дня дождя» в очередной раз попал в реабилитационный центр",
+   "link": "https://lenta.ru/news/2026/11/29/solist-tri-dnya-dozhdya-v-ocherednoy-raz-popal-v-reabilitatsionnyy-tsentr/",
+   "category": "Культура",
+   "date": "2026-11-28T22:34:38+00:00"
+  },
+  {
+   "id": "v-fifa-zahoteli-uprazdnit-premiyu-mira-iz-za-svyazi-s-trampom",
+   "title": "В ФИФА захотели упразднить Премию мира из-за связи с Трампом",
+   "link": "https://lenta.ru/news/2026/11/29/v-fifa-zahoteli-uprazdnit-premiyu-mira-iz-za-svyazi-s-trampom/",
+   "category": "Спорт",
+   "date": "2026-11-28T22:14:02+00:00"
+  },
+  {
+   "id": "predlozhennye-soedinennymi-shtatami-garantii-bezopasnosti-dlya-ukrainy-sochli-bespoleznymi",
+   "title": "Предложенные Соединенными Штатами гарантии безопасности для Украины сочли бесполезными",
+   "link": "https://lenta.ru/news/2026/11/29/predlozhennye-soedinennymi-shtatami-garantii-bezopasnosti-dlya-ukrainy-sochli-bespoleznymi/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-28T21:56:28+00:00"
+  },
+  {
+   "id": "dzhigurda-rasskazal-o-pohudenii-pochti-na-20-kilogrammov-posle-infarkta",
+   "title": "Джигурда рассказал о похудении почти на 20 килограммов после инфаркта",
+   "link": "https://lenta.ru/news/2026/11/29/dzhigurda-rasskazal-o-pohudenii-pochti-na-20-kilogrammov-posle-infarkta/",
+   "category": "Культура",
+   "date": "2026-11-28T21:35:23+00:00"
+  },
+  {
+   "id": "passazhir-povredil-oborudovanie-aeroporta-sheremetievo-i-propustil-reys",
+   "title": "Пассажир повредил оборудование аэропорта Шереметьево и пропустил рейс",
+   "link": "https://lenta.ru/news/2026/11/29/passazhir-povredil-oborudovanie-aeroporta-sheremetievo-i-propustil-reys/",
+   "category": "Путешествия",
+   "date": "2026-11-28T21:34:00+00:00"
+  },
+  {
+   "id": "raskryty-novye-podrobnosti-draki-dvalishvili-s-bratom-nurmagomedova",
+   "title": "Раскрыты новые подробности драки Двалишвили с братом Нурмагомедова",
+   "link": "https://lenta.ru/news/2026/11/29/raskryty-novye-podrobnosti-draki-dvalishvili-s-bratom-nurmagomedova/",
+   "category": "Спорт",
+   "date": "2026-11-28T21:11:24+00:00"
+  },
+  {
+   "id": "long-fabric-details",
+   "title": "Мем про «fabric и details» стал классикой рунета. Как сейчас живет его героиня?",
+   "link": "https://lenta.ru/news/2026/11/29/long-fabric-details/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-28T21:02:21+00:00"
+  },
+  {
+   "id": "durov-odolel-makrona-v-videoigre",
+   "title": "Дуров одолел Макрона в видеоигре",
+   "link": "https://lenta.ru/news/2026/11/28/durov-odolel-makrona-v-videoigre/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-28T20:57:00+00:00"
+  },
+  {
+   "id": "v-slovenii-hakery-atakovali-morozilnik-s-kolbasoy",
+   "title": "В Словении хакеры атаковали морозильник с колбасой",
+   "link": "https://lenta.ru/news/2026/11/28/v-slovenii-hakery-atakovali-morozilnik-s-kolbasoy/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-28T20:21:00+00:00"
+  },
+  {
+   "id": "opublikovana-motivirovochnaya-chast-resheniya-o-dopuske-rossiyskih-hokkeistov-na-turniry",
+   "title": "Опубликована мотивировочная часть решения о допуске российских хоккеистов на турниры",
+   "link": "https://lenta.ru/news/2026/11/28/opublikovana-motivirovochnaya-chast-resheniya-o-dopuske-rossiyskih-hokkeistov-na-turniry/",
+   "category": "Спорт",
+   "date": "2026-11-28T20:21:00+00:00"
+  },
+  {
+   "id": "otsenena-veroyatnost-ronaldu-zabit-gol-na-chempionate-mira-2030-goda",
+   "title": "Оценена вероятность Роналду забить гол на чемпионате мира 2030 года",
+   "link": "https://lenta.ru/news/2026/11/28/otsenena-veroyatnost-ronaldu-zabit-gol-na-chempionate-mira-2030-goda/",
+   "category": "Спорт",
+   "date": "2026-11-28T19:56:00+00:00"
+  },
+  {
+   "id": "manchester-yunayted-proigral-brentfordu-doma",
+   "title": "«Манчестер Юнайтед» проиграл «Брентфорду» дома",
+   "link": "https://lenta.ru/news/2026/11/28/manchester-yunayted-proigral-brentfordu-doma/",
+   "category": "Спорт",
+   "date": "2026-11-28T19:52:00+00:00"
+  },
+  {
+   "id": "rossiyanin-postavil-na-matchi-ligi-chempionov-i-vyigral-bolee-3-2-milliona-rubley",
+   "title": "Россиянин поставил на матчи Лиги чемпионов и выиграл более 3,2 миллиона рублей",
+   "link": "https://lenta.ru/news/2026/11/28/rossiyanin-postavil-na-matchi-ligi-chempionov-i-vyigral-bolee-3-2-milliona-rubley/",
+   "category": "Спорт",
+   "date": "2026-11-28T18:59:25+00:00"
+  },
   {
    "id": "zhurova-zayavila-o-beshenstve-inostrannyh-lyzhnikov-iz-za-rossiyan",
    "title": "Журова заявила о бешенстве иностранных лыжников из-за россиян",
@@ -72,111 +177,6 @@
    "link": "https://lenta.ru/news/2026/11/28/sin-chzhi-a-vyigrala-etap-gran-pri-isu-v-tokio/",
    "category": "Спорт",
    "date": "2026-11-28T14:48:00+00:00"
-  },
-  {
-   "id": "fetisov-zayavil-o-bolshoy-igre-po-unizheniyu-rossii",
-   "title": "Фетисов заявил о «большой игре по унижению России»",
-   "link": "https://lenta.ru/news/2026/11/28/fetisov-zayavil-o-bolshoy-igre-po-unizheniyu-rossii/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:47:00+00:00"
-  },
-  {
-   "id": "kompani-podtverdil-otsutstvie-olise-v-matche-s-gamburgom",
-   "title": "Компани подтвердил отсутствие Олисе в матче с «Гамбургом»",
-   "link": "https://lenta.ru/news/2026/11/28/kompani-podtverdil-otsutstvie-olise-v-matche-s-gamburgom/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:46:00+00:00"
-  },
-  {
-   "id": "rossiyane-edva-ne-pogibli-iz-za-neispravnyh-podushek-bezopasnosti-changan",
-   "title": "Россияне едва не погибли из-за неисправных подушек безопасности Changan",
-   "link": "https://lenta.ru/news/2026/11/28/rossiyane-edva-ne-pogibli-iz-za-neispravnyh-podushek-bezopasnosti-changan/",
-   "category": "Авто",
-   "date": "2026-11-28T14:43:00+00:00"
-  },
-  {
-   "id": "rossiyanin-opisal-odin-gorod-slovami-samyy-neodnoznachnyy-kurort-tailanda",
-   "title": "Россиянин описал один город словами «самый неоднозначный курорт Таиланда»",
-   "link": "https://lenta.ru/news/2026/11/28/rossiyanin-opisal-odin-gorod-slovami-samyy-neodnoznachnyy-kurort-tailanda/",
-   "category": "Путешествия",
-   "date": "2026-11-28T14:30:00+00:00"
-  },
-  {
-   "id": "mif-ob-otkaze-ot-sahara",
-   "title": "Врач опровергла главное заблуждение об отказе от сахара",
-   "link": "https://lenta.ru/news/2026/11/28/mif-ob-otkaze-ot-sahara/",
-   "category": "Забота о себе",
-   "date": "2026-11-28T14:30:00+00:00"
-  },
-  {
-   "id": "u-vladeltsev-koshek-obnaruzhili-risk-razvitiya-shizofrenii",
-   "title": "У владельцев кошек обнаружили риск развития шизофрении",
-   "link": "https://lenta.ru/news/2026/11/28/u-vladeltsev-koshek-obnaruzhili-risk-razvitiya-shizofrenii/",
-   "category": "Забота о себе",
-   "date": "2026-11-28T14:22:00+00:00"
-  },
-  {
-   "id": "kitayanka-reshila-raspravitsya-s-muzhem-iz-za-onlayn-igry",
-   "title": "Китаянка решила расправиться с мужем из-за онлайн-игры",
-   "link": "https://lenta.ru/news/2026/11/28/kitayanka-reshila-raspravitsya-s-muzhem-iz-za-onlayn-igry/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-28T14:19:00+00:00"
-  },
-  {
-   "id": "u-rossiyanki-zablokirovalis-dva-iphone-posle-ustanovki-staryh-prilozheniy",
-   "title": "У россиянки заблокировались два iPhone после установки старых приложений",
-   "link": "https://lenta.ru/news/2026/11/28/u-rossiyanki-zablokirovalis-dva-iphone-posle-ustanovki-staryh-prilozheniy/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-28T14:16:00+00:00"
-  },
-  {
-   "id": "kolambus-na-svoem-ldu-proigral-detroytu",
-   "title": "«Коламбус» на своем льду проиграл «Детройту»",
-   "link": "https://lenta.ru/news/2026/11/28/kolambus-na-svoem-ldu-proigral-detroytu/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:11:28+00:00"
-  },
-  {
-   "id": "kolorado-po-bullitam-pereigral-minnesotu",
-   "title": "«Колорадо» по буллитам переиграл «Миннесоту»",
-   "link": "https://lenta.ru/news/2026/11/28/kolorado-po-bullitam-pereigral-minnesotu/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:10:20+00:00"
-  },
-  {
-   "id": "varlamov-otrazil-34-broska-v-matche-nhl",
-   "title": "Варламов отразил 34 броска в матче НХЛ",
-   "link": "https://lenta.ru/news/2026/11/28/varlamov-otrazil-34-broska-v-matche-nhl/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:09:20+00:00"
-  },
-  {
-   "id": "zingas-i-kolesnik-vyigrali-tantsy-na-ldu-na-gran-pri-yaponii",
-   "title": "Зингас и Колесник выиграли танцы на льду на Гран-при Японии",
-   "link": "https://lenta.ru/news/2026/11/28/zingas-i-kolesnik-vyigrali-tantsy-na-ldu-na-gran-pri-yaponii/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:08:34+00:00"
-  },
-  {
-   "id": "igdisamov-ob-yasnil-spad-tsska-pered-igroy-s-zenitom",
-   "title": "Игдисамов объяснил спад ЦСКА перед игрой с «Зенитом»",
-   "link": "https://lenta.ru/news/2026/11/28/igdisamov-ob-yasnil-spad-tsska-pered-igroy-s-zenitom/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:07:45+00:00"
-  },
-  {
-   "id": "bruklin-proigral-toronto-v-matche-regulyarnogo-chempionata-nba",
-   "title": "«Бруклин» проиграл «Торонто» в матче регулярного чемпионата НБА",
-   "link": "https://lenta.ru/news/2026/11/28/bruklin-proigral-toronto-v-matche-regulyarnogo-chempionata-nba/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:06:58+00:00"
-  },
-  {
-   "id": "italiya-vyshla-v-final-kubka-devisa-chetvertyy-raz-podryad",
-   "title": "Италия вышла в финал Кубка Дэвиса четвертый раз подряд",
-   "link": "https://lenta.ru/news/2026/11/28/italiya-vyshla-v-final-kubka-devisa-chetvertyy-raz-podryad/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:06:13+00:00"
   }
  ]
 }
