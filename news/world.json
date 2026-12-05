@@ -1,14 +1,112 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-05T16:13:31.213827+00:00",
+ "updated": "2026-12-05T22:57:47.703906+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "putin-vyskazalsya-ob-udare-po-gollivudu",
+   "title": "Путин высказался об ударе по Голливуду",
+   "link": "https://lenta.ru/news/2026/12/06/putin-vyskazalsya-ob-udare-po-gollivudu/",
+   "category": "Культура",
+   "date": "2026-12-05T21:49:40+00:00"
+  },
+  {
+   "id": "mask-obvinil-billa-geytsa",
+   "title": "Маск обвинил Билла Гейтса",
+   "link": "https://lenta.ru/news/2026/12/06/mask-obvinil-billa-geytsa/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-05T21:24:00+00:00"
+  },
+  {
+   "id": "v-evrope-udivilis-snosu-pamyatnika-ahmatovoy-v-kieve",
+   "title": "В Европе удивились сносу памятника Ахматовой в Киеве",
+   "link": "https://lenta.ru/news/2026/12/05/v-evrope-udivilis-snosu-pamyatnika-ahmatovoy-v-kieve/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-05T20:44:00+00:00"
+  },
+  {
+   "id": "ssha-nachali-ispytyvat-vooruzheniya-v-kosmose",
+   "title": "США начали испытывать вооружения в космосе",
+   "link": "https://lenta.ru/news/2026/12/06/ssha-nachali-ispytyvat-vooruzheniya-v-kosmose/",
+   "category": "Наука и техника",
+   "date": "2026-12-05T20:03:00+00:00"
+  },
+  {
+   "id": "bilan-ob-yasnil-reshenie-vzyat-pauzu-v-kariere",
+   "title": "Билан объяснил решение взять паузу в карьере",
+   "link": "https://lenta.ru/news/2026/12/05/bilan-ob-yasnil-reshenie-vzyat-pauzu-v-kariere/",
+   "category": "Культура",
+   "date": "2026-12-05T19:56:00+00:00"
+  },
+  {
+   "id": "leps-raskryl-neobychnoe-zhelanie",
+   "title": "Лепс раскрыл необычное желание",
+   "link": "https://lenta.ru/news/2026/12/05/leps-raskryl-neobychnoe-zhelanie/",
+   "category": "Культура",
+   "date": "2026-12-05T19:28:00+00:00"
+  },
+  {
+   "id": "putin-prizval-vyrabotat-kriterii-dopuska-molodyh-uchenyh-k-megasayens-ustanovkam",
+   "title": "Путин призвал выработать критерии допуска молодых ученых к мегасайенс-установкам",
+   "link": "https://lenta.ru/news/2026/12/05/putin-prizval-vyrabotat-kriterii-dopuska-molodyh-uchenyh-k-megasayens-ustanovkam/",
+   "category": "Наука и техника",
+   "date": "2026-12-05T19:10:00+00:00"
+  },
+  {
+   "id": "polshu-zastavili-otlozhit-voynu-s-rossiey",
+   "title": "Польшу заставили отложить войну с Россией",
+   "link": "https://lenta.ru/news/2026/12/05/polshu-zastavili-otlozhit-voynu-s-rossiey/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-05T18:59:00+00:00"
+  },
+  {
+   "id": "v-britanii-razocharovalis-v-premier-ministre",
+   "title": "В Британии разочаровались в премьер-министре",
+   "link": "https://lenta.ru/news/2026/12/05/v-britanii-razocharovalis-v-premier-ministre/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-05T18:45:00+00:00"
+  },
+  {
+   "id": "evropu-predupredili-o-mnogoletnih-posledstviyah-ukrainskogo-konflikta",
+   "title": "Европу предупредили об опасной проблеме из-за Украины",
+   "link": "https://lenta.ru/news/2026/12/05/evropu-predupredili-o-mnogoletnih-posledstviyah-ukrainskogo-konflikta/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-05T18:28:00+00:00"
+  },
+  {
+   "id": "perevozku-legkovyh-mashin-na-poezde-zapustili-mezhdu-anapoy-i-kerchyu",
+   "title": "Россияне смогут перевезти свой автомобиль в Крым и обратно поездом",
+   "link": "https://lenta.ru/news/2026/12/05/perevozku-legkovyh-mashin-na-poezde-zapustili-mezhdu-anapoy-i-kerchyu/",
+   "category": "Путешествия",
+   "date": "2026-12-05T17:59:00+00:00"
+  },
+  {
+   "id": "dolina-otpravitsya-v-tur-po-lnr-i-dnr",
+   "title": "Долина отправится в тур по ЛНР и ДНР",
+   "link": "https://lenta.ru/news/2026/12/05/dolina-otpravitsya-v-tur-po-lnr-i-dnr/",
+   "category": "Культура",
+   "date": "2026-12-05T17:58:28+00:00"
+  },
+  {
+   "id": "putin-udivilsya-vyboru-stakana-i-butylki",
+   "title": "Путин удивился выбору стакана и бутылки",
+   "link": "https://lenta.ru/news/2026/12/05/putin-udivilsya-vyboru-stakana-i-butylki/",
+   "category": "Наука и техника",
+   "date": "2026-12-05T17:49:00+00:00"
+  },
+  {
+   "id": "baltika-vyrvala-nichyu-s-zenitom-v-matche-rpl",
+   "title": "«Балтика» вырвала ничью в матче с «Зенитом» в рамках 17-го тура РПЛ",
+   "link": "https://lenta.ru/news/2026/12/05/baltika-vyrvala-nichyu-s-zenitom-v-matche-rpl/",
+   "category": "Спорт",
+   "date": "2026-12-05T16:33:00+00:00"
+  },
   {
    "id": "vliyanie-novoy-vizovoy-politiki-shveytsarii-na-uchastie-rossiyskih-figuristov-v-che-otsenili",
    "title": "Влияние новой визовой политики Швейцарии на участие российских фигуристов в ЧЕ оценили",
    "link": "https://lenta.ru/news/2026/12/05/vliyanie-novoy-vizovoy-politiki-shveytsarii-na-uchastie-rossiyskih-figuristov-v-che-otsenili/",
    "category": "Спорт",
-   "date": "2026-12-05T16:12:15+00:00"
+   "date": "2026-12-05T16:12:00+00:00"
   },
   {
    "id": "rossiyskiy-komik-podvergsya-kritike-v-seti-iz-za-shutok-o-seksualnoy-svyazi-s-podrostkom",
@@ -79,104 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/05/rossiyanka-pobyvala-v-paname-i-opisala-ee-frazoy-stoit-zadumatsya-o-pereezde/",
    "category": "Путешествия",
    "date": "2026-12-05T12:30:00+00:00"
-  },
-  {
-   "id": "rfs-snyal-s-rostova-zapret-na-registratsiyu-igrokov",
-   "title": "РФС снял с «Ростова» запрет на регистрацию игроков",
-   "link": "https://lenta.ru/news/2026/12/05/rfs-snyal-s-rostova-zapret-na-registratsiyu-igrokov/",
-   "category": "Спорт",
-   "date": "2026-12-05T12:21:08+00:00"
-  },
-  {
-   "id": "elistratov-zavoeval-bronzu-na-etape-mirovogo-tura-v-pekine",
-   "title": "Елистратов завоевал бронзу на этапе Мирового тура в Пекине",
-   "link": "https://lenta.ru/news/2026/12/05/elistratov-zavoeval-bronzu-na-etape-mirovogo-tura-v-pekine/",
-   "category": "Спорт",
-   "date": "2026-12-05T12:20:27+00:00"
-  },
-  {
-   "id": "ushel-iz-zhizni-rossiyskiy-akter-teatra-i-kino",
-   "title": "Ушел из жизни российский актер театра и кино",
-   "link": "https://lenta.ru/news/2026/12/05/ushel-iz-zhizni-rossiyskiy-akter-teatra-i-kino/",
-   "category": "Культура",
-   "date": "2026-12-05T11:59:00+00:00"
-  },
-  {
-   "id": "futbolistka-nazvala-preimuschestvo-umensheniya-grudi",
-   "title": "Футболистка назвала преимущество уменьшения груди",
-   "link": "https://lenta.ru/news/2026/12/05/futbolistka-nazvala-preimuschestvo-umensheniya-grudi/",
-   "category": "Спорт",
-   "date": "2026-12-05T11:46:00+00:00"
-  },
-  {
-   "id": "nazvana-poleznaya-alternativa-marinovannym-ogurtsam",
-   "title": "Названа полезная альтернатива маринованным огурцам",
-   "link": "https://lenta.ru/news/2026/12/05/nazvana-poleznaya-alternativa-marinovannym-ogurtsam/",
-   "category": "Забота о себе",
-   "date": "2026-12-05T11:31:00+00:00"
-  },
-  {
-   "id": "nadyrshina-zanyala-tretie-mesto-na-etape-kubka-mira",
-   "title": "Надыршина заняла третье место на этапе Кубка мира",
-   "link": "https://lenta.ru/news/2026/12/05/nadyrshina-zanyala-tretie-mesto-na-etape-kubka-mira/",
-   "category": "Спорт",
-   "date": "2026-12-05T11:21:00+00:00"
-  },
-  {
-   "id": "sprinty-kubka-rossii-po-biatlonu-perenesli-iz-za-morozov",
-   "title": "Спринты Кубка России по биатлону перенесли из-за морозов",
-   "link": "https://lenta.ru/news/2026/12/05/sprinty-kubka-rossii-po-biatlonu-perenesli-iz-za-morozov/",
-   "category": "Спорт",
-   "date": "2026-12-05T11:20:00+00:00"
-  },
-  {
-   "id": "gorbacheva-propustit-memorial-panina-kolomenkina-iz-za-bolezni",
-   "title": "Горбачева пропустит Мемориал Панина-Коломенкина из-за болезни",
-   "link": "https://lenta.ru/news/2026/12/05/gorbacheva-propustit-memorial-panina-kolomenkina-iz-za-bolezni/",
-   "category": "Спорт",
-   "date": "2026-12-05T11:20:00+00:00"
-  },
-  {
-   "id": "polskiy-boets-umer-posle-zhestkogo-udara-na-turnire-po-kulachnym-boyam",
-   "title": "Польский боец умер после жесткого удара на турнире по кулачным боям",
-   "link": "https://lenta.ru/news/2026/12/05/polskiy-boets-umer-posle-zhestkogo-udara-na-turnire-po-kulachnym-boyam/",
-   "category": "Спорт",
-   "date": "2026-12-05T10:52:00+00:00"
-  },
-  {
-   "id": "rossiyanka-poteryala-kontrol-nad-baykom-vo-vietname-i-poluchila-strashnye-raneniya",
-   "title": "Россиянка потеряла контроль над байком во Вьетнаме и получила серьезные травмы",
-   "link": "https://lenta.ru/news/2026/12/05/rossiyanka-poteryala-kontrol-nad-baykom-vo-vietname-i-poluchila-strashnye-raneniya/",
-   "category": "Путешествия",
-   "date": "2026-12-05T10:48:00+00:00"
-  },
-  {
-   "id": "umer-izvestnyy-rossiyskiy-opernyy-pevets",
-   "title": "Умер известный российский оперный певец",
-   "link": "https://lenta.ru/news/2026/12/05/umer-izvestnyy-rossiyskiy-opernyy-pevets/",
-   "category": "Культура",
-   "date": "2026-12-05T10:32:00+00:00"
-  },
-  {
-   "id": "vodozapravochnaya-mashina-protaranila-samolet-v-aeroportu-moskvy",
-   "title": "Водозаправочная машина протаранила самолет в аэропорту Москвы",
-   "link": "https://lenta.ru/news/2026/12/05/vodozapravochnaya-mashina-protaranila-samolet-v-aeroportu-moskvy/",
-   "category": "Путешествия",
-   "date": "2026-12-05T10:24:00+00:00"
-  },
-  {
-   "id": "orlova-zavoevala-bronzu-na-etape-kubka-mira-po-fristaylu-1",
-   "title": "Орлова завоевала бронзу на этапе Кубка мира по фристайлу",
-   "link": "https://lenta.ru/news/2026/12/05/orlova-zavoevala-bronzu-na-etape-kubka-mira-po-fristaylu-1/",
-   "category": "Спорт",
-   "date": "2026-12-05T10:14:00+00:00"
-  },
-  {
-   "id": "stalo-izvestno-o-smerti-aktrisy-iz-ulitsy-razbityh-fonarey",
-   "title": "Стало известно о смерти актрисы из «Улицы разбитых фонарей»",
-   "link": "https://lenta.ru/news/2026/12/05/stalo-izvestno-o-smerti-aktrisy-iz-ulitsy-razbityh-fonarey/",
-   "category": "Культура",
-   "date": "2026-12-05T10:11:00+00:00"
   }
  ]
 }
