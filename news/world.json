@@ -1,8 +1,92 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-05T22:57:47.703906+00:00",
+ "updated": "2026-12-06T03:49:50.820797+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "akter-andrey-gubin-pogib-na-svo",
+   "title": "Актер Андрей Губин погиб на СВО",
+   "link": "https://lenta.ru/news/2026/12/06/akter-andrey-gubin-pogib-na-svo/",
+   "category": "Культура",
+   "date": "2026-12-06T03:41:18+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-vrednom-vliyanii-migayuschih-girlyand-na-zrenie",
+   "title": "Россиян предупредили о вредном влиянии мигающих гирлянд на зрение",
+   "link": "https://lenta.ru/news/2026/12/06/rossiyan-predupredili-o-vrednom-vliyanii-migayuschih-girlyand-na-zrenie/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T03:30:37+00:00"
+  },
+  {
+   "id": "nazvany-glavnye-oshibki-rabotnikov-na-kanikulah",
+   "title": "Названы главные ошибки работников на каникулах",
+   "link": "https://lenta.ru/news/2026/12/06/nazvany-glavnye-oshibki-rabotnikov-na-kanikulah/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T03:15:32+00:00"
+  },
+  {
+   "id": "rossiyane-stali-menyat-kofeynye-privychki",
+   "title": "Россияне стали менять кофейные привычки",
+   "link": "https://lenta.ru/news/2026/12/06/rossiyane-stali-menyat-kofeynye-privychki/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T03:14:08+00:00"
+  },
+  {
+   "id": "nazvana-glavnaya-oshibka-pri-vysokoy-temperature-tela",
+   "title": "Названа главная ошибка при высокой температуре тела",
+   "link": "https://lenta.ru/news/2026/12/06/nazvana-glavnaya-oshibka-pri-vysokoy-temperature-tela/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T03:13:24+00:00"
+  },
+  {
+   "id": "mediator-nazval-pyat-shagov-k-primireniyu-posle-ssory",
+   "title": "Медиатор назвал пять шагов к примирению после ссоры",
+   "link": "https://lenta.ru/news/2026/12/03/mediator-nazval-pyat-shagov-k-primireniyu-posle-ssory/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T03:01:22+00:00"
+  },
+  {
+   "id": "nazvany-riski-dlya-zdorovya-pri-obezvozhivanii-vo-vremya-orvi",
+   "title": "Названы риски для здоровья при обезвоживании во время ОРВИ",
+   "link": "https://lenta.ru/news/2026/12/06/nazvany-riski-dlya-zdorovya-pri-obezvozhivanii-vo-vremya-orvi/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T02:30:29+00:00"
+  },
+  {
+   "id": "rossiyanam-nazvali-osnovaniya-dlya-otkaza-v-vydache-zagranpasporta",
+   "title": "Россиянам назвали основания для отказа в выдаче загранпаспорта",
+   "link": "https://lenta.ru/news/2026/12/06/rossiyanam-nazvali-osnovaniya-dlya-otkaza-v-vydache-zagranpasporta/",
+   "category": "Путешествия",
+   "date": "2026-12-06T01:07:00+00:00"
+  },
+  {
+   "id": "rossiyanin-pobedil-byvshego-chempiona-ufc-v-saudovskoy-aravii",
+   "title": "Россиянин Копылов победил бывшего чемпиона UFC в Саудовской Аравии",
+   "link": "https://lenta.ru/news/2026/12/06/rossiyanin-pobedil-byvshego-chempiona-ufc-v-saudovskoy-aravii/",
+   "category": "Спорт",
+   "date": "2026-12-06T00:16:00+00:00"
+  },
+  {
+   "id": "v-ssha-zayavili-o-fashistskoy-tsenzure-v-evrope",
+   "title": "В США заявили о «фашистской цензуре» в Европе",
+   "link": "https://lenta.ru/news/2026/12/06/v-ssha-zayavili-o-fashistskoy-tsenzure-v-evrope/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-06T00:06:16+00:00"
+  },
+  {
+   "id": "vrach-predupredil-ob-opasnosti-zimnih-probezhek",
+   "title": "Врач предупредил об опасности зимних пробежек",
+   "link": "https://lenta.ru/news/2026/12/06/vrach-predupredil-ob-opasnosti-zimnih-probezhek/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T00:02:03+00:00"
+  },
+  {
+   "id": "ovechkin-zabil-1008-y-gol-v-nhl-i-prerval-antirekordnuyu-seriyu",
+   "title": "Овечкин забил 1008-й гол в НХЛ и прервал антирекордную серию",
+   "link": "https://lenta.ru/news/2026/12/06/ovechkin-zabil-1008-y-gol-v-nhl-i-prerval-antirekordnuyu-seriyu/",
+   "category": "Спорт",
+   "date": "2026-12-05T23:14:46+00:00"
+  },
   {
    "id": "putin-vyskazalsya-ob-udare-po-gollivudu",
    "title": "Путин высказался об ударе по Голливуду",
@@ -93,90 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/05/putin-udivilsya-vyboru-stakana-i-butylki/",
    "category": "Наука и техника",
    "date": "2026-12-05T17:49:00+00:00"
-  },
-  {
-   "id": "baltika-vyrvala-nichyu-s-zenitom-v-matche-rpl",
-   "title": "«Балтика» вырвала ничью в матче с «Зенитом» в рамках 17-го тура РПЛ",
-   "link": "https://lenta.ru/news/2026/12/05/baltika-vyrvala-nichyu-s-zenitom-v-matche-rpl/",
-   "category": "Спорт",
-   "date": "2026-12-05T16:33:00+00:00"
-  },
-  {
-   "id": "vliyanie-novoy-vizovoy-politiki-shveytsarii-na-uchastie-rossiyskih-figuristov-v-che-otsenili",
-   "title": "Влияние новой визовой политики Швейцарии на участие российских фигуристов в ЧЕ оценили",
-   "link": "https://lenta.ru/news/2026/12/05/vliyanie-novoy-vizovoy-politiki-shveytsarii-na-uchastie-rossiyskih-figuristov-v-che-otsenili/",
-   "category": "Спорт",
-   "date": "2026-12-05T16:12:00+00:00"
-  },
-  {
-   "id": "rossiyskiy-komik-podvergsya-kritike-v-seti-iz-za-shutok-o-seksualnoy-svyazi-s-podrostkom",
-   "title": "Российский комик подвергся критике в сети из-за шуток о сексуальной связи с подростком",
-   "link": "https://lenta.ru/news/2026/12/05/rossiyskiy-komik-podvergsya-kritike-v-seti-iz-za-shutok-o-seksualnoy-svyazi-s-podrostkom/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-05T16:03:00+00:00"
-  },
-  {
-   "id": "trener-tsska-podal-v-otstavku-posle-istoricheskogo-porazheniya-komandy",
-   "title": "Тренер ЦСКА подал в отставку после исторического поражения команды",
-   "link": "https://lenta.ru/news/2026/12/05/trener-tsska-podal-v-otstavku-posle-istoricheskogo-porazheniya-komandy/",
-   "category": "Спорт",
-   "date": "2026-12-05T14:48:25+00:00"
-  },
-  {
-   "id": "bolelschiki-zablokirovali-avtobus-manchester-yunayted",
-   "title": "Болельщики заблокировали автобус «Манчестер Юнайтед»",
-   "link": "https://lenta.ru/news/2026/12/05/bolelschiki-zablokirovali-avtobus-manchester-yunayted/",
-   "category": "Спорт",
-   "date": "2026-12-05T14:31:19+00:00"
-  },
-  {
-   "id": "dietolog-posovetovala-dva-produkta-dlya-horoshego-sna",
-   "title": "Диетолог посоветовала два продукта для хорошего сна",
-   "link": "https://lenta.ru/news/2026/12/05/dietolog-posovetovala-dva-produkta-dlya-horoshego-sna/",
-   "category": "Забота о себе",
-   "date": "2026-12-05T14:31:00+00:00"
-  },
-  {
-   "id": "rossiyanka-opisala-tur-v-dagestan-frazoy-ispolneno-na-slabuyu-troechku",
-   "title": "Россиянка описала тур в Дагестан фразой «исполнено на слабую троечку»",
-   "link": "https://lenta.ru/news/2026/12/05/rossiyanka-opisala-tur-v-dagestan-frazoy-ispolneno-na-slabuyu-troechku/",
-   "category": "Путешествия",
-   "date": "2026-12-05T14:30:00+00:00"
-  },
-  {
-   "id": "debyutant-rpl-razgromil-tsska",
-   "title": "Дебютант РПЛ разгромил ЦСКА со счетом 7:3",
-   "link": "https://lenta.ru/news/2026/12/05/debyutant-rpl-razgromil-tsska/",
-   "category": "Спорт",
-   "date": "2026-12-05T14:15:00+00:00"
-  },
-  {
-   "id": "v-kazani-gruzovik-na-perehode-nasmert-sbil-podrostka",
-   "title": "В Казани грузовик на переходе насмерть сбил подростка",
-   "link": "https://lenta.ru/news/2026/12/05/v-kazani-gruzovik-na-perehode-nasmert-sbil-podrostka/",
-   "category": "Авто",
-   "date": "2026-12-05T14:11:00+00:00"
-  },
-  {
-   "id": "rossiyanka-porvala-suhozhiliya-vo-vremya-stolknoveniya-s-lyzhnikom-na-kurorte-italii",
-   "title": "Россиянка порвала сухожилия во время столкновения с лыжником на курорте Италии",
-   "link": "https://lenta.ru/news/2026/12/05/rossiyanka-porvala-suhozhiliya-vo-vremya-stolknoveniya-s-lyzhnikom-na-kurorte-italii/",
-   "category": "Путешествия",
-   "date": "2026-12-05T12:55:00+00:00"
-  },
-  {
-   "id": "ukrainskaya-figuristka-boykotirovala-tseremoniyu-nagrazhdeniya-s-uchastiem-rossiyanok",
-   "title": "Украинская фигуристка бойкотировала церемонию награждения с участием россиянок",
-   "link": "https://lenta.ru/news/2026/12/05/ukrainskaya-figuristka-boykotirovala-tseremoniyu-nagrazhdeniya-s-uchastiem-rossiyanok/",
-   "category": "Спорт",
-   "date": "2026-12-05T12:48:00+00:00"
-  },
-  {
-   "id": "rossiyanka-pobyvala-v-paname-i-opisala-ee-frazoy-stoit-zadumatsya-o-pereezde",
-   "title": "Россиянка побывала в Панаме и описала ее фразой «стоит задуматься о переезде»",
-   "link": "https://lenta.ru/news/2026/12/05/rossiyanka-pobyvala-v-paname-i-opisala-ee-frazoy-stoit-zadumatsya-o-pereezde/",
-   "category": "Путешествия",
-   "date": "2026-12-05T12:30:00+00:00"
   }
  ]
 }
