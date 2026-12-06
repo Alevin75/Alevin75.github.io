@@ -1,21 +1,84 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-06T13:02:06.568590+00:00",
+ "updated": "2026-12-06T21:40:16.254455+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "v-effektivnosti-cheshskih-skyfox-protiv-dronov-usomnilis",
+   "title": "В эффективности чешских Skyfox против дронов усомнились",
+   "link": "https://lenta.ru/news/2026/12/07/v-effektivnosti-cheshskih-skyfox-protiv-dronov-usomnilis/",
+   "category": "Наука и техника",
+   "date": "2026-12-06T21:35:30+00:00"
+  },
+  {
+   "id": "futbolist-poluchil-krasnuyu-kartochku-iz-za-neobychnogo-zhestokogo-deystviya",
+   "title": "Футболист получил красную карточку из-за необычного жестокого действия",
+   "link": "https://lenta.ru/news/2026/12/06/futbolist-poluchil-krasnuyu-kartochku-iz-za-neobychnogo-zhestokogo-deystviya/",
+   "category": "Спорт",
+   "date": "2026-12-06T20:30:10+00:00"
+  },
+  {
+   "id": "v-roskachestve-dali-sovety-po-vyboru-mandarinov",
+   "title": "В Роскачестве дали советы по выбору мандаринов",
+   "link": "https://lenta.ru/news/2026/12/06/v-roskachestve-dali-sovety-po-vyboru-mandarinov/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T19:33:00+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-moshennichestve-s-meditsinskoy-temoy",
+   "title": "Россиян предупредили о мошенничестве с медицинской темой",
+   "link": "https://lenta.ru/news/2026/12/06/rossiyan-predupredili-o-moshennichestve-s-meditsinskoy-temoy/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-06T18:38:00+00:00"
+  },
+  {
+   "id": "sbornaya-rossii-po-plavaniyu-pobila-svoy-rekord-po-medalyam-na-chempionate-mira",
+   "title": "Сборная России по плаванию побила свой рекорд по медалям на чемпионате мира",
+   "link": "https://lenta.ru/news/2026/12/06/sbornaya-rossii-po-plavaniyu-pobila-svoy-rekord-po-medalyam-na-chempionate-mira/",
+   "category": "Спорт",
+   "date": "2026-12-06T14:40:13+00:00"
+  },
+  {
+   "id": "vrach-perechislila-provotsiruyuschie-bessonnitsu-produkty",
+   "title": "Врач перечислила провоцирующие бессонницу продукты",
+   "link": "https://lenta.ru/news/2026/12/06/vrach-perechislila-provotsiruyuschie-bessonnitsu-produkty/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T14:31:29+00:00"
+  },
+  {
+   "id": "dolina-poobeschala-sdelat-esche-mnogo-interesnogo",
+   "title": "Долина пообещала сделать еще много интересного",
+   "link": "https://lenta.ru/news/2026/12/06/dolina-poobeschala-sdelat-esche-mnogo-interesnogo/",
+   "category": "Культура",
+   "date": "2026-12-06T13:53:00+00:00"
+  },
+  {
+   "id": "fetisov-otsenil-shansy-ovechkina-pobit-rekord-grettski",
+   "title": "Фетисов оценил шансы Овечкина побить рекорд Гретцки",
+   "link": "https://lenta.ru/news/2026/12/06/fetisov-otsenil-shansy-ovechkina-pobit-rekord-grettski/",
+   "category": "Спорт",
+   "date": "2026-12-06T13:47:00+00:00"
+  },
+  {
+   "id": "rossiyan-predosteregli-ot-odnogo-deystviya-v-vyhodnye",
+   "title": "Россиян предостерегли от одного действия в выходные",
+   "link": "https://lenta.ru/news/2026/12/06/rossiyan-predosteregli-ot-odnogo-deystviya-v-vyhodnye/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T13:28:25+00:00"
+  },
   {
    "id": "v-nhl-otsenili-shansy-ovechkina-pobit-rekord-grettski",
    "title": "В НХЛ оценили шансы Овечкина побить рекорд Гретцки",
    "link": "https://lenta.ru/news/2026/12/06/v-nhl-otsenili-shansy-ovechkina-pobit-rekord-grettski/",
    "category": "Спорт",
-   "date": "2026-12-06T12:47:04+00:00"
+   "date": "2026-12-06T12:47:00+00:00"
   },
   {
    "id": "viktoriya-bonya-prizvala-nakazat-blogerov-za-vyskazyvaniya-o-seksualizirovannom-nasilii",
    "title": "Виктория Боня призвала наказать блогеров за высказывания о сексуализированном насилии",
    "link": "https://lenta.ru/news/2026/12/06/viktoriya-bonya-prizvala-nakazat-blogerov-za-vyskazyvaniya-o-seksualizirovannom-nasilii/",
    "category": "Интернет и СМИ",
-   "date": "2026-12-06T12:45:14+00:00"
+   "date": "2026-12-06T12:45:00+00:00"
   },
   {
    "id": "bazhina-vyigrala-sprint-na-pervom-etape-kubka-rossii",
@@ -114,69 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/06/izvestnaya-rossiyskaya-aktrisa-rodila-perventsa-v-44-goda/",
    "category": "Культура",
    "date": "2026-12-06T10:00:00+00:00"
-  },
-  {
-   "id": "kontsert-rossiyskogo-komika-otmenili-v-tadzhikistane-iz-za-seks-skandala",
-   "title": "Концерт российского комика отменили в Таджикистане из-за секс-скандала",
-   "link": "https://lenta.ru/news/2026/12/06/kontsert-rossiyskogo-komika-otmenili-v-tadzhikistane-iz-za-seks-skandala/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-06T09:52:00+00:00"
-  },
-  {
-   "id": "kosmonavt-probezhal-na-mks-marafon",
-   "title": "Космонавт пробежал на МКС марафон",
-   "link": "https://lenta.ru/news/2026/12/06/kosmonavt-probezhal-na-mks-marafon/",
-   "category": "Наука и техника",
-   "date": "2026-12-06T09:48:00+00:00"
-  },
-  {
-   "id": "sem-stran-potrebovali-lishit-rossiyskih-tennisistov-prava-vystupat-v-evrope",
-   "title": "Семь стран потребовали лишить российских теннисистов права выступать в Европе",
-   "link": "https://lenta.ru/news/2026/12/06/sem-stran-potrebovali-lishit-rossiyskih-tennisistov-prava-vystupat-v-evrope/",
-   "category": "Спорт",
-   "date": "2026-12-06T09:45:00+00:00"
-  },
-  {
-   "id": "zhivuschiy-v-rossii-gollandets-opisal-odnu-svoyu-privychku-frazoy-pugaet-russkih",
-   "title": "Живущий в России голландец описал одну свою привычку фразой «пугает русских»",
-   "link": "https://lenta.ru/news/2026/12/06/zhivuschiy-v-rossii-gollandets-opisal-odnu-svoyu-privychku-frazoy-pugaet-russkih/",
-   "category": "Путешествия",
-   "date": "2026-12-06T09:30:00+00:00"
-  },
-  {
-   "id": "egoryan-zavoevala-bronzu-na-etape-gran-pri-vo-frantsii",
-   "title": "Егорян завоевала бронзу на этапе Гран-при во Франции",
-   "link": "https://lenta.ru/news/2026/12/06/egoryan-zavoevala-bronzu-na-etape-gran-pri-vo-frantsii/",
-   "category": "Спорт",
-   "date": "2026-12-06T09:24:51+00:00"
-  },
-  {
-   "id": "brentford-i-manchester-siti-sygrali-vnichyu-v-apl",
-   "title": "«Брентфорд» и «Манчестер Сити» сыграли вничью в АПЛ",
-   "link": "https://lenta.ru/news/2026/12/06/brentford-i-manchester-siti-sygrali-vnichyu-v-apl/",
-   "category": "Спорт",
-   "date": "2026-12-06T09:24:10+00:00"
-  },
-  {
-   "id": "rublev-obygral-medvedeva-v-finale-turnira-wow-cup",
-   "title": "Рублев обыграл Медведева в финале турнира WOW Cup",
-   "link": "https://lenta.ru/news/2026/12/06/rublev-obygral-medvedeva-v-finale-turnira-wow-cup/",
-   "category": "Спорт",
-   "date": "2026-12-06T09:23:19+00:00"
-  },
-  {
-   "id": "borodin-zavoeval-serebro-chempionata-mira-na-korotkoy-vode",
-   "title": "Бородин завоевал серебро чемпионата мира на короткой воде",
-   "link": "https://lenta.ru/news/2026/12/06/borodin-zavoeval-serebro-chempionata-mira-na-korotkoy-vode/",
-   "category": "Спорт",
-   "date": "2026-12-06T09:22:28+00:00"
-  },
-  {
-   "id": "stepanova-vyigrala-mass-start-na-etape-kubka-rossii",
-   "title": "Степанова выиграла масс-старт на этапе Кубка России",
-   "link": "https://lenta.ru/news/2026/12/06/stepanova-vyigrala-mass-start-na-etape-kubka-rossii/",
-   "category": "Спорт",
-   "date": "2026-12-06T09:21:13+00:00"
   }
  ]
 }
