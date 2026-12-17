@@ -1,8 +1,141 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-16T18:45:23.254005+00:00",
+ "updated": "2026-12-17T00:48:40.590090+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "osvobozhdennyy-v-ssha-zhurnalist-oharakterizoval-obvineniya-pravoohranitelnyh-organov",
+   "title": "Освобожденный в США журналист охарактеризовал обвинения правоохранителей",
+   "link": "https://lenta.ru/news/2026/12/17/osvobozhdennyy-v-ssha-zhurnalist-oharakterizoval-obvineniya-pravoohranitelnyh-organov/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-17T00:45:00+00:00"
+  },
+  {
+   "id": "rossiyanka-raskryla-zhestkie-trebovaniya-k-styuardessam-posle-semi-let-raboty",
+   "title": "Россиянка раскрыла жесткие требования к стюардессам после семи лет работы",
+   "link": "https://lenta.ru/news/2026/12/17/rossiyanka-raskryla-zhestkie-trebovaniya-k-styuardessam-posle-semi-let-raboty/",
+   "category": "Путешествия",
+   "date": "2026-12-17T00:30:51+00:00"
+  },
+  {
+   "id": "nazvany-prichiny-otsutstviya-muzhskogo-orgazma-ot-oralnogo-seksa",
+   "title": "Названы причины отсутствия мужского оргазма от орального секса",
+   "link": "https://lenta.ru/news/2026/12/17/nazvany-prichiny-otsutstviya-muzhskogo-orgazma-ot-oralnogo-seksa/",
+   "category": "Забота о себе",
+   "date": "2026-12-17T00:00:23+00:00"
+  },
+  {
+   "id": "uchenye-usomnilis-v-kannibalizme-neandertaltsev-posle-odnoy-nahodki",
+   "title": "Ученые усомнились в каннибализме неандертальцев после одной находки",
+   "link": "https://lenta.ru/news/2026/12/16/uchenye-usomnilis-v-kannibalizme-neandertaltsev-posle-odnoy-nahodki/",
+   "category": "Наука и техника",
+   "date": "2026-12-16T23:16:22+00:00"
+  },
+  {
+   "id": "obnovlyai",
+   "title": "Правила обновления Windows изменились",
+   "link": "https://lenta.ru/news/2026/12/17/obnovlyai/",
+   "category": "Наука и техника",
+   "date": "2026-12-16T23:07:35+00:00"
+  },
+  {
+   "id": "dermatolog-predupredila-o-svyazi-postoyannogo-zuda-s-boleznyami-vnutrennih-organov",
+   "title": "Дерматолог предупредила о связи постоянного зуда с болезнями внутренних органов",
+   "link": "https://lenta.ru/news/2026/12/17/dermatolog-predupredila-o-svyazi-postoyannogo-zuda-s-boleznyami-vnutrennih-organov/",
+   "category": "Забота о себе",
+   "date": "2026-12-16T22:15:00+00:00"
+  },
+  {
+   "id": "v-gollivude-snimut-film-o-zelenskom",
+   "title": "В Голливуде снимут фильм о Зеленском",
+   "link": "https://lenta.ru/news/2026/12/17/v-gollivude-snimut-film-o-zelenskom/",
+   "category": "Культура",
+   "date": "2026-12-16T22:05:00+00:00"
+  },
+  {
+   "id": "izvestnyy-strimer-vyshel-iz-komy-posle-avarii-i-stolknulsya-s-neobychnoy-problemoy",
+   "title": "Известный стример вышел из комы после аварии и столкнулся с необычной проблемой",
+   "link": "https://lenta.ru/news/2026/12/17/izvestnyy-strimer-vyshel-iz-komy-posle-avarii-i-stolknulsya-s-neobychnoy-problemoy/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T22:00:48+00:00"
+  },
+  {
+   "id": "lyudyam-s-bessonnitsey-dali-sovety-po-bystromu-zasypaniyu",
+   "title": "Людям с бессонницей дали советы по быстрому засыпанию",
+   "link": "https://lenta.ru/news/2026/12/17/lyudyam-s-bessonnitsey-dali-sovety-po-bystromu-zasypaniyu/",
+   "category": "Забота о себе",
+   "date": "2026-12-16T22:00:45+00:00"
+  },
+  {
+   "id": "vrach-ob-yasnila-vliyanie-rezkih-perepadov-temperatury-na-serdtse",
+   "title": "Врач объяснила влияние резких перепадов температуры на сердце",
+   "link": "https://lenta.ru/news/2026/12/17/vrach-ob-yasnila-vliyanie-rezkih-perepadov-temperatury-na-serdtse/",
+   "category": "Забота о себе",
+   "date": "2026-12-16T21:51:00+00:00"
+  },
+  {
+   "id": "voditeley-predupredili-ob-opasnosti-kipyatka-i-wd-40-pri-primerzanii-dverey",
+   "title": "Водителей предупредили об опасности кипятка и WD-40 при примерзании дверей",
+   "link": "https://lenta.ru/news/2026/12/16/voditeley-predupredili-ob-opasnosti-kipyatka-i-wd-40-pri-primerzanii-dverey/",
+   "category": "Авто",
+   "date": "2026-12-16T21:48:00+00:00"
+  },
+  {
+   "id": "v-rossii-nashli-effektivnyy-sposob-lecheniya-sindroma-razdrazhennogo-kishechnika",
+   "title": "В России нашли эффективный способ лечения синдрома раздраженного кишечника",
+   "link": "https://lenta.ru/news/2026/12/17/v-rossii-nashli-effektivnyy-sposob-lecheniya-sindroma-razdrazhennogo-kishechnika/",
+   "category": "Наука и техника",
+   "date": "2026-12-16T21:30:20+00:00"
+  },
+  {
+   "id": "iskusstvennyy-intellekt-postavil-pod-ugrozu-sryva-poezdki-rossiyan",
+   "title": "Искусственный интеллект поставил под угрозу срыва поездки россиян",
+   "link": "https://lenta.ru/news/2026/12/17/iskusstvennyy-intellekt-postavil-pod-ugrozu-sryva-poezdki-rossiyan/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T21:16:28+00:00"
+  },
+  {
+   "id": "v-seti-raskryli-istinnoe-otnoshenie-zhiteley-raznyh-stran-k-rossiyanam-i-russkoy-kulture",
+   "title": "В сети раскрыли истинное отношение жителей разных стран к россиянам и русской культуре",
+   "link": "https://lenta.ru/news/2026/12/16/v-seti-raskryli-istinnoe-otnoshenie-zhiteley-raznyh-stran-k-rossiyanam-i-russkoy-kulture/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T20:15:00+00:00"
+  },
+  {
+   "id": "gostinitsa-v-egipte-otvergla-gospitalizatsiyu-rossiyanki-i-ee-docheri-iz-za-otravleniya",
+   "title": "Гостиница в Египте опровергла госпитализацию россиянки и ее дочери из-за отравления",
+   "link": "https://lenta.ru/news/2026/12/16/gostinitsa-v-egipte-otvergla-gospitalizatsiyu-rossiyanki-i-ee-docheri-iz-za-otravleniya/",
+   "category": "Путешествия",
+   "date": "2026-12-16T19:51:00+00:00"
+  },
+  {
+   "id": "skabeeva-ulichila-makrona-v-strahe-pered-putinym",
+   "title": "Скабеева уличила Макрона в страхе перед Путиным",
+   "link": "https://lenta.ru/news/2026/12/16/skabeeva-ulichila-makrona-v-strahe-pered-putinym/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T19:15:00+00:00"
+  },
+  {
+   "id": "v-evrope-predupredili-o-riske-masshtabnyh-kiberatak-v-novogodnie-prazdniki",
+   "title": "В Европе предупредили о риске масштабных кибератак в новогодние праздники",
+   "link": "https://lenta.ru/news/2026/12/16/v-evrope-predupredili-o-riske-masshtabnyh-kiberatak-v-novogodnie-prazdniki/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T19:08:00+00:00"
+  },
+  {
+   "id": "stalo-izvestno-o-zapuske-gigafabriki-akkumulyatorov-pod-kaliningradom",
+   "title": "Стало известно о запуске гигафабрики аккумуляторов под Калининградом",
+   "link": "https://lenta.ru/news/2026/12/16/stalo-izvestno-o-zapuske-gigafabriki-akkumulyatorov-pod-kaliningradom/",
+   "category": "Наука и техника",
+   "date": "2026-12-16T19:00:00+00:00"
+  },
+  {
+   "id": "rukovodstvo-pervogo-kanala-vstretilo-osvobozhdennogo-v-ssha-zhurnalista",
+   "title": "Руководство Первого канала встретило освобожденного в США журналиста",
+   "link": "https://lenta.ru/news/2026/12/16/rukovodstvo-pervogo-kanala-vstretilo-osvobozhdennogo-v-ssha-zhurnalista/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T18:50:00+00:00"
+  },
   {
    "id": "rezhisser-inoagent-zvyagintsev-poluchil-grazhdanstvo-moldavii",
    "title": "Режиссер-иноагент Звягинцев получил гражданство Молдавии",
@@ -44,139 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/16/nazvan-sposob-sohranit-elastichnost-sosudov/",
    "category": "Наука и техника",
    "date": "2026-12-16T17:39:00+00:00"
-  },
-  {
-   "id": "v-rossii-prizvali-ne-davat-stsenu-gruppe-tatu",
-   "title": "В России призвали не давать сцену группе «Тату»",
-   "link": "https://lenta.ru/news/2026/12/16/v-rossii-prizvali-ne-davat-stsenu-gruppe-tatu/",
-   "category": "Культура",
-   "date": "2026-12-16T17:33:09+00:00"
-  },
-  {
-   "id": "menshikov-zayavil-ob-otvraschenii-iz-za-blogerskogo-skandala-s-nasiliem",
-   "title": "Меньшиков заявил об отвращении из-за блогерского скандала с насилием",
-   "link": "https://lenta.ru/news/2026/12/16/menshikov-zayavil-ob-otvraschenii-iz-za-blogerskogo-skandala-s-nasiliem/",
-   "category": "Культура",
-   "date": "2026-12-16T17:32:00+00:00"
-  },
-  {
-   "id": "nazvana-idealnaya-zamenu-mayonezu-na-novogodnem-stole",
-   "title": "Названа идеальная замена майонезу на новогоднем столе",
-   "link": "https://lenta.ru/news/2026/12/16/nazvana-idealnaya-zamenu-mayonezu-na-novogodnem-stole/",
-   "category": "Забота о себе",
-   "date": "2026-12-16T17:29:00+00:00"
-  },
-  {
-   "id": "putin-dast-pribavku-k-pensii-rezhisseru-filma-budte-moim-muzhem",
-   "title": "Путин даст прибавку к пенсии режиссеру фильма «Будьте моим мужем»",
-   "link": "https://lenta.ru/news/2026/12/16/putin-dast-pribavku-k-pensii-rezhisseru-filma-budte-moim-muzhem/",
-   "category": "Культура",
-   "date": "2026-12-16T17:22:00+00:00"
-  },
-  {
-   "id": "ikornyy-somelie-nazval-glavnye-oshibki-pri-pokupke-ikry-k-novomu-godu",
-   "title": "Икорный сомелье назвал главные ошибки при покупке икры к Новому году",
-   "link": "https://lenta.ru/news/2026/12/16/ikornyy-somelie-nazval-glavnye-oshibki-pri-pokupke-ikry-k-novomu-godu/",
-   "category": "Забота о себе",
-   "date": "2026-12-16T17:18:00+00:00"
-  },
-  {
-   "id": "goblin-nazval-detskim-sadom-povedenie-evropeyskih-liderov-na-g20",
-   "title": "Гоблин назвал детским садом поведение европейских лидеров на G20",
-   "link": "https://lenta.ru/news/2026/12/16/goblin-nazval-detskim-sadom-povedenie-evropeyskih-liderov-na-g20/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-16T17:18:00+00:00"
-  },
-  {
-   "id": "desyatiletniy-turist-ruhnul-s-gory-v-italii-i-ne-vyzhil",
-   "title": "Десятилетний турист рухнул с горы в Италии и не выжил",
-   "link": "https://lenta.ru/news/2026/12/16/desyatiletniy-turist-ruhnul-s-gory-v-italii-i-ne-vyzhil/",
-   "category": "Путешествия",
-   "date": "2026-12-16T17:11:00+00:00"
-  },
-  {
-   "id": "sedokova-zayavila-ob-ustalosti-ot-travli-i-straha",
-   "title": "Седокова заявила об усталости от травли и страха",
-   "link": "https://lenta.ru/news/2026/12/16/sedokova-zayavila-ob-ustalosti-ot-travli-i-straha/",
-   "category": "Культура",
-   "date": "2026-12-16T17:09:00+00:00"
-  },
-  {
-   "id": "iphone-fail",
-   "title": "Названы главные провалы iPhone",
-   "link": "https://lenta.ru/news/2026/12/16/iphone-fail/",
-   "category": "Наука и техника",
-   "date": "2026-12-16T16:57:00+00:00"
-  },
-  {
-   "id": "v-seti-voshitilis-otvetom-lavrova-na-slova-kantslera-mertsa-o-rossii-na-g20",
-   "title": "В сети восхитились ответом Лаврова на слова канцлера Мерца о России на G20",
-   "link": "https://lenta.ru/news/2026/12/16/v-seti-voshitilis-otvetom-lavrova-na-slova-kantslera-mertsa-o-rossii-na-g20/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-16T16:38:00+00:00"
-  },
-  {
-   "id": "dietolog-dala-sovet-zhelayuschim-izbezhat-novogodnego-pereedaniya",
-   "title": "Диетолог дала совет желающим избежать новогоднего переедания",
-   "link": "https://lenta.ru/news/2026/12/16/dietolog-dala-sovet-zhelayuschim-izbezhat-novogodnego-pereedaniya/",
-   "category": "Забота о себе",
-   "date": "2026-12-16T16:30:00+00:00"
-  },
-  {
-   "id": "nazvan-poleznyy-produkt-dlya-snizheniya-riska-razvitiya-diabeta",
-   "title": "Назван полезный продукт для снижения риска развития диабета",
-   "link": "https://lenta.ru/news/2026/12/16/nazvan-poleznyy-produkt-dlya-snizheniya-riska-razvitiya-diabeta/",
-   "category": "Наука и техника",
-   "date": "2026-12-16T16:18:00+00:00"
-  },
-  {
-   "id": "populyarnyy-rossiyskiy-bloger-vpervye-stal-ottsom",
-   "title": "Популярный российский блогер впервые стал отцом",
-   "link": "https://lenta.ru/news/2026/12/16/populyarnyy-rossiyskiy-bloger-vpervye-stal-ottsom/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-16T16:14:00+00:00"
-  },
-  {
-   "id": "rossiyanam-raskryli-glavnye-ulovki-avtosalonov-po-navyazyvaniyu-uslug",
-   "title": "Россиянам раскрыли главные уловки автосалонов по навязыванию услуг",
-   "link": "https://lenta.ru/news/2026/12/16/rossiyanam-raskryli-glavnye-ulovki-avtosalonov-po-navyazyvaniyu-uslug/",
-   "category": "Авто",
-   "date": "2026-12-16T16:13:00+00:00"
-  },
-  {
-   "id": "benksi-predstavil-svoyu-novuyu-rabotu",
-   "title": "Бэнкси представил свою новую работу",
-   "link": "https://lenta.ru/news/2026/12/16/benksi-predstavil-svoyu-novuyu-rabotu/",
-   "category": "Культура",
-   "date": "2026-12-16T16:12:00+00:00"
-  },
-  {
-   "id": "rossiyanam-rasskazali-o-sposobah-izbezhat-moshennikov-v-puteshestvii",
-   "title": "Россиянам рассказали о способах избежать мошенников в путешествии",
-   "link": "https://lenta.ru/news/2026/12/16/rossiyanam-rasskazali-o-sposobah-izbezhat-moshennikov-v-puteshestvii/",
-   "category": "Путешествия",
-   "date": "2026-12-16T16:00:00+00:00"
-  },
-  {
-   "id": "pornoaktrisu-poprosili-prikryt-ogromnuyu-grud-v-samolete",
-   "title": "Порноактрису попросили в самолете прикрыть огромную грудь",
-   "link": "https://lenta.ru/news/2026/12/16/pornoaktrisu-poprosili-prikryt-ogromnuyu-grud-v-samolete/",
-   "category": "Путешествия",
-   "date": "2026-12-16T15:40:00+00:00"
-  },
-  {
-   "id": "gran-turismo-7",
-   "title": "Gran Turismo 7 продолжит получать крупные обновления",
-   "link": "https://lenta.ru/news/2026/12/16/gran-turismo-7/",
-   "category": "Наука и техника",
-   "date": "2026-12-16T15:39:15+00:00"
-  },
-  {
-   "id": "toilet-paper",
-   "title": "Раскрыта неожиданная опасность туалетной бумаги в холодильнике",
-   "link": "https://lenta.ru/news/2026/12/16/toilet-paper/",
-   "category": "Наука и техника",
-   "date": "2026-12-16T15:33:00+00:00"
   }
  ]
 }
