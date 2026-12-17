@@ -1,8 +1,71 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-17T19:36:40.578813+00:00",
+ "updated": "2026-12-17T23:27:11.305050+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "wd40",
+   "title": "Раскрыты ошибки при использовании популярной смазки",
+   "link": "https://lenta.ru/news/2026/12/18/wd40/",
+   "category": "Наука и техника",
+   "date": "2026-12-17T23:01:55+00:00"
+  },
+  {
+   "id": "pokinuvshaya-rossiyu-zhurnalistka-rasskazala-o-prieme-antidepressantov",
+   "title": "Покинувшая Россию журналистка рассказала о приеме антидепрессантов",
+   "link": "https://lenta.ru/news/2026/12/18/pokinuvshaya-rossiyu-zhurnalistka-rasskazala-o-prieme-antidepressantov/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-17T22:00:08+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-ob-opasnosti-seksa-iz-chuvstva-supruzheskogo-dolga",
+   "title": "Россиян предупредили об опасности секса из чувства супружеского долга",
+   "link": "https://lenta.ru/news/2026/12/18/rossiyan-predupredili-ob-opasnosti-seksa-iz-chuvstva-supruzheskogo-dolga/",
+   "category": "Забота о себе",
+   "date": "2026-12-17T22:00:05+00:00"
+  },
+  {
+   "id": "uchenye-sozdali-molekulu-dlya-unichtozheniya-rakovyh-opuholey",
+   "title": "Ученые создали молекулу для уничтожения раковых опухолей",
+   "link": "https://lenta.ru/news/2026/12/18/uchenye-sozdali-molekulu-dlya-unichtozheniya-rakovyh-opuholey/",
+   "category": "Наука и техника",
+   "date": "2026-12-17T21:30:33+00:00"
+  },
+  {
+   "id": "long-bali-otdih",
+   "title": "«Колхоз с высокими ценами и фиговой едой». Почему российские туристы разочаровались в отдыхе на Бали",
+   "link": "https://lenta.ru/news/2026/12/18/long-bali-otdih/",
+   "category": "Путешествия",
+   "date": "2026-12-17T21:01:10+00:00"
+  },
+  {
+   "id": "fonarik-v-sumke-pilota-stal-prichinoy-vozvrascheniya-samoleta-v-rim",
+   "title": "Фонарик в сумке пилота стал причиной возвращения самолета в Рим",
+   "link": "https://lenta.ru/news/2026/12/17/fonarik-v-sumke-pilota-stal-prichinoy-vozvrascheniya-samoleta-v-rim/",
+   "category": "Путешествия",
+   "date": "2026-12-17T20:44:00+00:00"
+  },
+  {
+   "id": "bloger-iz-germanii-raskryl-vpechatleniya-ot-poezdki-v-rossiyskom-poezde-dalnego-sledovaniya",
+   "title": "Блогер из Германии раскрыл впечатления от поездки в российском поезде дальнего следования",
+   "link": "https://lenta.ru/news/2026/12/17/bloger-iz-germanii-raskryl-vpechatleniya-ot-poezdki-v-rossiyskom-poezde-dalnego-sledovaniya/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-17T20:15:00+00:00"
+  },
+  {
+   "id": "gosdep-ssha-prinyal-ekstrennoe-reshenie-iz-za-vozmozhnogo-vzloma",
+   "title": "Госдеп США принял экстренное решение из-за возможного взлома",
+   "link": "https://lenta.ru/news/2026/12/18/gosdep-ssha-prinyal-ekstrennoe-reshenie-iz-za-vozmozhnogo-vzloma/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-17T20:01:00+00:00"
+  },
+  {
+   "id": "muzhchina-otpravil-zhenschinu-myt-posudu-i-lishilsya-raboty",
+   "title": "Мужчина отправил женщину мыть посуду и лишился работы",
+   "link": "https://lenta.ru/news/2026/12/17/muzhchina-otpravil-zhenschinu-myt-posudu-i-lishilsya-raboty/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-17T19:47:00+00:00"
+  },
   {
    "id": "dietolog-reabilitirovala-yaytsa",
    "title": "Диетолог реабилитировала яйца",
@@ -114,69 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/17/apple-vision-pro/",
    "category": "Наука и техника",
    "date": "2026-12-17T16:18:00+00:00"
-  },
-  {
-   "id": "turist-ushel-pod-vodu-na-glazah-u-druzey-v-tailande",
-   "title": "Турист ушел под воду на глазах у друзей в Таиланде",
-   "link": "https://lenta.ru/news/2026/12/17/turist-ushel-pod-vodu-na-glazah-u-druzey-v-tailande/",
-   "category": "Путешествия",
-   "date": "2026-12-17T16:03:00+00:00"
-  },
-  {
-   "id": "kamerton",
-   "title": "Белоусов анонсировал создание нового ракетного комплекса",
-   "link": "https://lenta.ru/news/2026/12/17/kamerton/",
-   "category": "Наука и техника",
-   "date": "2026-12-17T15:43:24+00:00"
-  },
-  {
-   "id": "syn-yuriya-nikulina-priznalsya-v-obidah-na-ottsa",
-   "title": "Сын Юрия Никулина признался в обидах на отца",
-   "link": "https://lenta.ru/news/2026/12/17/syn-yuriya-nikulina-priznalsya-v-obidah-na-ottsa/",
-   "category": "Культура",
-   "date": "2026-12-17T15:34:00+00:00"
-  },
-  {
-   "id": "nazvana-glavnaya-oshibka-v-pitanii-bolshinstva-lyudey",
-   "title": "Названа главная ошибка в питании большинства людей",
-   "link": "https://lenta.ru/news/2026/12/17/nazvana-glavnaya-oshibka-v-pitanii-bolshinstva-lyudey/",
-   "category": "Наука и техника",
-   "date": "2026-12-17T15:31:00+00:00"
-  },
-  {
-   "id": "gastroenterolog-nazval-vyzyvayuschie-gazy-sochetaniya-produktov-na-novogodnem-stole",
-   "title": "Гастроэнтеролог назвал вызывающие газы сочетания продуктов на новогоднем столе",
-   "link": "https://lenta.ru/news/2026/12/17/gastroenterolog-nazval-vyzyvayuschie-gazy-sochetaniya-produktov-na-novogodnem-stole/",
-   "category": "Забота о себе",
-   "date": "2026-12-17T15:26:00+00:00"
-  },
-  {
-   "id": "komik-emigrant-poshutil-o-snizhayuschihsya-posle-pereezda-iz-rossii-ozhidaniyah",
-   "title": "Комик-эмигрант пошутил о снижающихся после переезда из России ожиданиях",
-   "link": "https://lenta.ru/news/2026/12/17/komik-emigrant-poshutil-o-snizhayuschihsya-posle-pereezda-iz-rossii-ozhidaniyah/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-17T15:14:00+00:00"
-  },
-  {
-   "id": "silver-palace",
-   "title": "Игра Silver Palace удивила оптимизацией на Unreal Engine 5",
-   "link": "https://lenta.ru/news/2026/12/17/silver-palace/",
-   "category": "Наука и техника",
-   "date": "2026-12-17T15:11:25+00:00"
-  },
-  {
-   "id": "raskryta-data-vozmozhnogo-vozobnovleniya-pryamyh-pereletov-iz-rossii-v-malayziyu",
-   "title": "Раскрыта дата возможного возобновления прямых перелетов из России в Малайзию",
-   "link": "https://lenta.ru/news/2026/12/17/raskryta-data-vozmozhnogo-vozobnovleniya-pryamyh-pereletov-iz-rossii-v-malayziyu/",
-   "category": "Путешествия",
-   "date": "2026-12-17T15:01:00+00:00"
-  },
-  {
-   "id": "windows-features",
-   "title": "Названы важные функции Windows",
-   "link": "https://lenta.ru/news/2026/12/17/windows-features/",
-   "category": "Наука и техника",
-   "date": "2026-12-17T14:44:08+00:00"
   }
  ]
 }
