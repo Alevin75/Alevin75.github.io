@@ -1,8 +1,169 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-17T23:27:11.305050+00:00",
+ "updated": "2026-12-18T04:41:30.199707+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "srazu-tri-mashiny-provalili-krash-testy",
+   "title": "Сразу три машины провалили краш-тесты",
+   "link": "https://lenta.ru/news/2026/12/18/srazu-tri-mashiny-provalili-krash-testy/",
+   "category": "Авто",
+   "date": "2026-12-18T04:31:21+00:00"
+  },
+  {
+   "id": "rossiyanam-perechislili-uhudshayuschie-zrenie-privychki",
+   "title": "Россиянам перечислили ухудшающие зрение привычки",
+   "link": "https://lenta.ru/news/2026/12/18/rossiyanam-perechislili-uhudshayuschie-zrenie-privychki/",
+   "category": "Наука и техника",
+   "date": "2026-12-18T04:31:17+00:00"
+  },
+  {
+   "id": "rossiyanin-pobyval-v-phenyane-i-rasskazal-o-treh-zhestkih-tabu",
+   "title": "Россиянин побывал в Пхеньяне и рассказал о трех жестких табу",
+   "link": "https://lenta.ru/news/2026/12/18/rossiyanin-pobyval-v-phenyane-i-rasskazal-o-treh-zhestkih-tabu/",
+   "category": "Путешествия",
+   "date": "2026-12-18T04:31:13+00:00"
+  },
+  {
+   "id": "inostranets-rasskazal-ob-udivivshey-ego-privychke-rossiyan",
+   "title": "Иностранец рассказал об удивившей его привычке россиян",
+   "link": "https://lenta.ru/news/2026/12/18/inostranets-rasskazal-ob-udivivshey-ego-privychke-rossiyan/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-18T04:31:05+00:00"
+  },
+  {
+   "id": "burunov-rasskazal-o-zaprete-vrachey",
+   "title": "Бурунов рассказал о запрете врачей",
+   "link": "https://lenta.ru/news/2026/12/18/burunov-rasskazal-o-zaprete-vrachey/",
+   "category": "Культура",
+   "date": "2026-12-18T04:20:00+00:00"
+  },
+  {
+   "id": "somnolog-dala-sovety-dlya-legkogo-pod-ema-po-utram",
+   "title": "Сомнолог дала советы для легкого подъема по утрам",
+   "link": "https://lenta.ru/news/2026/12/18/somnolog-dala-sovety-dlya-legkogo-pod-ema-po-utram/",
+   "category": "Забота о себе",
+   "date": "2026-12-18T04:16:25+00:00"
+  },
+  {
+   "id": "vrach-osadil-hvastayuschihsya-dolgim-polovym-aktom-muzhchin",
+   "title": "Врач осадил хвастающихся долгим половым актом мужчин",
+   "link": "https://lenta.ru/news/2026/12/18/vrach-osadil-hvastayuschihsya-dolgim-polovym-aktom-muzhchin/",
+   "category": "Забота о себе",
+   "date": "2026-12-18T04:01:05+00:00"
+  },
+  {
+   "id": "uchenye-zayavili-o-svyazi-depressii-s-uskorennym-stareniem-mozga",
+   "title": "Ученые заявили о связи депрессии с ускоренным старением мозга",
+   "link": "https://lenta.ru/news/2026/12/18/uchenye-zayavili-o-svyazi-depressii-s-uskorennym-stareniem-mozga/",
+   "category": "Забота о себе",
+   "date": "2026-12-18T03:56:00+00:00"
+  },
+  {
+   "id": "windows-urgent",
+   "title": "Windows призвали экстренно обновить",
+   "link": "https://lenta.ru/news/2026/12/18/windows-urgent/",
+   "category": "Наука и техника",
+   "date": "2026-12-18T03:30:56+00:00"
+  },
+  {
+   "id": "rossiyanam-nazvali-sposob-ne-perepit-za-novogodnim-stolom",
+   "title": "Россиянам назвали способ не перепить за новогодним столом",
+   "link": "https://lenta.ru/news/2026/12/18/rossiyanam-nazvali-sposob-ne-perepit-za-novogodnim-stolom/",
+   "category": "Забота о себе",
+   "date": "2026-12-18T03:04:41+00:00"
+  },
+  {
+   "id": "devushka-vzyala-v-ruki-telefon-muzha-i-nashla-srazu-14-kramolnyh-perepisok",
+   "title": "Девушка взяла в руки телефон мужа и нашла сразу 14 крамольных переписок",
+   "link": "https://lenta.ru/news/2026/12/18/devushka-vzyala-v-ruki-telefon-muzha-i-nashla-srazu-14-kramolnyh-perepisok/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-18T03:04:00+00:00"
+  },
+  {
+   "id": "glava-renault-obrushilsya-s-kritikoy-na-politiku-es-v-otnoshenii-avtoproma",
+   "title": "Глава Renault обрушился с критикой на политику ЕС в отношении автопрома",
+   "link": "https://lenta.ru/news/2026/12/18/glava-renault-obrushilsya-s-kritikoy-na-politiku-es-v-otnoshenii-avtoproma/",
+   "category": "Авто",
+   "date": "2026-12-18T02:32:00+00:00"
+  },
+  {
+   "id": "rossiyanka-nazvala-10-neobychnyh-privychek-kitayskih-pensionerov",
+   "title": "Россиянка назвала 10 необычных привычек китайских пенсионеров",
+   "link": "https://lenta.ru/news/2026/12/18/rossiyanka-nazvala-10-neobychnyh-privychek-kitayskih-pensionerov/",
+   "category": "Путешествия",
+   "date": "2026-12-18T02:31:58+00:00"
+  },
+  {
+   "id": "muzhchinam-ob-yasnili-vnezapnoe-ischeznovenie-erektsii-v-novogodnyuyu-noch",
+   "title": "Мужчинам объяснили внезапное исчезновение эрекции в новогоднюю ночь",
+   "link": "https://lenta.ru/news/2026/12/18/muzhchinam-ob-yasnili-vnezapnoe-ischeznovenie-erektsii-v-novogodnyuyu-noch/",
+   "category": "Забота о себе",
+   "date": "2026-12-18T02:31:54+00:00"
+  },
+  {
+   "id": "v-britanii-nazvali-stranu-goda",
+   "title": "В Британии назвали страну года",
+   "link": "https://lenta.ru/news/2026/12/18/v-britanii-nazvali-stranu-goda/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-18T02:07:43+00:00"
+  },
+  {
+   "id": "psiholog-nazvala-sposoby-spravitsya-s-prednovogodney-ustalostyu",
+   "title": "Психолог назвала способы справиться с предновогодней усталостью",
+   "link": "https://lenta.ru/news/2026/12/17/psiholog-nazvala-sposoby-spravitsya-s-prednovogodney-ustalostyu/",
+   "category": "Забота о себе",
+   "date": "2026-12-18T02:01:11+00:00"
+  },
+  {
+   "id": "nayden-sposob-lecheniya-zabolevaniy-glaz-bez-ukolov",
+   "title": "Найден способ лечения заболеваний глаз без уколов",
+   "link": "https://lenta.ru/news/2026/12/18/nayden-sposob-lecheniya-zabolevaniy-glaz-bez-ukolov/",
+   "category": "Наука и техника",
+   "date": "2026-12-18T01:13:37+00:00"
+  },
+  {
+   "id": "zamuchennaya-postoyannymi-pererabotkami-devushka-elegantno-prouchila-nedalekuyu-nachalnitsu",
+   "title": "Замученная постоянными переработками девушка элегантно проучила недалекую начальницу",
+   "link": "https://lenta.ru/news/2026/12/18/zamuchennaya-postoyannymi-pererabotkami-devushka-elegantno-prouchila-nedalekuyu-nachalnitsu/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-18T01:00:30+00:00"
+  },
+  {
+   "id": "long-kvs",
+   "title": "Советник Зеленского пожаловался на российские дроны необычной формы. Что из себя представляет новый беспилотник «княжеской» серии?",
+   "link": "https://lenta.ru/news/2026/12/18/long-kvs/",
+   "category": "Наука и техника",
+   "date": "2026-12-18T00:39:00+00:00"
+  },
+  {
+   "id": "rossiyanka-ispytala-kulturnoe-potryasenie-ot-uzhina-v-paname",
+   "title": "Россиянка испытала культурное потрясение от ужина в Панаме",
+   "link": "https://lenta.ru/news/2026/12/18/rossiyanka-ispytala-kulturnoe-potryasenie-ot-uzhina-v-paname/",
+   "category": "Путешествия",
+   "date": "2026-12-18T00:31:30+00:00"
+  },
+  {
+   "id": "moshenniki-pridumali-novuyu-shemu-obmana-pered-novym-godom",
+   "title": "Мошенники придумали новую схему обмана перед Новым годом",
+   "link": "https://lenta.ru/news/2026/12/18/moshenniki-pridumali-novuyu-shemu-obmana-pered-novym-godom/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-18T00:20:00+00:00"
+  },
+  {
+   "id": "nazvana-neozhidannaya-svyaz-mezhdu-seksom-i-odnim-pokazatelem-krovi",
+   "title": "Названа неожиданная связь между сексом и одним показателем крови",
+   "link": "https://lenta.ru/news/2026/12/18/nazvana-neozhidannaya-svyaz-mezhdu-seksom-i-odnim-pokazatelem-krovi/",
+   "category": "Забота о себе",
+   "date": "2026-12-18T00:00:19+00:00"
+  },
+  {
+   "id": "odarennaya-sobaka-god-morochila-golovu-hozyainu-radi-lakomstv",
+   "title": "Одаренная собака год морочила голову хозяину ради лакомств",
+   "link": "https://lenta.ru/news/2026/12/18/odarennaya-sobaka-god-morochila-golovu-hozyainu-radi-lakomstv/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-17T23:30:34+00:00"
+  },
   {
    "id": "wd40",
    "title": "Раскрыты ошибки при использовании популярной смазки",
@@ -16,167 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/18/pokinuvshaya-rossiyu-zhurnalistka-rasskazala-o-prieme-antidepressantov/",
    "category": "Интернет и СМИ",
    "date": "2026-12-17T22:00:08+00:00"
-  },
-  {
-   "id": "rossiyan-predupredili-ob-opasnosti-seksa-iz-chuvstva-supruzheskogo-dolga",
-   "title": "Россиян предупредили об опасности секса из чувства супружеского долга",
-   "link": "https://lenta.ru/news/2026/12/18/rossiyan-predupredili-ob-opasnosti-seksa-iz-chuvstva-supruzheskogo-dolga/",
-   "category": "Забота о себе",
-   "date": "2026-12-17T22:00:05+00:00"
-  },
-  {
-   "id": "uchenye-sozdali-molekulu-dlya-unichtozheniya-rakovyh-opuholey",
-   "title": "Ученые создали молекулу для уничтожения раковых опухолей",
-   "link": "https://lenta.ru/news/2026/12/18/uchenye-sozdali-molekulu-dlya-unichtozheniya-rakovyh-opuholey/",
-   "category": "Наука и техника",
-   "date": "2026-12-17T21:30:33+00:00"
-  },
-  {
-   "id": "long-bali-otdih",
-   "title": "«Колхоз с высокими ценами и фиговой едой». Почему российские туристы разочаровались в отдыхе на Бали",
-   "link": "https://lenta.ru/news/2026/12/18/long-bali-otdih/",
-   "category": "Путешествия",
-   "date": "2026-12-17T21:01:10+00:00"
-  },
-  {
-   "id": "fonarik-v-sumke-pilota-stal-prichinoy-vozvrascheniya-samoleta-v-rim",
-   "title": "Фонарик в сумке пилота стал причиной возвращения самолета в Рим",
-   "link": "https://lenta.ru/news/2026/12/17/fonarik-v-sumke-pilota-stal-prichinoy-vozvrascheniya-samoleta-v-rim/",
-   "category": "Путешествия",
-   "date": "2026-12-17T20:44:00+00:00"
-  },
-  {
-   "id": "bloger-iz-germanii-raskryl-vpechatleniya-ot-poezdki-v-rossiyskom-poezde-dalnego-sledovaniya",
-   "title": "Блогер из Германии раскрыл впечатления от поездки в российском поезде дальнего следования",
-   "link": "https://lenta.ru/news/2026/12/17/bloger-iz-germanii-raskryl-vpechatleniya-ot-poezdki-v-rossiyskom-poezde-dalnego-sledovaniya/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-17T20:15:00+00:00"
-  },
-  {
-   "id": "gosdep-ssha-prinyal-ekstrennoe-reshenie-iz-za-vozmozhnogo-vzloma",
-   "title": "Госдеп США принял экстренное решение из-за возможного взлома",
-   "link": "https://lenta.ru/news/2026/12/18/gosdep-ssha-prinyal-ekstrennoe-reshenie-iz-za-vozmozhnogo-vzloma/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-17T20:01:00+00:00"
-  },
-  {
-   "id": "muzhchina-otpravil-zhenschinu-myt-posudu-i-lishilsya-raboty",
-   "title": "Мужчина отправил женщину мыть посуду и лишился работы",
-   "link": "https://lenta.ru/news/2026/12/17/muzhchina-otpravil-zhenschinu-myt-posudu-i-lishilsya-raboty/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-17T19:47:00+00:00"
-  },
-  {
-   "id": "dietolog-reabilitirovala-yaytsa",
-   "title": "Диетолог реабилитировала яйца",
-   "link": "https://lenta.ru/news/2026/12/17/dietolog-reabilitirovala-yaytsa/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-17T19:17:00+00:00"
-  },
-  {
-   "id": "v-italii-zagovorili-ob-opasnosti-zelenskogo",
-   "title": "В Италии заговорили об опасности Зеленского",
-   "link": "https://lenta.ru/news/2026/12/17/v-italii-zagovorili-ob-opasnosti-zelenskogo/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-17T18:26:00+00:00"
-  },
-  {
-   "id": "vdova-mihaila-kruga-raskryla-tsennyy-sovet-shaman",
-   "title": "Вдова Михаила Круга раскрыла ценный совет SHAMAN",
-   "link": "https://lenta.ru/news/2026/12/17/vdova-mihaila-kruga-raskryla-tsennyy-sovet-shaman/",
-   "category": "Культура",
-   "date": "2026-12-17T18:22:00+00:00"
-  },
-  {
-   "id": "zhivuschaya-v-italii-rossiyanka-prinesla-v-ofis-tri-kilogramma-olivie-i-raskryla-reaktsiyu-kolleg",
-   "title": "Живущая в Италии россиянка принесла в офис три килограмма оливье и раскрыла реакцию коллег",
-   "link": "https://lenta.ru/news/2026/12/17/zhivuschaya-v-italii-rossiyanka-prinesla-v-ofis-tri-kilogramma-olivie-i-raskryla-reaktsiyu-kolleg/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-17T18:16:00+00:00"
-  },
-  {
-   "id": "zhurnalist-zadal-makronu-vopros-posle-zayavleniya-v-adres-rossii",
-   "title": "Журналист задал Макрону вопрос после обвинения в адрес России",
-   "link": "https://lenta.ru/news/2026/12/17/zhurnalist-zadal-makronu-vopros-posle-zayavleniya-v-adres-rossii/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-17T18:13:00+00:00"
-  },
-  {
-   "id": "proktolog-nazval-tri-luchshih-treka-dlya-kolonoskopii",
-   "title": "Проктолог назвал три лучших трека для колоноскопии",
-   "link": "https://lenta.ru/news/2026/12/17/proktolog-nazval-tri-luchshih-treka-dlya-kolonoskopii/",
-   "category": "Забота о себе",
-   "date": "2026-12-17T18:00:00+00:00"
-  },
-  {
-   "id": "owen-advices",
-   "title": "Раскрыто назначение разных уровней в духовке",
-   "link": "https://lenta.ru/news/2026/12/17/owen-advices/",
-   "category": "Наука и техника",
-   "date": "2026-12-17T17:33:00+00:00"
-  },
-  {
-   "id": "nazvany-pyat-samyh-strannyh-priznakov-idealnogo-zdorovya",
-   "title": "Названы пять самых странных признаков идеального здоровья",
-   "link": "https://lenta.ru/news/2026/12/17/nazvany-pyat-samyh-strannyh-priznakov-idealnogo-zdorovya/",
-   "category": "Забота о себе",
-   "date": "2026-12-17T17:33:00+00:00"
-  },
-  {
-   "id": "pereehavshiy-v-izrail-byvshiy-veduschiy-pervogo-kanala-zayavil-o-vazhnosti-moskvy-dlya-nego",
-   "title": "Переехавший в Израиль бывший ведущий Первого канала заявил о важности Москвы для него",
-   "link": "https://lenta.ru/news/2026/12/17/pereehavshiy-v-izrail-byvshiy-veduschiy-pervogo-kanala-zayavil-o-vazhnosti-moskvy-dlya-nego/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-17T17:19:00+00:00"
-  },
-  {
-   "id": "pyat-samoletov-v-ssha-ob-yavili-chs-iz-za-turbulentnosti",
-   "title": "Пять самолетов в США объявили ЧС из-за турбулентности",
-   "link": "https://lenta.ru/news/2026/12/17/pyat-samoletov-v-ssha-ob-yavili-chs-iz-za-turbulentnosti/",
-   "category": "Путешествия",
-   "date": "2026-12-17T17:01:00+00:00"
-  },
-  {
-   "id": "nayden-prostoy-sposob-uluchshit-kachestvo-sna",
-   "title": "Найден простой способ улучшить качество сна",
-   "link": "https://lenta.ru/news/2026/12/17/nayden-prostoy-sposob-uluchshit-kachestvo-sna/",
-   "category": "Наука и техника",
-   "date": "2026-12-17T16:55:00+00:00"
-  },
-  {
-   "id": "yurist-dal-rossiyanam-vazhnye-sovety-po-pokupke-novoy-mashiny",
-   "title": "Юрист дал россиянам важные советы по покупке новой машины",
-   "link": "https://lenta.ru/news/2026/12/17/yurist-dal-rossiyanam-vazhnye-sovety-po-pokupke-novoy-mashiny/",
-   "category": "Авто",
-   "date": "2026-12-17T16:53:23+00:00"
-  },
-  {
-   "id": "sokolovskiy-nazval-katorgoy-vossoedinenie-gruppy-bis",
-   "title": "Соколовский назвал каторгой воссоединение группы «БиС»",
-   "link": "https://lenta.ru/news/2026/12/17/sokolovskiy-nazval-katorgoy-vossoedinenie-gruppy-bis/",
-   "category": "Культура",
-   "date": "2026-12-17T16:47:21+00:00"
-  },
-  {
-   "id": "vrach-raskryla-bezopasnuyu-portsiyu-ikry-v-prazdniki",
-   "title": "Врач раскрыла безопасную порцию икры в праздники",
-   "link": "https://lenta.ru/news/2026/12/17/vrach-raskryla-bezopasnuyu-portsiyu-ikry-v-prazdniki/",
-   "category": "Забота о себе",
-   "date": "2026-12-17T16:31:00+00:00"
-  },
-  {
-   "id": "poprobovavshaya-v-zhizni-vse-sobchak-nazvala-sposob-opredelit-vkusnuyu-edu",
-   "title": "«Попробовавшая в жизни все» Собчак назвала способ определить вкусную еду",
-   "link": "https://lenta.ru/news/2026/12/17/poprobovavshaya-v-zhizni-vse-sobchak-nazvala-sposob-opredelit-vkusnuyu-edu/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-17T16:28:00+00:00"
-  },
-  {
-   "id": "apple-vision-pro",
-   "title": "Apple открестилась от провального устройства",
-   "link": "https://lenta.ru/news/2026/12/17/apple-vision-pro/",
-   "category": "Наука и техника",
-   "date": "2026-12-17T16:18:00+00:00"
   }
  ]
 }
