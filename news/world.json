@@ -1,8 +1,50 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-19T18:12:11.763591+00:00",
+ "updated": "2026-12-19T21:56:33.968398+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "mototsiklist-ukral-telefon-zhurnalistki-i-transliroval-svoe-begstvo-na-tv",
+   "title": "Мотоциклист украл телефон журналистки и транслировал свое бегство на ТВ",
+   "link": "https://lenta.ru/news/2026/12/20/mototsiklist-ukral-telefon-zhurnalistki-i-transliroval-svoe-begstvo-na-tv/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T21:22:00+00:00"
+  },
+  {
+   "id": "snimok-s-putinym-vklyuchili-v-podborku-glavnyh-foto-2026-goda",
+   "title": "Снимок с Путиным включили в подборку главных фото 2026 года",
+   "link": "https://lenta.ru/news/2026/12/19/snimok-s-putinym-vklyuchili-v-podborku-glavnyh-foto-2026-goda/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T19:51:00+00:00"
+  },
+  {
+   "id": "glava-palantir-nazval-bessmyslennymi-popytki-pomoch-evrope-v-kiberbezopasnosti",
+   "title": "Глава Palantir оценил попытки помочь Европе в кибербезопасности",
+   "link": "https://lenta.ru/news/2026/12/20/glava-palantir-nazval-bessmyslennymi-popytki-pomoch-evrope-v-kiberbezopasnosti/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T19:33:00+00:00"
+  },
+  {
+   "id": "v-finlyandii-otsenili-lishenie-strany-mezhdunarodnogo-turnira-iz-za-nedopuska-rossiyan",
+   "title": "В Финляндии оценили лишение страны международного турнира из-за недопуска россиян",
+   "link": "https://lenta.ru/news/2026/12/19/v-finlyandii-otsenili-lishenie-strany-mezhdunarodnogo-turnira-iz-za-nedopuska-rossiyan/",
+   "category": "Спорт",
+   "date": "2026-12-19T19:29:16+00:00"
+  },
+  {
+   "id": "rossiyskiy-zvukorezhisser-pogib-v-dtp-vmeste-s-zhenoy",
+   "title": "Российский звукорежиссер погиб в ДТП вместе с женой",
+   "link": "https://lenta.ru/news/2026/12/19/rossiyskiy-zvukorezhisser-pogib-v-dtp-vmeste-s-zhenoy/",
+   "category": "Культура",
+   "date": "2026-12-19T19:09:00+00:00"
+  },
+  {
+   "id": "trusova-vyigrala-chempionat-rossii",
+   "title": "Трусова выиграла чемпионат России",
+   "link": "https://lenta.ru/news/2026/12/19/trusova-vyigrala-chempionat-rossii/",
+   "category": "Спорт",
+   "date": "2026-12-19T18:52:00+00:00"
+  },
   {
    "id": "chempion-mira-po-letnemu-biatlonu-pogib-v-zone-svo",
    "title": "Чемпион мира по летнему биатлону погиб в зоне СВО",
@@ -135,48 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/19/raskryty-krupnye-traty-gazmanova-na-obsluzhivayuschiy-personal/",
    "category": "Культура",
    "date": "2026-12-19T10:00:00+00:00"
-  },
-  {
-   "id": "rossiyanka-zagadochno-propala-posle-retrita-v-tailande",
-   "title": "Россиянка загадочно пропала после ретрита в Таиланде",
-   "link": "https://lenta.ru/news/2026/12/19/rossiyanka-zagadochno-propala-posle-retrita-v-tailande/",
-   "category": "Путешествия",
-   "date": "2026-12-19T09:28:00+00:00"
-  },
-  {
-   "id": "rossiyanam-rasskazali-o-perspektive-zhit-i-rabotat-do-120-let",
-   "title": "Россиянам рассказали о перспективе жить и работать до 120 лет",
-   "link": "https://lenta.ru/news/2026/12/19/rossiyanam-rasskazali-o-perspektive-zhit-i-rabotat-do-120-let/",
-   "category": "Наука и техника",
-   "date": "2026-12-19T09:17:00+00:00"
-  },
-  {
-   "id": "rossiyanok-zamanili-v-bordel-v-indii-pod-vidom-modelnogo-agentstva",
-   "title": "Россиянок заманили в бордель в Индии под видом модельного агентства",
-   "link": "https://lenta.ru/news/2026/12/19/rossiyanok-zamanili-v-bordel-v-indii-pod-vidom-modelnogo-agentstva/",
-   "category": "Путешествия",
-   "date": "2026-12-19T09:14:00+00:00"
-  },
-  {
-   "id": "populyarnaya-rossiyskaya-blogersha-rasskazala-o-problemah-s-psihicheskim-zdoroviem",
-   "title": "Популярная российская блогерша рассказала о проблемах с психическим здоровьем",
-   "link": "https://lenta.ru/news/2026/12/19/populyarnaya-rossiyskaya-blogersha-rasskazala-o-problemah-s-psihicheskim-zdoroviem/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-19T08:33:00+00:00"
-  },
-  {
-   "id": "passazhir-rossiyskoy-aviakompanii-otpravilsya-na-posadku-v-drugoy-samolet-i-propustil-reys",
-   "title": "Пассажир российской авиакомпании отправился на посадку в другой самолет и пропустил рейс",
-   "link": "https://lenta.ru/news/2026/12/19/passazhir-rossiyskoy-aviakompanii-otpravilsya-na-posadku-v-drugoy-samolet-i-propustil-reys/",
-   "category": "Путешествия",
-   "date": "2026-12-19T08:23:00+00:00"
-  },
-  {
-   "id": "turtsiya-zayavila-o-zhelanii-zamenit-rossiyskie-s-400-drugimi-vooruzheniyami",
-   "title": "Турция заявила о желании заменить российские С-400 другими вооружениями",
-   "link": "https://lenta.ru/news/2026/12/19/turtsiya-zayavila-o-zhelanii-zamenit-rossiyskie-s-400-drugimi-vooruzheniyami/",
-   "category": "Наука и техника",
-   "date": "2026-12-19T08:22:00+00:00"
   }
  ]
 }
