@@ -1,14 +1,147 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-19T07:37:10.915648+00:00",
+ "updated": "2026-12-19T13:56:18.284060+00:00",
  "count": 25,
  "items": [
   {
-   "id": "plan-zaluzhnogo-posle-otstavki-raskryli",
-   "title": "План Залужного после отставки раскрыли",
-   "link": "https://lenta.ru/news/2026/12/19/plan-zaluzhnogo-posle-otstavki-raskryli/",
+   "id": "rossiyanin-lishilsya-vozmozhnosti-zanimatsya-seksom-iz-za-neudachnogo-obrezaniya",
+   "title": "Россиянин лишился возможности заниматься сексом из-за неудачного обрезания",
+   "link": "https://lenta.ru/news/2026/12/19/rossiyanin-lishilsya-vozmozhnosti-zanimatsya-seksom-iz-za-neudachnogo-obrezaniya/",
+   "category": "Забота о себе",
+   "date": "2026-12-19T13:51:14+00:00"
+  },
+  {
+   "id": "psiholog-nazvala-sposoby-sozdat-prazdnichnoe-nastroenie-pered-novym-godom",
+   "title": "Психолог назвала способы создать праздничное настроение перед Новым годом",
+   "link": "https://lenta.ru/news/2026/12/19/psiholog-nazvala-sposoby-sozdat-prazdnichnoe-nastroenie-pered-novym-godom/",
+   "category": "Забота о себе",
+   "date": "2026-12-19T13:04:00+00:00"
+  },
+  {
+   "id": "vnezapno",
+   "title": "Считавшуюся вымершей акулу нашли в интернете",
+   "link": "https://lenta.ru/news/2026/12/19/vnezapno/",
+   "category": "Наука и техника",
+   "date": "2026-12-19T12:57:00+00:00"
+  },
+  {
+   "id": "rossiyanka-predupredila-sootechestvennikov-ob-osobennostyah-oae-pered-pervoy-poezdkoy",
+   "title": "Россиянка предупредила соотечественников об особенностях ОАЭ перед первой поездкой",
+   "link": "https://lenta.ru/news/2026/12/19/rossiyanka-predupredila-sootechestvennikov-ob-osobennostyah-oae-pered-pervoy-poezdkoy/",
+   "category": "Путешествия",
+   "date": "2026-12-19T12:34:00+00:00"
+  },
+  {
+   "id": "pevitsa-slava-podarila-nesovershennoletney-docheri-kvartiru-v-tsentre-moskvy",
+   "title": "Певица Слава подарила несовершеннолетней дочери квартиру в центре Москвы",
+   "link": "https://lenta.ru/news/2026/12/19/pevitsa-slava-podarila-nesovershennoletney-docheri-kvartiru-v-tsentre-moskvy/",
+   "category": "Культура",
+   "date": "2026-12-19T12:22:00+00:00"
+  },
+  {
+   "id": "vrach-predupredila-o-posledstviyah-zloupotrebleniya-mayonezom",
+   "title": "Врач предупредила о последствиях злоупотребления майонезом",
+   "link": "https://lenta.ru/news/2026/12/19/vrach-predupredila-o-posledstviyah-zloupotrebleniya-mayonezom/",
+   "category": "Забота о себе",
+   "date": "2026-12-19T11:31:00+00:00"
+  },
+  {
+   "id": "astronomy-ob-yasnili-snyatoe-amerikanskim-teleskopom-nlo",
+   "title": "Астрономы объяснили снятое американским телескопом НЛО",
+   "link": "https://lenta.ru/news/2026/12/19/astronomy-ob-yasnili-snyatoe-amerikanskim-teleskopom-nlo/",
+   "category": "Наука и техника",
+   "date": "2026-12-19T10:31:00+00:00"
+  },
+  {
+   "id": "zakonnost-rekomendatsiy-evrokomissii-peresmotret-vydannye-rossiyanam-shengeny-otsenili",
+   "title": "Законность рекомендаций Еврокомиссии пересмотреть выданные россиянам шенгены оценили",
+   "link": "https://lenta.ru/news/2026/12/19/zakonnost-rekomendatsiy-evrokomissii-peresmotret-vydannye-rossiyanam-shengeny-otsenili/",
+   "category": "Путешествия",
+   "date": "2026-12-19T10:27:00+00:00"
+  },
+  {
+   "id": "perechisleny-dokumenty-dlya-zaschity-shengenskoy-vizy-ot-annulirovaniya-na-granitse",
+   "title": "Перечислены документы для защиты шенгенской визы от аннулирования на границе",
+   "link": "https://lenta.ru/news/2026/12/19/perechisleny-dokumenty-dlya-zaschity-shengenskoy-vizy-ot-annulirovaniya-na-granitse/",
+   "category": "Путешествия",
+   "date": "2026-12-19T10:19:00+00:00"
+  },
+  {
+   "id": "zvezdnyy-advokat-prokommentiroval-proverku-mvd-dzharahova-i-sardarova",
+   "title": "Звездный адвокат прокомментировал проверку МВД Джарахова и Сардарова",
+   "link": "https://lenta.ru/news/2026/12/19/zvezdnyy-advokat-prokommentiroval-proverku-mvd-dzharahova-i-sardarova/",
    "category": "Интернет и СМИ",
-   "date": "2026-12-19T07:17:00+00:00"
+   "date": "2026-12-19T10:09:00+00:00"
+  },
+  {
+   "id": "raskryty-krupnye-traty-gazmanova-na-obsluzhivayuschiy-personal",
+   "title": "Раскрыты крупные траты Газманова на обслуживающий персонал",
+   "link": "https://lenta.ru/news/2026/12/19/raskryty-krupnye-traty-gazmanova-na-obsluzhivayuschiy-personal/",
+   "category": "Культура",
+   "date": "2026-12-19T10:00:00+00:00"
+  },
+  {
+   "id": "rossiyanka-zagadochno-propala-posle-retrita-v-tailande",
+   "title": "Россиянка загадочно пропала после ретрита в Таиланде",
+   "link": "https://lenta.ru/news/2026/12/19/rossiyanka-zagadochno-propala-posle-retrita-v-tailande/",
+   "category": "Путешествия",
+   "date": "2026-12-19T09:28:00+00:00"
+  },
+  {
+   "id": "rossiyanam-rasskazali-o-perspektive-zhit-i-rabotat-do-120-let",
+   "title": "Россиянам рассказали о перспективе жить и работать до 120 лет",
+   "link": "https://lenta.ru/news/2026/12/19/rossiyanam-rasskazali-o-perspektive-zhit-i-rabotat-do-120-let/",
+   "category": "Наука и техника",
+   "date": "2026-12-19T09:17:00+00:00"
+  },
+  {
+   "id": "rossiyanok-zamanili-v-bordel-v-indii-pod-vidom-modelnogo-agentstva",
+   "title": "Россиянок заманили в бордель в Индии под видом модельного агентства",
+   "link": "https://lenta.ru/news/2026/12/19/rossiyanok-zamanili-v-bordel-v-indii-pod-vidom-modelnogo-agentstva/",
+   "category": "Путешествия",
+   "date": "2026-12-19T09:14:00+00:00"
+  },
+  {
+   "id": "populyarnaya-rossiyskaya-blogersha-rasskazala-o-problemah-s-psihicheskim-zdoroviem",
+   "title": "Популярная российская блогерша рассказала о проблемах с психическим здоровьем",
+   "link": "https://lenta.ru/news/2026/12/19/populyarnaya-rossiyskaya-blogersha-rasskazala-o-problemah-s-psihicheskim-zdoroviem/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T08:33:00+00:00"
+  },
+  {
+   "id": "passazhir-rossiyskoy-aviakompanii-otpravilsya-na-posadku-v-drugoy-samolet-i-propustil-reys",
+   "title": "Пассажир российской авиакомпании отправился на посадку в другой самолет и пропустил рейс",
+   "link": "https://lenta.ru/news/2026/12/19/passazhir-rossiyskoy-aviakompanii-otpravilsya-na-posadku-v-drugoy-samolet-i-propustil-reys/",
+   "category": "Путешествия",
+   "date": "2026-12-19T08:23:00+00:00"
+  },
+  {
+   "id": "turtsiya-zayavila-o-zhelanii-zamenit-rossiyskie-s-400-drugimi-vooruzheniyami",
+   "title": "Турция заявила о желании заменить российские С-400 другими вооружениями",
+   "link": "https://lenta.ru/news/2026/12/19/turtsiya-zayavila-o-zhelanii-zamenit-rossiyskie-s-400-drugimi-vooruzheniyami/",
+   "category": "Наука и техника",
+   "date": "2026-12-19T08:22:00+00:00"
+  },
+  {
+   "id": "ekspert-nazvala-glavnuyu-opasnost-zakrytyh-pomescheniy-zimoy",
+   "title": "Эксперт назвала главную опасность закрытых помещений зимой",
+   "link": "https://lenta.ru/news/2026/12/19/ekspert-nazvala-glavnuyu-opasnost-zakrytyh-pomescheniy-zimoy/",
+   "category": "Забота о себе",
+   "date": "2026-12-19T08:15:00+00:00"
+  },
+  {
+   "id": "financial-times-nazvala-cheloveka-goda",
+   "title": "Financial Times назвала человека года",
+   "link": "https://lenta.ru/news/2026/12/19/financial-times-nazvala-cheloveka-goda/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T07:42:00+00:00"
+  },
+  {
+   "id": "shampanskoe-i-skorost-opyaneniya",
+   "title": "Врач предупредил о коварстве шампанского и игристых вин",
+   "link": "https://lenta.ru/news/2026/12/19/shampanskoe-i-skorost-opyaneniya/",
+   "category": "Забота о себе",
+   "date": "2026-12-19T07:36:00+00:00"
   },
   {
    "id": "evrokomissiya-rekomendovala-peresmotret-vydannye-rossiyanam-shengenskie-vizy",
@@ -44,139 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/19/vozmozhnost-sozdaniya-tabletki-ot-starosti-otsenili/",
    "category": "Наука и техника",
    "date": "2026-12-19T04:29:00+00:00"
-  },
-  {
-   "id": "politolog-ob-yasnil-smysl-otstavki-zaluzhnogo",
-   "title": "Политолог объяснил смысл отставки Залужного",
-   "link": "https://lenta.ru/news/2026/12/19/politolog-ob-yasnil-smysl-otstavki-zaluzhnogo/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-19T02:29:32+00:00"
-  },
-  {
-   "id": "fura-s-gazovymi-ballonami-protaranila-avtobus-s-rossiyskimi-turistami",
-   "title": "Фура с газовыми баллонами протаранила автобус с российскими туристами",
-   "link": "https://lenta.ru/news/2026/12/19/fura-s-gazovymi-ballonami-protaranila-avtobus-s-rossiyskimi-turistami/",
-   "category": "Путешествия",
-   "date": "2026-12-19T01:22:55+00:00"
-  },
-  {
-   "id": "amerikanskaya-gazeta-soobschila-o-kontse-gegemonii-ssha",
-   "title": "Американская газета предрекла конец гегемонии США",
-   "link": "https://lenta.ru/news/2026/12/19/amerikanskaya-gazeta-soobschila-o-kontse-gegemonii-ssha/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-19T00:40:00+00:00"
-  },
-  {
-   "id": "moshenniki-nachali-vmeshivatsya-v-rabotu-ii",
-   "title": "Мошенники начали вмешиваться в работу ИИ",
-   "link": "https://lenta.ru/news/2026/12/19/moshenniki-nachali-vmeshivatsya-v-rabotu-ii/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-18T22:31:00+00:00"
-  },
-  {
-   "id": "na-zapade-vspomnili-derzkiy-otvet-zaluzhnogo-na-predlozhenie-zelenskogo-o-vyborah-na-ukraine",
-   "title": "На Западе вспомнили дерзкий ответ Залужного на предложение Зеленского о выборах на Украине",
-   "link": "https://lenta.ru/news/2026/12/19/na-zapade-vspomnili-derzkiy-otvet-zaluzhnogo-na-predlozhenie-zelenskogo-o-vyborah-na-ukraine/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-18T21:24:00+00:00"
-  },
-  {
-   "id": "nazvana-prichina-signala-bedstviya-na-bortu-samoleta-nad-lenoblastyu",
-   "title": "Названа причина сигнала бедствия на борту самолета над Ленобластью",
-   "link": "https://lenta.ru/news/2026/12/19/nazvana-prichina-signala-bedstviya-na-bortu-samoleta-nad-lenoblastyu/",
-   "category": "Путешествия",
-   "date": "2026-12-18T21:11:00+00:00"
-  },
-  {
-   "id": "long-prostuda",
-   "title": "Ударные дозы витамина C, чеснок и боязнь сквозняков. Главные ошибки при лечении простуды и лучшие способы быстрее встать на ноги",
-   "link": "https://lenta.ru/news/2026/12/19/long-prostuda/",
-   "category": "Забота о себе",
-   "date": "2026-12-18T21:01:00+00:00"
-  },
-  {
-   "id": "ushla-iz-zhizni-zvezda-filma-tysyacha-dney-anny",
-   "title": "Ушла из жизни звезда фильма «Тысяча дней Анны»",
-   "link": "https://lenta.ru/news/2026/12/18/ushla-iz-zhizni-zvezda-filma-tysyacha-dney-anny/",
-   "category": "Культура",
-   "date": "2026-12-18T20:55:00+00:00"
-  },
-  {
-   "id": "nazvany-sposobstvuyuschie-pohudeniyu-produkty",
-   "title": "Названы способствующие похудению продукты",
-   "link": "https://lenta.ru/news/2026/12/18/nazvany-sposobstvuyuschie-pohudeniyu-produkty/",
-   "category": "Забота о себе",
-   "date": "2026-12-18T20:36:00+00:00"
-  },
-  {
-   "id": "samolet-podal-signal-bedstviya-v-nebe-nad-leningradskoy-oblastyu",
-   "title": "Самолет подал сигнал бедствия в небе над Ленинградской областью",
-   "link": "https://lenta.ru/news/2026/12/18/samolet-podal-signal-bedstviya-v-nebe-nad-leningradskoy-oblastyu/",
-   "category": "Путешествия",
-   "date": "2026-12-18T20:20:00+00:00"
-  },
-  {
-   "id": "zhivuschiy-v-evrope-komik-poshutil-o-neudachnikah-emigrantah",
-   "title": "Живущий в Европе комик пошутил о неудачниках-эмигрантах",
-   "link": "https://lenta.ru/news/2026/12/18/zhivuschiy-v-evrope-komik-poshutil-o-neudachnikah-emigrantah/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-18T20:19:13+00:00"
-  },
-  {
-   "id": "firma-izvestnogo-rossiyskogo-repera-poluchila-esche-odin-isk",
-   "title": "Фирма известного российского рэпера получила еще один иск",
-   "link": "https://lenta.ru/news/2026/12/18/firma-izvestnogo-rossiyskogo-repera-poluchila-esche-odin-isk/",
-   "category": "Культура",
-   "date": "2026-12-18T19:22:00+00:00"
-  },
-  {
-   "id": "lyaysan-utyasheva-dovela-volyu-do-slez-odnoy-frazoy",
-   "title": "Ляйсан Утяшева довела Волю до слез одной фразой",
-   "link": "https://lenta.ru/news/2026/12/18/lyaysan-utyasheva-dovela-volyu-do-slez-odnoy-frazoy/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-18T19:16:00+00:00"
-  },
-  {
-   "id": "avtobus-s-detmi-stolknulsya-s-gruzovikom-v-podmoskovie",
-   "title": "Автобус с детьми столкнулся с грузовиком в Подмосковье",
-   "link": "https://lenta.ru/news/2026/12/18/avtobus-s-detmi-stolknulsya-s-gruzovikom-v-podmoskovie/",
-   "category": "Авто",
-   "date": "2026-12-18T18:31:00+00:00"
-  },
-  {
-   "id": "bonya-raskryla-plany-na-svoi-pohorony",
-   "title": "Боня раскрыла планы на свои похороны",
-   "link": "https://lenta.ru/news/2026/12/18/bonya-raskryla-plany-na-svoi-pohorony/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-18T18:15:56+00:00"
-  },
-  {
-   "id": "vrach-otsenil-vozmozhnost-muzhchin-k-zachatiyu-posle-vazektomii",
-   "title": "Врач оценил возможность мужчин к зачатию после вазэктомии",
-   "link": "https://lenta.ru/news/2026/12/18/vrach-otsenil-vozmozhnost-muzhchin-k-zachatiyu-posle-vazektomii/",
-   "category": "Забота о себе",
-   "date": "2026-12-18T18:02:00+00:00"
-  },
-  {
-   "id": "raskryta-opasnost-povyshennogo-urovnya-sahara-v-krovi-dlya-zdorovya-zubnyh-tkaney",
-   "title": "Раскрыта опасность повышенного уровня сахара в крови для здоровья зубных тканей",
-   "link": "https://lenta.ru/news/2026/12/18/raskryta-opasnost-povyshennogo-urovnya-sahara-v-krovi-dlya-zdorovya-zubnyh-tkaney/",
-   "category": "Наука и техника",
-   "date": "2026-12-18T17:57:00+00:00"
-  },
-  {
-   "id": "raskryty-poslednie-minuty-zhizni-naydennogo-bezdyhannym-v-basseyne-na-bali-turista",
-   "title": "Раскрыты последние минуты жизни найденного бездыханным в бассейне на Бали туриста",
-   "link": "https://lenta.ru/news/2026/12/18/raskryty-poslednie-minuty-zhizni-naydennogo-bezdyhannym-v-basseyne-na-bali-turista/",
-   "category": "Путешествия",
-   "date": "2026-12-18T17:52:00+00:00"
-  },
-  {
-   "id": "urgent-update",
-   "title": "Смартфоны Samsung призвали срочно обновить",
-   "link": "https://lenta.ru/news/2026/12/18/urgent-update/",
-   "category": "Наука и техника",
-   "date": "2026-12-18T17:39:00+00:00"
   }
  ]
 }
