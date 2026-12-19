@@ -1,8 +1,22 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-18T21:43:42.933317+00:00",
+ "updated": "2026-12-19T01:04:13.927910+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "amerikanskaya-gazeta-soobschila-o-kontse-gegemonii-ssha",
+   "title": "Американская газета предрекла конец гегемонии США",
+   "link": "https://lenta.ru/news/2026/12/19/amerikanskaya-gazeta-soobschila-o-kontse-gegemonii-ssha/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T00:40:00+00:00"
+  },
+  {
+   "id": "moshenniki-nachali-vmeshivatsya-v-rabotu-ii",
+   "title": "Мошенники начали вмешиваться в работу ИИ",
+   "link": "https://lenta.ru/news/2026/12/19/moshenniki-nachali-vmeshivatsya-v-rabotu-ii/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-18T22:31:10+00:00"
+  },
   {
    "id": "na-zapade-vspomnili-derzkiy-otvet-zaluzhnogo-na-predlozhenie-zelenskogo-o-vyborah-na-ukraine",
    "title": "На Западе вспомнили дерзкий ответ Залужного на предложение Зеленского о выборах на Украине",
@@ -163,20 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/18/anfisa-chehova-raskryla-plany-na-novyy-god/",
    "category": "Интернет и СМИ",
    "date": "2026-12-18T16:56:00+00:00"
-  },
-  {
-   "id": "mitya-fomin-neozhidanno-otvetil-na-vopros-pro-deda-moroza",
-   "title": "Митя Фомин неожиданно ответил на вопрос про Деда Мороза",
-   "link": "https://lenta.ru/news/2026/12/18/mitya-fomin-neozhidanno-otvetil-na-vopros-pro-deda-moroza/",
-   "category": "Культура",
-   "date": "2026-12-18T16:45:00+00:00"
-  },
-  {
-   "id": "best-ps",
-   "title": "Названы лучшие игры для PlayStation",
-   "link": "https://lenta.ru/news/2026/12/18/best-ps/",
-   "category": "Наука и техника",
-   "date": "2026-12-18T16:32:00+00:00"
   }
  ]
 }
