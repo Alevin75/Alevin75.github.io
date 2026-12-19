@@ -1,8 +1,64 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-19T01:04:13.927910+00:00",
+ "updated": "2026-12-19T07:37:10.915648+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "plan-zaluzhnogo-posle-otstavki-raskryli",
+   "title": "План Залужного после отставки раскрыли",
+   "link": "https://lenta.ru/news/2026/12/19/plan-zaluzhnogo-posle-otstavki-raskryli/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T07:17:00+00:00"
+  },
+  {
+   "id": "evrokomissiya-rekomendovala-peresmotret-vydannye-rossiyanam-shengenskie-vizy",
+   "title": "Еврокомиссия рекомендовала пересмотреть выданные россиянам шенгенские визы",
+   "link": "https://lenta.ru/news/2026/12/19/evrokomissiya-rekomendovala-peresmotret-vydannye-rossiyanam-shengenskie-vizy/",
+   "category": "Путешествия",
+   "date": "2026-12-19T07:09:00+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-hitryh-shemah-moshennichestva-pod-novyy-god",
+   "title": "Россиян предупредили о хитрых схемах мошенничества под Новый год",
+   "link": "https://lenta.ru/news/2026/12/19/rossiyan-predupredili-o-hitryh-shemah-moshennichestva-pod-novyy-god/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T07:00:00+00:00"
+  },
+  {
+   "id": "muzhchina-iz-germanii-razozlil-rossiyan-rassuzhdeniyami-o-devushkah",
+   "title": "Мужчина из Германии разозлил россиян рассуждениями о девушках",
+   "link": "https://lenta.ru/news/2026/12/19/muzhchina-iz-germanii-razozlil-rossiyan-rassuzhdeniyami-o-devushkah/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T06:33:30+00:00"
+  },
+  {
+   "id": "rossiyskie-tamozhenniki-perechislili-samye-neozhidannye-nahodki-u-kontrabandistov-v-2026-godu",
+   "title": "Российские таможенники перечислили самые неожиданные находки у контрабандистов в 2026 году",
+   "link": "https://lenta.ru/news/2026/12/19/rossiyskie-tamozhenniki-perechislili-samye-neozhidannye-nahodki-u-kontrabandistov-v-2026-godu/",
+   "category": "Путешествия",
+   "date": "2026-12-19T05:57:00+00:00"
+  },
+  {
+   "id": "vozmozhnost-sozdaniya-tabletki-ot-starosti-otsenili",
+   "title": "Возможность создания таблетки от старости оценили",
+   "link": "https://lenta.ru/news/2026/12/19/vozmozhnost-sozdaniya-tabletki-ot-starosti-otsenili/",
+   "category": "Наука и техника",
+   "date": "2026-12-19T04:29:00+00:00"
+  },
+  {
+   "id": "politolog-ob-yasnil-smysl-otstavki-zaluzhnogo",
+   "title": "Политолог объяснил смысл отставки Залужного",
+   "link": "https://lenta.ru/news/2026/12/19/politolog-ob-yasnil-smysl-otstavki-zaluzhnogo/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T02:29:32+00:00"
+  },
+  {
+   "id": "fura-s-gazovymi-ballonami-protaranila-avtobus-s-rossiyskimi-turistami",
+   "title": "Фура с газовыми баллонами протаранила автобус с российскими туристами",
+   "link": "https://lenta.ru/news/2026/12/19/fura-s-gazovymi-ballonami-protaranila-avtobus-s-rossiyskimi-turistami/",
+   "category": "Путешествия",
+   "date": "2026-12-19T01:22:55+00:00"
+  },
   {
    "id": "amerikanskaya-gazeta-soobschila-o-kontse-gegemonii-ssha",
    "title": "Американская газета предрекла конец гегемонии США",
@@ -15,7 +71,7 @@
    "title": "Мошенники начали вмешиваться в работу ИИ",
    "link": "https://lenta.ru/news/2026/12/19/moshenniki-nachali-vmeshivatsya-v-rabotu-ii/",
    "category": "Интернет и СМИ",
-   "date": "2026-12-18T22:31:10+00:00"
+   "date": "2026-12-18T22:31:00+00:00"
   },
   {
    "id": "na-zapade-vspomnili-derzkiy-otvet-zaluzhnogo-na-predlozhenie-zelenskogo-o-vyborah-na-ukraine",
@@ -121,62 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/18/urgent-update/",
    "category": "Наука и техника",
    "date": "2026-12-18T17:39:00+00:00"
-  },
-  {
-   "id": "88-letnyaya-legenda-gollivuda-otkazalas-ot-braka-radi-molodyh-boyfrendov",
-   "title": "88-летняя легенда Голливуда отказалась от брака ради молодых бойфрендов",
-   "link": "https://lenta.ru/news/2026/12/18/88-letnyaya-legenda-gollivuda-otkazalas-ot-braka-radi-molodyh-boyfrendov/",
-   "category": "Культура",
-   "date": "2026-12-18T17:33:00+00:00"
-  },
-  {
-   "id": "zabolevshego-rakom-radioveduschego-ne-smogli-spasti",
-   "title": "Заболевшего раком радиоведущего не смогли спасти",
-   "link": "https://lenta.ru/news/2026/12/18/zabolevshego-rakom-radioveduschego-ne-smogli-spasti/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-18T17:32:00+00:00"
-  },
-  {
-   "id": "samolet-rossiyskoy-aviakompanii-prigotovilsya-k-avariynoy-posadke-v-sankt-peterburge",
-   "title": "Самолет российской авиакомпании приготовился к аварийной посадке в Санкт-Петербурге",
-   "link": "https://lenta.ru/news/2026/12/18/samolet-rossiyskoy-aviakompanii-prigotovilsya-k-avariynoy-posadke-v-sankt-peterburge/",
-   "category": "Путешествия",
-   "date": "2026-12-18T17:29:00+00:00"
-  },
-  {
-   "id": "nazvany-ugrozhayuschie-zdorovyu-prostaty-privychki",
-   "title": "Названы угрожающие здоровью простаты привычки",
-   "link": "https://lenta.ru/news/2026/12/18/nazvany-ugrozhayuschie-zdorovyu-prostaty-privychki/",
-   "category": "Забота о себе",
-   "date": "2026-12-18T17:24:00+00:00"
-  },
-  {
-   "id": "long-kirkorov-s-razresheniya-pugachevoy-postavil-ee-foto-na-oblozhku-novoy-pesni-on-takzhe-napomnil-ey-o-klyatve-na-ih-svadbe",
-   "title": "Киркоров с разрешения Пугачевой поставил ее фото на обложку новой песни. Он также напомнил ей о клятве на их свадьбе",
-   "link": "https://lenta.ru/news/2026/12/18/long-kirkorov-s-razresheniya-pugachevoy-postavil-ee-foto-na-oblozhku-novoy-pesni-on-takzhe-napomnil-ey-o-klyatve-na-ih-svadbe/",
-   "category": "Культура",
-   "date": "2026-12-18T17:12:05+00:00"
-  },
-  {
-   "id": "vyyavlena-neozhidannaya-prichina-myshechnoy-slabosti-v-pozhilom-vozraste",
-   "title": "Выявлена неожиданная причина мышечной слабости в пожилом возрасте",
-   "link": "https://lenta.ru/news/2026/12/18/vyyavlena-neozhidannaya-prichina-myshechnoy-slabosti-v-pozhilom-vozraste/",
-   "category": "Наука и техника",
-   "date": "2026-12-18T17:11:45+00:00"
-  },
-  {
-   "id": "agutin-i-varum-podnyali-tsennik-na-novogodnie-vystupleniya",
-   "title": "Агутин и Варум подняли ценник на новогодние выступления",
-   "link": "https://lenta.ru/news/2026/12/18/agutin-i-varum-podnyali-tsennik-na-novogodnie-vystupleniya/",
-   "category": "Культура",
-   "date": "2026-12-18T17:07:55+00:00"
-  },
-  {
-   "id": "anfisa-chehova-raskryla-plany-na-novyy-god",
-   "title": "Анфиса Чехова раскрыла планы на Новый год",
-   "link": "https://lenta.ru/news/2026/12/18/anfisa-chehova-raskryla-plany-na-novyy-god/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-18T16:56:00+00:00"
   }
  ]
 }
