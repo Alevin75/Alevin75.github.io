@@ -1,14 +1,119 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-20T05:57:54.663974+00:00",
+ "updated": "2026-12-20T11:57:03.639091+00:00",
  "count": 25,
  "items": [
   {
+   "id": "ushedshiy-iz-rossii-avtogigant-podal-zayavki-na-registratsiyu-chetyreh-tovarnyh-znakov",
+   "title": "Ушедший из России автогигант подал заявки на регистрацию четырех товарных знаков",
+   "link": "https://lenta.ru/news/2026/12/20/ushedshiy-iz-rossii-avtogigant-podal-zayavki-na-registratsiyu-chetyreh-tovarnyh-znakov/",
+   "category": "Авто",
+   "date": "2026-12-20T11:52:06+00:00"
+  },
+  {
+   "id": "posledstviya-avarii-s-uchastiem-rossiyan-v-tailande-popali-na-video",
+   "title": "Последствия аварии с участием россиян в Таиланде попали на видео",
+   "link": "https://lenta.ru/news/2026/12/20/posledstviya-avarii-s-uchastiem-rossiyan-v-tailande-popali-na-video/",
+   "category": "Путешествия",
+   "date": "2026-12-20T11:17:00+00:00"
+  },
+  {
+   "id": "rossiyanam-raskryli-podrobnosti-rekomendatsiy-evrokomissii-peresmotret-vydannye-shengeny",
+   "title": "Названы категории подпадающих под рекомендации Еврокомиссии о пересмотре шенгенов россиян",
+   "link": "https://lenta.ru/news/2026/12/20/rossiyanam-raskryli-podrobnosti-rekomendatsiy-evrokomissii-peresmotret-vydannye-shengeny/",
+   "category": "Путешествия",
+   "date": "2026-12-20T10:33:00+00:00"
+  },
+  {
+   "id": "zvezda-realiti-shou-priznal-vinu-v-domashnem-nasilii",
+   "title": "Звезда реалити-шоу признал вину в домашнем насилии",
+   "link": "https://lenta.ru/news/2026/12/20/zvezda-realiti-shou-priznal-vinu-v-domashnem-nasilii/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T10:31:00+00:00"
+  },
+  {
+   "id": "obmanchivo",
+   "title": "Россиян предупредили о вреде кажущихся полезными продуктов",
+   "link": "https://lenta.ru/news/2026/12/20/obmanchivo/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T10:29:00+00:00"
+  },
+  {
+   "id": "rossiyskie-turisty-postradali-v-massovom-dtp-v-tailande",
+   "title": "Российские туристы пострадали в массовом ДТП в Таиланде",
+   "link": "https://lenta.ru/news/2026/12/20/rossiyskie-turisty-postradali-v-massovom-dtp-v-tailande/",
+   "category": "Путешествия",
+   "date": "2026-12-20T09:52:00+00:00"
+  },
+  {
+   "id": "rossiyanka-rasskazala-o-stoimosti-otdyha-na-samom-populyarnom-kurorte-tailanda",
+   "title": "Россиянка рассказала о стоимости отдыха на самом популярном курорте Таиланда",
+   "link": "https://lenta.ru/news/2026/12/20/rossiyanka-rasskazala-o-stoimosti-otdyha-na-samom-populyarnom-kurorte-tailanda/",
+   "category": "Путешествия",
+   "date": "2026-12-20T09:32:00+00:00"
+  },
+  {
+   "id": "izvestnyy-rossiyskiy-akter-raskryl-prichinu-otkaza-ot-s-emok-v-filme-o-bonde",
+   "title": "Известный российский актер раскрыл причину отказа от съемок в фильме о Бонде",
+   "link": "https://lenta.ru/news/2026/12/20/izvestnyy-rossiyskiy-akter-raskryl-prichinu-otkaza-ot-s-emok-v-filme-o-bonde/",
+   "category": "Культура",
+   "date": "2026-12-20T08:54:00+00:00"
+  },
+  {
+   "id": "narkolog-predupredila-o-psihicheskih-problemah-iz-za-alkogolya",
+   "title": "Нарколог предупредила о психических проблемах из-за алкоголя",
+   "link": "https://lenta.ru/news/2026/12/20/narkolog-predupredila-o-psihicheskih-problemah-iz-za-alkogolya/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T08:30:00+00:00"
+  },
+  {
+   "id": "rossiyanam-soobschili-o-vozmozhnom-podorozhanii-inomarok-v-2027-godu",
+   "title": "Россиянам сообщили о возможном подорожании иномарок в 2027 году",
+   "link": "https://lenta.ru/news/2026/12/20/rossiyanam-soobschili-o-vozmozhnom-podorozhanii-inomarok-v-2027-godu/",
+   "category": "Авто",
+   "date": "2026-12-20T07:51:25+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-novoy-sheme-moshennikov",
+   "title": "Россиян предупредили о новой схеме мошенников",
+   "link": "https://lenta.ru/news/2026/12/20/rossiyan-predupredili-o-novoy-sheme-moshennikov/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T07:46:55+00:00"
+  },
+  {
+   "id": "rossiyanka-opisala-poezdku-v-tailand-slovami-nam-otmenili-zhilie-za-nedelyu-do-priezda",
+   "title": "Россиянка описала поездку в Таиланд словами «нам отменили жилье за неделю до приезда»",
+   "link": "https://lenta.ru/news/2026/12/20/rossiyanka-opisala-poezdku-v-tailand-slovami-nam-otmenili-zhilie-za-nedelyu-do-priezda/",
+   "category": "Путешествия",
+   "date": "2026-12-20T07:36:36+00:00"
+  },
+  {
+   "id": "nazvany-gruppy-s-naibolshim-riskom-tyazhelogo-techeniya-grippa",
+   "title": "Названы группы с наибольшим риском тяжелого течения гриппа",
+   "link": "https://lenta.ru/news/2026/12/20/nazvany-gruppy-s-naibolshim-riskom-tyazhelogo-techeniya-grippa/",
+   "category": "Наука и техника",
+   "date": "2026-12-20T06:45:35+00:00"
+  },
+  {
+   "id": "u-doktora-myasnikova-pochernelo-litso",
+   "title": "У доктора Мясникова почернело лицо",
+   "link": "https://lenta.ru/news/2026/12/20/u-doktora-myasnikova-pochernelo-litso/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T06:32:00+00:00"
+  },
+  {
+   "id": "aeroporty-chetyreh-rossiyskih-gorodov-priostanovili-rabotu",
+   "title": "Аэропорты четырех российских городов приостановили работу",
+   "link": "https://lenta.ru/news/2026/12/20/aeroporty-chetyreh-rossiyskih-gorodov-priostanovili-rabotu/",
+   "category": "Путешествия",
+   "date": "2026-12-20T06:25:00+00:00"
+  },
+  {
    "id": "stomotolog-rasskazal-o-nastoyaschem-vliyanii-kofe-na-zdorovie-zubov",
-   "title": "Стомотолог рассказал о настоящем влиянии кофе на здоровье зубов",
+   "title": "Стоматолог рассказал о настоящем влиянии кофе на здоровье зубов",
    "link": "https://lenta.ru/news/2026/12/20/stomotolog-rasskazal-o-nastoyaschem-vliyanii-kofe-na-zdorovie-zubov/",
    "category": "Забота о себе",
-   "date": "2026-12-20T05:47:06+00:00"
+   "date": "2026-12-20T05:47:00+00:00"
   },
   {
    "id": "nazvany-poleznye-alternativy-mayoneznym-salatam",
@@ -22,7 +127,7 @@
    "title": "Россиянам рассказали о безопасном употреблении мандаринов",
    "link": "https://lenta.ru/news/2026/12/20/rossiyanam-nazvali/",
    "category": "Забота о себе",
-   "date": "2026-12-20T05:23:48+00:00"
+   "date": "2026-12-20T05:23:00+00:00"
   },
   {
    "id": "rossiyanam-nazvali-sposoby-zaschity-telefona-ot-moshennikov",
@@ -72,111 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/20/v-mvd-raskryli-shemy-obmana-s-trudoustroystvom/",
    "category": "Интернет и СМИ",
    "date": "2026-12-20T02:33:00+00:00"
-  },
-  {
-   "id": "raskryty-sroki-prevrascheniya-zemli-v-neprigodnuyu-dlya-zhizni-planetu",
-   "title": "Раскрыты сроки превращения Земли в непригодную для жизни планету",
-   "link": "https://lenta.ru/news/2026/12/20/raskryty-sroki-prevrascheniya-zemli-v-neprigodnuyu-dlya-zhizni-planetu/",
-   "category": "Наука и техника",
-   "date": "2026-12-20T01:02:00+00:00"
-  },
-  {
-   "id": "iihf-vynesla-reshenie-po-apellyatsii-na-dopusk-rossii-k-turniram",
-   "title": "IIHF вынесла решение по апелляции на допуск России к турнирам",
-   "link": "https://lenta.ru/news/2026/12/20/iihf-vynesla-reshenie-po-apellyatsii-na-dopusk-rossii-k-turniram/",
-   "category": "Спорт",
-   "date": "2026-12-19T23:23:00+00:00"
-  },
-  {
-   "id": "mototsiklist-ukral-telefon-zhurnalistki-i-transliroval-svoe-begstvo-na-tv",
-   "title": "Мотоциклист украл телефон журналистки и транслировал свое бегство на ТВ",
-   "link": "https://lenta.ru/news/2026/12/20/mototsiklist-ukral-telefon-zhurnalistki-i-transliroval-svoe-begstvo-na-tv/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-19T21:22:00+00:00"
-  },
-  {
-   "id": "snimok-s-putinym-vklyuchili-v-podborku-glavnyh-foto-2026-goda",
-   "title": "Снимок с Путиным включили в подборку главных фото 2026 года",
-   "link": "https://lenta.ru/news/2026/12/19/snimok-s-putinym-vklyuchili-v-podborku-glavnyh-foto-2026-goda/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-19T19:51:00+00:00"
-  },
-  {
-   "id": "glava-palantir-nazval-bessmyslennymi-popytki-pomoch-evrope-v-kiberbezopasnosti",
-   "title": "Глава Palantir оценил попытки помочь Европе в кибербезопасности",
-   "link": "https://lenta.ru/news/2026/12/20/glava-palantir-nazval-bessmyslennymi-popytki-pomoch-evrope-v-kiberbezopasnosti/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-19T19:33:00+00:00"
-  },
-  {
-   "id": "v-finlyandii-otsenili-lishenie-strany-mezhdunarodnogo-turnira-iz-za-nedopuska-rossiyan",
-   "title": "В Финляндии оценили лишение страны международного турнира из-за недопуска россиян",
-   "link": "https://lenta.ru/news/2026/12/19/v-finlyandii-otsenili-lishenie-strany-mezhdunarodnogo-turnira-iz-za-nedopuska-rossiyan/",
-   "category": "Спорт",
-   "date": "2026-12-19T19:29:16+00:00"
-  },
-  {
-   "id": "rossiyskiy-zvukorezhisser-pogib-v-dtp-vmeste-s-zhenoy",
-   "title": "Российский звукорежиссер погиб в ДТП вместе с женой",
-   "link": "https://lenta.ru/news/2026/12/19/rossiyskiy-zvukorezhisser-pogib-v-dtp-vmeste-s-zhenoy/",
-   "category": "Культура",
-   "date": "2026-12-19T19:09:00+00:00"
-  },
-  {
-   "id": "trusova-vyigrala-chempionat-rossii",
-   "title": "Трусова выиграла чемпионат России",
-   "link": "https://lenta.ru/news/2026/12/19/trusova-vyigrala-chempionat-rossii/",
-   "category": "Спорт",
-   "date": "2026-12-19T18:52:00+00:00"
-  },
-  {
-   "id": "chempion-mira-po-letnemu-biatlonu-pogib-v-zone-svo",
-   "title": "Чемпион мира по летнему биатлону погиб в зоне СВО",
-   "link": "https://lenta.ru/news/2026/12/19/chempion-mira-po-letnemu-biatlonu-pogib-v-zone-svo/",
-   "category": "Спорт",
-   "date": "2026-12-19T17:54:05+00:00"
-  },
-  {
-   "id": "rossiyanam-perechislili-ploho-sochetayuschiesya-s-alkogolem-produkty",
-   "title": "Россиянам перечислили плохо сочетающиеся с алкоголем продукты",
-   "link": "https://lenta.ru/news/2026/12/19/rossiyanam-perechislili-ploho-sochetayuschiesya-s-alkogolem-produkty/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T17:16:00+00:00"
-  },
-  {
-   "id": "nazvana-rasprostranennaya-oshibka-podschityvayuschih-kalorii-rossiyan-v-novogodnyuyu-noch",
-   "title": "Названа распространенная ошибка подсчитывающих калории россиян в новогоднюю ночь",
-   "link": "https://lenta.ru/news/2026/12/19/nazvana-rasprostranennaya-oshibka-podschityvayuschih-kalorii-rossiyan-v-novogodnyuyu-noch/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T17:13:00+00:00"
-  },
-  {
-   "id": "sygravshuyu-rol-podrugi-dzheymsa-bonda-aktrisu-zahoteli-otmenit-na-ukraine",
-   "title": "Сыгравшую роль подруги Джеймса Бонда актрису захотели отменить на Украине",
-   "link": "https://lenta.ru/news/2026/12/19/sygravshuyu-rol-podrugi-dzheymsa-bonda-aktrisu-zahoteli-otmenit-na-ukraine/",
-   "category": "Культура",
-   "date": "2026-12-19T16:49:27+00:00"
-  },
-  {
-   "id": "robotu-vpervye-udalos-ispolnit-troynoe-salto-na-meste",
-   "title": "Роботу впервые удалось исполнить тройное сальто на месте",
-   "link": "https://lenta.ru/news/2026/12/19/robotu-vpervye-udalos-ispolnit-troynoe-salto-na-meste/",
-   "category": "Наука и техника",
-   "date": "2026-12-19T16:02:42+00:00"
-  },
-  {
-   "id": "narkolog-predupredil-ob-osoboy-opasnosti-alkogolya-v-dekabre",
-   "title": "Нарколог предупредил об особой опасности алкоголя в декабре",
-   "link": "https://lenta.ru/news/2026/12/19/narkolog-predupredil-ob-osoboy-opasnosti-alkogolya-v-dekabre/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T14:35:00+00:00"
-  },
-  {
-   "id": "rossiyanin-opisal-kulturu-frantsii-slovami-ne-prinyato-zvat-gostey-domoy",
-   "title": "Россиянин описал культуру Франции словами «счет делят с аптекарской точностью»",
-   "link": "https://lenta.ru/news/2026/12/19/rossiyanin-opisal-kulturu-frantsii-slovami-ne-prinyato-zvat-gostey-domoy/",
-   "category": "Путешествия",
-   "date": "2026-12-19T14:34:00+00:00"
   }
  ]
 }
