@@ -1,14 +1,91 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-20T11:57:03.639091+00:00",
+ "updated": "2026-12-20T17:08:50.435117+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "razreshil",
+   "title": "Священник разрешил молодежи «могать»",
+   "link": "https://lenta.ru/news/2026/12/20/razreshil/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T16:22:00+00:00"
+  },
+  {
+   "id": "brekotkin",
+   "title": "Брекоткин из «Уральских пельменей» объяснил отказ вести соцсети",
+   "link": "https://lenta.ru/news/2026/12/20/brekotkin/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T15:10:00+00:00"
+  },
+  {
+   "id": "vrach-nazvala-odno-iz-samyh-poleznyh-blyud-na-novogodnem-stole-rossiyan",
+   "title": "Врач назвала одно из самых полезных блюд на новогоднем столе россиян",
+   "link": "https://lenta.ru/news/2026/12/20/vrach-nazvala-odno-iz-samyh-poleznyh-blyud-na-novogodnem-stole-rossiyan/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T14:30:00+00:00"
+  },
+  {
+   "id": "gogunskiy-hvalil-organizovavshee-prazdnik-v-sgorevshem-restorane-butler-agentstvo",
+   "title": "Гогунский хвалил организовавшее праздник в сгоревшем ресторане Butler агентство",
+   "link": "https://lenta.ru/news/2026/12/20/gogunskiy-hvalil-organizovavshee-prazdnik-v-sgorevshem-restorane-butler-agentstvo/",
+   "category": "Культура",
+   "date": "2026-12-20T14:16:00+00:00"
+  },
+  {
+   "id": "trusova-vystupit-na-chempionate-evropy-v-2027-godu",
+   "title": "Трусова выступит на чемпионате Европы в 2027 году",
+   "link": "https://lenta.ru/news/2026/12/20/trusova-vystupit-na-chempionate-evropy-v-2027-godu/",
+   "category": "Спорт",
+   "date": "2026-12-20T13:55:00+00:00"
+  },
+  {
+   "id": "glavniye",
+   "title": "Россиянам назвали главные схемы мошенников в 2026 году",
+   "link": "https://lenta.ru/news/2026/12/20/glavniye/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T13:00:00+00:00"
+  },
+  {
+   "id": "rossiyan-prizvali-ne-zazhiratsya",
+   "title": "Россиян призвали «не зажираться»",
+   "link": "https://lenta.ru/news/2026/12/20/rossiyan-prizvali-ne-zazhiratsya/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T12:54:00+00:00"
+  },
+  {
+   "id": "ukraintsy-sorvali-kontsert-pravoslavnogo-hora-v-evrope",
+   "title": "Украинцы сорвали концерт православного хора в Европе",
+   "link": "https://lenta.ru/news/2026/12/20/ukraintsy-sorvali-kontsert-pravoslavnogo-hora-v-evrope/",
+   "category": "Культура",
+   "date": "2026-12-20T12:52:00+00:00"
+  },
+  {
+   "id": "viktoriya-bonya-zayavila-o-planah-pokorit-dve-gory-v-2027-godu",
+   "title": "Виктория Боня заявила о планах покорить две горы в 2027 году",
+   "link": "https://lenta.ru/news/2026/12/20/viktoriya-bonya-zayavila-o-planah-pokorit-dve-gory-v-2027-godu/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T12:35:00+00:00"
+  },
+  {
+   "id": "pravila-vybora-doktorskoy-kolbasy",
+   "title": "Россиянам назвали главные правила выбора качественной докторской колбасы",
+   "link": "https://lenta.ru/news/2026/12/20/pravila-vybora-doktorskoy-kolbasy/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T12:31:00+00:00"
+  },
+  {
+   "id": "posledniy",
+   "title": "Осужденный бывший директор Газманова рассказал о последнем разговоре с ним",
+   "link": "https://lenta.ru/news/2026/12/20/posledniy/",
+   "category": "Культура",
+   "date": "2026-12-20T12:01:00+00:00"
+  },
   {
    "id": "ushedshiy-iz-rossii-avtogigant-podal-zayavki-na-registratsiyu-chetyreh-tovarnyh-znakov",
    "title": "Ушедший из России автогигант подал заявки на регистрацию четырех товарных знаков",
    "link": "https://lenta.ru/news/2026/12/20/ushedshiy-iz-rossii-avtogigant-podal-zayavki-na-registratsiyu-chetyreh-tovarnyh-znakov/",
    "category": "Авто",
-   "date": "2026-12-20T11:52:06+00:00"
+   "date": "2026-12-20T11:52:00+00:00"
   },
   {
    "id": "posledstviya-avarii-s-uchastiem-rossiyan-v-tailande-popali-na-video",
@@ -100,83 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/20/u-doktora-myasnikova-pochernelo-litso/",
    "category": "Интернет и СМИ",
    "date": "2026-12-20T06:32:00+00:00"
-  },
-  {
-   "id": "aeroporty-chetyreh-rossiyskih-gorodov-priostanovili-rabotu",
-   "title": "Аэропорты четырех российских городов приостановили работу",
-   "link": "https://lenta.ru/news/2026/12/20/aeroporty-chetyreh-rossiyskih-gorodov-priostanovili-rabotu/",
-   "category": "Путешествия",
-   "date": "2026-12-20T06:25:00+00:00"
-  },
-  {
-   "id": "stomotolog-rasskazal-o-nastoyaschem-vliyanii-kofe-na-zdorovie-zubov",
-   "title": "Стоматолог рассказал о настоящем влиянии кофе на здоровье зубов",
-   "link": "https://lenta.ru/news/2026/12/20/stomotolog-rasskazal-o-nastoyaschem-vliyanii-kofe-na-zdorovie-zubov/",
-   "category": "Забота о себе",
-   "date": "2026-12-20T05:47:00+00:00"
-  },
-  {
-   "id": "nazvany-poleznye-alternativy-mayoneznym-salatam",
-   "title": "Названы полезные альтернативы майонезным салатам",
-   "link": "https://lenta.ru/news/2026/12/20/nazvany-poleznye-alternativy-mayoneznym-salatam/",
-   "category": "Забота о себе",
-   "date": "2026-12-20T05:46:57+00:00"
-  },
-  {
-   "id": "rossiyanam-nazvali",
-   "title": "Россиянам рассказали о безопасном употреблении мандаринов",
-   "link": "https://lenta.ru/news/2026/12/20/rossiyanam-nazvali/",
-   "category": "Забота о себе",
-   "date": "2026-12-20T05:23:00+00:00"
-  },
-  {
-   "id": "rossiyanam-nazvali-sposoby-zaschity-telefona-ot-moshennikov",
-   "title": "Россиянам назвали способы защиты телефона от мошенников",
-   "link": "https://lenta.ru/news/2026/12/20/rossiyanam-nazvali-sposoby-zaschity-telefona-ot-moshennikov/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-20T04:03:00+00:00"
-  },
-  {
-   "id": "nazvany-faktory-riska-razvitiya-poslerodovoy-depressii",
-   "title": "Названы факторы риска развития послеродовой депрессии",
-   "link": "https://lenta.ru/news/2026/12/19/nazvany-faktory-riska-razvitiya-poslerodovoy-depressii/",
-   "category": "Забота о себе",
-   "date": "2026-12-20T03:54:41+00:00"
-  },
-  {
-   "id": "rossiyanam-nazvali-sposob-otlichit-gripp-ot-orvi",
-   "title": "Россиянам назвали способ отличить грипп от ОРВИ",
-   "link": "https://lenta.ru/news/2026/12/20/rossiyanam-nazvali-sposob-otlichit-gripp-ot-orvi/",
-   "category": "Забота о себе",
-   "date": "2026-12-20T03:45:01+00:00"
-  },
-  {
-   "id": "dvum-kategoriyam-voditeley-napomnili-o-neobhodimosti-zameny-prav-v-2027-godu",
-   "title": "Двум категориям водителей напомнили о необходимости замены прав в 2027 году",
-   "link": "https://lenta.ru/news/2026/12/20/dvum-kategoriyam-voditeley-napomnili-o-neobhodimosti-zameny-prav-v-2027-godu/",
-   "category": "Авто",
-   "date": "2026-12-20T03:43:00+00:00"
-  },
-  {
-   "id": "mvd-avstralii-soobschilo-o-kiberintsidente-na-fone-ataki",
-   "title": "МВД Австралии сообщило о киберинциденте на фоне атаки",
-   "link": "https://lenta.ru/news/2026/12/20/mvd-avstralii-soobschilo-o-kiberintsidente-na-fone-ataki/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-20T03:38:39+00:00"
-  },
-  {
-   "id": "kardiolog-perechislila-vredyaschie-zdorovyu-privychki",
-   "title": "Кардиолог перечислила вредящие здоровью привычки",
-   "link": "https://lenta.ru/news/2026/12/20/kardiolog-perechislila-vredyaschie-zdorovyu-privychki/",
-   "category": "Забота о себе",
-   "date": "2026-12-20T02:41:16+00:00"
-  },
-  {
-   "id": "v-mvd-raskryli-shemy-obmana-s-trudoustroystvom",
-   "title": "В МВД раскрыли схемы обмана с трудоустройством",
-   "link": "https://lenta.ru/news/2026/12/20/v-mvd-raskryli-shemy-obmana-s-trudoustroystvom/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-20T02:33:00+00:00"
   }
  ]
 }
