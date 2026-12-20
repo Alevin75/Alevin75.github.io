@@ -1,8 +1,22 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-20T17:08:50.435117+00:00",
+ "updated": "2026-12-20T21:18:02.282284+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "simonyan-soobschila-o-predstoyaschem-lechenii",
+   "title": "Симоньян сообщила о предстоящем лечении",
+   "link": "https://lenta.ru/news/2026/12/20/simonyan-soobschila-o-predstoyaschem-lechenii/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T20:06:00+00:00"
+  },
+  {
+   "id": "bari-alibasovu",
+   "title": "Бари Алибасову срочно потребовалась помощь врачей",
+   "link": "https://lenta.ru/news/2026/12/20/bari-alibasovu/",
+   "category": "Культура",
+   "date": "2026-12-20T18:00:00+00:00"
+  },
   {
    "id": "razreshil",
    "title": "Священник разрешил молодежи «могать»",
@@ -163,20 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/20/rossiyanka-opisala-poezdku-v-tailand-slovami-nam-otmenili-zhilie-za-nedelyu-do-priezda/",
    "category": "Путешествия",
    "date": "2026-12-20T07:36:36+00:00"
-  },
-  {
-   "id": "nazvany-gruppy-s-naibolshim-riskom-tyazhelogo-techeniya-grippa",
-   "title": "Названы группы с наибольшим риском тяжелого течения гриппа",
-   "link": "https://lenta.ru/news/2026/12/20/nazvany-gruppy-s-naibolshim-riskom-tyazhelogo-techeniya-grippa/",
-   "category": "Наука и техника",
-   "date": "2026-12-20T06:45:35+00:00"
-  },
-  {
-   "id": "u-doktora-myasnikova-pochernelo-litso",
-   "title": "У доктора Мясникова почернело лицо",
-   "link": "https://lenta.ru/news/2026/12/20/u-doktora-myasnikova-pochernelo-litso/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-20T06:32:00+00:00"
   }
  ]
 }
