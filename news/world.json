@@ -1,182 +1,182 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-22T15:40:11.113651+00:00",
+ "updated": "2026-12-22T21:17:30.015064+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "long-afini",
+   "title": "«Здесь покоится ангел». Европейскую столицу потрясло жестокое убийство туристки. Ее тело нашли в чемодане в центре города",
+   "link": "https://lenta.ru/news/2026/12/23/long-afini/",
+   "category": "Путешествия",
+   "date": "2026-12-22T21:01:25+00:00"
+  },
+  {
+   "id": "mask-rasskazal-o-vozvraschayuschey-zrenie-tehnologii",
+   "title": "Маск рассказал о возвращающей зрение технологии",
+   "link": "https://lenta.ru/news/2026/12/22/mask-rasskazal-o-vozvraschayuschey-zrenie-tehnologii/",
+   "category": "Наука и техника",
+   "date": "2026-12-22T20:46:00+00:00"
+  },
+  {
+   "id": "populyarnye-preparaty-dlya-pohudeniya-svyazali-s-riskom-nezaplanirovannoy-beremennosti",
+   "title": "Популярные препараты для похудения связали с риском незапланированной беременности",
+   "link": "https://lenta.ru/news/2026/12/22/populyarnye-preparaty-dlya-pohudeniya-svyazali-s-riskom-nezaplanirovannoy-beremennosti/",
+   "category": "Забота о себе",
+   "date": "2026-12-22T20:24:00+00:00"
+  },
+  {
+   "id": "uehavshaya-iz-rossii-v-ssha-blogersha-stolknulas-s-krokodilami",
+   "title": "Уехавшая из России в США блогерша столкнулась с крокодилами",
+   "link": "https://lenta.ru/news/2026/12/22/uehavshaya-iz-rossii-v-ssha-blogersha-stolknulas-s-krokodilami/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T20:15:00+00:00"
+  },
+  {
+   "id": "populyarnyy-rossiyskiy-komik-silno-zabolel",
+   "title": "Популярный российский комик сильно заболел",
+   "link": "https://lenta.ru/news/2026/12/22/populyarnyy-rossiyskiy-komik-silno-zabolel/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T19:17:00+00:00"
+  },
+  {
+   "id": "vyrazhenie-litsa-populyarnoy-blogershi-stalo-memom-posle-s-emok-u-sobchak",
+   "title": "Выражение лица популярной блогерши стало мемом после съемок у Собчак",
+   "link": "https://lenta.ru/news/2026/12/22/vyrazhenie-litsa-populyarnoy-blogershi-stalo-memom-posle-s-emok-u-sobchak/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T18:15:00+00:00"
+  },
+  {
+   "id": "moskvichka-poluchila-na-taynogo-santu-svechu-v-vide-penisa-i-okazalas-v-bolnitse",
+   "title": "Москвичка получила на «Тайного Санту» свечу в виде пениса и оказалась в больнице",
+   "link": "https://lenta.ru/news/2026/12/22/moskvichka-poluchila-na-taynogo-santu-svechu-v-vide-penisa-i-okazalas-v-bolnitse/",
+   "category": "Забота о себе",
+   "date": "2026-12-22T18:05:00+00:00"
+  },
+  {
+   "id": "guzeeva-rasskazala-o-novogodnih-podarkah-blizkim",
+   "title": "Гузеева рассказала о новогодних подарках близким",
+   "link": "https://lenta.ru/news/2026/12/22/guzeeva-rasskazala-o-novogodnih-podarkah-blizkim/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T17:57:00+00:00"
+  },
+  {
+   "id": "vrach-raskryl-tri-nepriyatnyh-fakta-o-zdorovie-posle-30-let",
+   "title": "Врач раскрыл три неприятных факта о здоровье после 30 лет",
+   "link": "https://lenta.ru/news/2026/12/22/vrach-raskryl-tri-nepriyatnyh-fakta-o-zdorovie-posle-30-let/",
+   "category": "Забота о себе",
+   "date": "2026-12-22T17:27:00+00:00"
+  },
+  {
+   "id": "prodyuser-nazval-preimuschestvo-pugachevoy-pered-drugimi-uehavshimi-iz-rossii-artistami",
+   "title": "Продюсер назвал преимущество Пугачевой перед другими уехавшими из России артистами",
+   "link": "https://lenta.ru/news/2026/12/22/prodyuser-nazval-preimuschestvo-pugachevoy-pered-drugimi-uehavshimi-iz-rossii-artistami/",
+   "category": "Культура",
+   "date": "2026-12-22T17:16:00+00:00"
+  },
+  {
+   "id": "zvezda-gruppy-mirazh-umer-posle-tyazheloy-bolezni",
+   "title": "Звезда группы «Мираж» умер после тяжелой болезни",
+   "link": "https://lenta.ru/news/2026/12/22/zvezda-gruppy-mirazh-umer-posle-tyazheloy-bolezni/",
+   "category": "Культура",
+   "date": "2026-12-22T17:13:00+00:00"
+  },
+  {
+   "id": "samoylova-matom-vyskazalas-o-2026-m-gode",
+   "title": "Самойлова матом высказалась о 2026 годе",
+   "link": "https://lenta.ru/news/2026/12/22/samoylova-matom-vyskazalas-o-2026-m-gode/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T17:12:00+00:00"
+  },
+  {
+   "id": "bolshuyu-dalnost-udarnogo-bm-70-ob-yasnili",
+   "title": "Большую дальность ударного БМ-70 объяснили",
+   "link": "https://lenta.ru/news/2026/12/22/bolshuyu-dalnost-udarnogo-bm-70-ob-yasnili/",
+   "category": "Наука и техника",
+   "date": "2026-12-22T17:05:00+00:00"
+  },
+  {
+   "id": "mat-ubityh-v-tailande-rossiyan-opisala-sluchivsheesya-frazoy-izbili-do-poteri-soznaniya",
+   "title": "Мать убитых в Таиланде россиян описала случившееся фразой «избили до потери сознания»",
+   "link": "https://lenta.ru/news/2026/12/22/mat-ubityh-v-tailande-rossiyan-opisala-sluchivsheesya-frazoy-izbili-do-poteri-soznaniya/",
+   "category": "Путешествия",
+   "date": "2026-12-22T17:02:00+00:00"
+  },
+  {
+   "id": "prodyuser-predrek-otmenennym-artistam-zabvenie",
+   "title": "Продюсер предрек отмененным артистам забвение",
+   "link": "https://lenta.ru/news/2026/12/22/prodyuser-predrek-otmenennym-artistam-zabvenie/",
+   "category": "Культура",
+   "date": "2026-12-22T16:59:00+00:00"
+  },
+  {
+   "id": "vneshnost-blogera-soboleva-v-video-sobchak-udivila-polzovateley-seti",
+   "title": "Внешность блогера Соболева в видео Собчак удивила пользователей сети",
+   "link": "https://lenta.ru/news/2026/12/22/vneshnost-blogera-soboleva-v-video-sobchak-udivila-polzovateley-seti/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T16:48:00+00:00"
+  },
+  {
+   "id": "rossiyskih-rezhisserov-prizvali-ne-zvat-dolinu-na-roli-zlodeek",
+   "title": "Российских режиссеров призвали не звать Долину на роли злодеек",
+   "link": "https://lenta.ru/news/2026/12/22/rossiyskih-rezhisserov-prizvali-ne-zvat-dolinu-na-roli-zlodeek/",
+   "category": "Культура",
+   "date": "2026-12-22T16:29:00+00:00"
+  },
+  {
+   "id": "kardiolog-predupredila-zhenschin-o-priznakah-infarkta",
+   "title": "Кардиолог предупредила женщин о признаках инфаркта",
+   "link": "https://lenta.ru/news/2026/12/22/kardiolog-predupredila-zhenschin-o-priznakah-infarkta/",
+   "category": "Забота о себе",
+   "date": "2026-12-22T16:29:00+00:00"
+  },
+  {
+   "id": "psiholog-dala-sovet-zhelayuschim-priznatsya-detyam-v-nerealnosti-deda-moroza",
+   "title": "Психолог дала совет желающим признаться детям в нереальности Деда Мороза",
+   "link": "https://lenta.ru/news/2026/12/22/psiholog-dala-sovet-zhelayuschim-priznatsya-detyam-v-nerealnosti-deda-moroza/",
+   "category": "Забота о себе",
+   "date": "2026-12-22T16:18:00+00:00"
+  },
+  {
+   "id": "rossiyskim-turistam-dali-sovety-na-fone-vspyshki-neizvestnoy-bolezni-v-egipte",
+   "title": "Российским туристам дали советы на фоне вспышки неизвестной болезни в Египте",
+   "link": "https://lenta.ru/news/2026/12/22/rossiyskim-turistam-dali-sovety-na-fone-vspyshki-neizvestnoy-bolezni-v-egipte/",
+   "category": "Путешествия",
+   "date": "2026-12-22T16:03:00+00:00"
+  },
+  {
+   "id": "problemy-sistemy-ohlazhdeniya-mks-sochli-nekritichnymi",
+   "title": "Проблемы системы охлаждения МКС сочли некритичными",
+   "link": "https://lenta.ru/news/2026/12/22/problemy-sistemy-ohlazhdeniya-mks-sochli-nekritichnymi/",
+   "category": "Наука и техника",
+   "date": "2026-12-22T16:02:00+00:00"
+  },
+  {
+   "id": "gibridnyy-krossover-volkswagen-poluchil-pyat-zvezd-c-ncap",
+   "title": "Гибридный кроссовер Volkswagen получил пять звезд C-NCAP",
+   "link": "https://lenta.ru/news/2026/12/22/gibridnyy-krossover-volkswagen-poluchil-pyat-zvezd-c-ncap/",
+   "category": "Авто",
+   "date": "2026-12-22T16:01:00+00:00"
+  },
+  {
+   "id": "otkazavsheysya-ot-prosekko-volochkovoy-predlozhili-otpravitsya-v-sibir",
+   "title": "Отказавшейся от просекко Волочковой предложили отправиться в Сибирь",
+   "link": "https://lenta.ru/news/2026/12/22/otkazavsheysya-ot-prosekko-volochkovoy-predlozhili-otpravitsya-v-sibir/",
+   "category": "Культура",
+   "date": "2026-12-22T15:50:00+00:00"
+  },
+  {
+   "id": "psiholog-ob-yasnila-voznikayuschee-v-kontse-dekabrya-chuvstvo-toski",
+   "title": "Психолог объяснила возникающее в конце декабря чувство тоски",
+   "link": "https://lenta.ru/news/2026/12/22/psiholog-ob-yasnila-voznikayuschee-v-kontse-dekabrya-chuvstvo-toski/",
+   "category": "Забота о себе",
+   "date": "2026-12-22T15:47:00+00:00"
+  },
   {
    "id": "nazvana-glavnaya-oshibka-v-vospitanii-detey",
    "title": "Названа главная ошибка в воспитании детей",
    "link": "https://lenta.ru/news/2026/12/22/nazvana-glavnaya-oshibka-v-vospitanii-detey/",
    "category": "Забота о себе",
    "date": "2026-12-22T15:36:46+00:00"
-  },
-  {
-   "id": "rossiyan-prizvali-srochno-vyzyvat-skoruyu-pri-poyavlenii-chetyreh-simptomov",
-   "title": "Россиян призвали срочно вызывать скорую при появлении четырех симптомов",
-   "link": "https://lenta.ru/news/2026/12/22/rossiyan-prizvali-srochno-vyzyvat-skoruyu-pri-poyavlenii-chetyreh-simptomov/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T15:34:44+00:00"
-  },
-  {
-   "id": "gagarina-obratilas-k-vladimiru-putinu",
-   "title": "Гагарина обратилась к Владимиру Путину",
-   "link": "https://lenta.ru/news/2026/12/22/gagarina-obratilas-k-vladimiru-putinu/",
-   "category": "Культура",
-   "date": "2026-12-22T15:33:44+00:00"
-  },
-  {
-   "id": "skabeeva-ukazala-na-signal-zelenskogo-zaluzhnomu",
-   "title": "Скабеева указала на сигнал Зеленского Залужному",
-   "link": "https://lenta.ru/news/2026/12/22/skabeeva-ukazala-na-signal-zelenskogo-zaluzhnomu/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-22T15:27:00+00:00"
-  },
-  {
-   "id": "moskovskih-avtomobilistov-predupredili-ob-opasnosti-na-dorogah",
-   "title": "Московских автомобилистов предупредили об опасности на дорогах",
-   "link": "https://lenta.ru/news/2026/12/22/moskovskih-avtomobilistov-predupredili-ob-opasnosti-na-dorogah/",
-   "category": "Авто",
-   "date": "2026-12-22T15:22:00+00:00"
-  },
-  {
-   "id": "rossiyskih-turistov-predupredili-o-smertelnoy-opasnosti-obezyan-na-kurortah-azii",
-   "title": "Российских туристов предупредили о смертельной опасности обезьян на курортах Азии",
-   "link": "https://lenta.ru/news/2026/12/22/rossiyskih-turistov-predupredili-o-smertelnoy-opasnosti-obezyan-na-kurortah-azii/",
-   "category": "Путешествия",
-   "date": "2026-12-22T15:06:00+00:00"
-  },
-  {
-   "id": "porsche-naznachil-premieru-elektricheskogo-718-boxster",
-   "title": "Porsche назначил премьеру электрического 718 Boxster",
-   "link": "https://lenta.ru/news/2026/12/22/porsche-naznachil-premieru-elektricheskogo-718-boxster/",
-   "category": "Авто",
-   "date": "2026-12-22T15:03:00+00:00"
-  },
-  {
-   "id": "rossiyskiy-ka-52-sobiet-drony-vsu-chetyrmya-sposobami",
-   "title": "Российский Ка-52 собьет дроны ВСУ четырьмя способами",
-   "link": "https://lenta.ru/news/2026/12/22/rossiyskiy-ka-52-sobiet-drony-vsu-chetyrmya-sposobami/",
-   "category": "Наука и техника",
-   "date": "2026-12-22T15:01:00+00:00"
-  },
-  {
-   "id": "nazvany-neochevidnye-simptomy-raka-molochnoy-zhelezy",
-   "title": "Названы неочевидные симптомы рака молочной железы",
-   "link": "https://lenta.ru/news/2026/12/22/nazvany-neochevidnye-simptomy-raka-molochnoy-zhelezy/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T15:00:00+00:00"
-  },
-  {
-   "id": "doktor-myasnikov-poshutil-nad-poluchivshey-sovet-ne-pit-alkogol-patsientkoy",
-   "title": "Доктор Мясников пошутил над получившей совет не пить алкоголь пациенткой",
-   "link": "https://lenta.ru/news/2026/12/22/doktor-myasnikov-poshutil-nad-poluchivshey-sovet-ne-pit-alkogol-patsientkoy/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-22T14:48:00+00:00"
-  },
-  {
-   "id": "gastroenterolog-prizvala-nekotoryh-lyudey-otkazatsya-ot-mandarinov",
-   "title": "Гастроэнтеролог призвала некоторых людей отказаться от мандаринов",
-   "link": "https://lenta.ru/news/2026/12/22/gastroenterolog-prizvala-nekotoryh-lyudey-otkazatsya-ot-mandarinov/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T14:26:00+00:00"
-  },
-  {
-   "id": "rossiyanam-sprognozirovali-tseny-na-mashiny-toyota-i-bmw-pri-vozvraschenii",
-   "title": "Россиянам спрогнозировали цены на машины Toyota и BMW при возвращении",
-   "link": "https://lenta.ru/news/2026/12/22/rossiyanam-sprognozirovali-tseny-na-mashiny-toyota-i-bmw-pri-vozvraschenii/",
-   "category": "Авто",
-   "date": "2026-12-22T14:21:00+00:00"
-  },
-  {
-   "id": "zaluzhnyy-podal-v-sud-na-durova",
-   "title": "Залужный подал в суд на Дурова",
-   "link": "https://lenta.ru/news/2026/12/22/zaluzhnyy-podal-v-sud-na-durova/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-22T14:15:00+00:00"
-  },
-  {
-   "id": "gosduma-reshila-ne-vozvraschat-pivo-na-rossiyskie-stadiony",
-   "title": "Госдума решила не возвращать пиво на российские стадионы",
-   "link": "https://lenta.ru/news/2026/12/22/gosduma-reshila-ne-vozvraschat-pivo-na-rossiyskie-stadiony/",
-   "category": "Спорт",
-   "date": "2026-12-22T14:08:00+00:00"
-  },
-  {
-   "id": "rossiyskie-drony-pvh-dostavili-500-kilogrammov-gruza-za-nedelyu",
-   "title": "Российские дроны «ПВХ» доставили 500 килограммов груза за неделю",
-   "link": "https://lenta.ru/news/2026/12/22/rossiyskie-drony-pvh-dostavili-500-kilogrammov-gruza-za-nedelyu/",
-   "category": "Наука и техника",
-   "date": "2026-12-22T14:06:00+00:00"
-  },
-  {
-   "id": "meditsinskogo-robota-kurier-dlya-zony-svo-pokazali-na-foto",
-   "title": "Медицинского робота «Курьер» для зоны СВО показали на фото",
-   "link": "https://lenta.ru/news/2026/12/22/meditsinskogo-robota-kurier-dlya-zony-svo-pokazali-na-foto/",
-   "category": "Наука и техника",
-   "date": "2026-12-22T13:55:00+00:00"
-  },
-  {
-   "id": "katya-lel-otsenila-otmenu-komikov-za-shutki-ob-iznasilovaniyah",
-   "title": "Катя Лель оценила отмену комиков за шутки об изнасилованиях",
-   "link": "https://lenta.ru/news/2026/12/22/katya-lel-otsenila-otmenu-komikov-za-shutki-ob-iznasilovaniyah/",
-   "category": "Культура",
-   "date": "2026-12-22T13:55:00+00:00"
-  },
-  {
-   "id": "izvestnyy-rossiyskiy-bloger-prinyal-rody-i-rasplakalsya",
-   "title": "Известный российский блогер принял роды и расплакался",
-   "link": "https://lenta.ru/news/2026/12/22/izvestnyy-rossiyskiy-bloger-prinyal-rody-i-rasplakalsya/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-22T13:46:00+00:00"
-  },
-  {
-   "id": "nazvany-sposoby-izbezhat-obostreniya-zabolevaniy-zhkt-v-novogodnie-prazdniki",
-   "title": "Названы способы избежать обострения заболеваний ЖКТ в новогодние праздники",
-   "link": "https://lenta.ru/news/2026/12/22/nazvany-sposoby-izbezhat-obostreniya-zabolevaniy-zhkt-v-novogodnie-prazdniki/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T13:36:42+00:00"
-  },
-  {
-   "id": "rossiyane-stali-bolshe-interesovatsya-poezdkami-za-granitsu",
-   "title": "Россияне стали больше интересоваться поездками за границу",
-   "link": "https://lenta.ru/news/2026/12/22/rossiyane-stali-bolshe-interesovatsya-poezdkami-za-granitsu/",
-   "category": "Путешествия",
-   "date": "2026-12-22T13:34:00+00:00"
-  },
-  {
-   "id": "gta-6",
-   "title": "Основную сюжетную линию GTA VI прошли 11 процентов игроков",
-   "link": "https://lenta.ru/news/2026/12/22/gta-6/",
-   "category": "Наука и техника",
-   "date": "2026-12-22T13:33:00+00:00"
-  },
-  {
-   "id": "raskryty-mysli-lyudey-v-moment-smertelnoy-opasnosti",
-   "title": "Раскрыты мысли людей в момент смертельной опасности",
-   "link": "https://lenta.ru/news/2026/12/22/raskryty-mysli-lyudey-v-moment-smertelnoy-opasnosti/",
-   "category": "Наука и техника",
-   "date": "2026-12-22T13:31:15+00:00"
-  },
-  {
-   "id": "gollivudskuyu-zvezdu-nulevyh-snyali-na-ulitse-s-otkrytoy-ranoy",
-   "title": "Голливудскую звезду нулевых сняли на улице с открытой раной",
-   "link": "https://lenta.ru/news/2026/12/22/gollivudskuyu-zvezdu-nulevyh-snyali-na-ulitse-s-otkrytoy-ranoy/",
-   "category": "Культура",
-   "date": "2026-12-22T13:21:00+00:00"
-  },
-  {
-   "id": "rossiya-ispytala-novuyu-sistemu-tsifrovoy-radiosvyazi-dlya-boevyh-bpla",
-   "title": "Россия испытала новую систему цифровой радиосвязи для боевых БПЛА",
-   "link": "https://lenta.ru/news/2026/12/22/rossiya-ispytala-novuyu-sistemu-tsifrovoy-radiosvyazi-dlya-boevyh-bpla/",
-   "category": "Наука и техника",
-   "date": "2026-12-22T13:16:00+00:00"
-  },
-  {
-   "id": "avtomobilistam-raskryli-prichiny-sleshplenninga-na-zimney-doroge",
-   "title": "Автомобилистам раскрыли причины слэшпленнинга на зимней дороге",
-   "link": "https://lenta.ru/news/2026/12/22/avtomobilistam-raskryli-prichiny-sleshplenninga-na-zimney-doroge/",
-   "category": "Авто",
-   "date": "2026-12-22T13:13:00+00:00"
   }
  ]
 }
