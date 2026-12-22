@@ -1,8 +1,134 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-21T17:42:33.017609+00:00",
+ "updated": "2026-12-22T00:13:51.859995+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "partneru-zasypayuschey-vo-vremya-seksa-zhenschiny-dali-sovet",
+   "title": "Партнеру засыпающей во время секса женщины дали совет",
+   "link": "https://lenta.ru/news/2026/12/22/partneru-zasypayuschey-vo-vremya-seksa-zhenschiny-dali-sovet/",
+   "category": "Забота о себе",
+   "date": "2026-12-22T00:01:16+00:00"
+  },
+  {
+   "id": "akter-iz-klana-soprano-pokonchil-s-soboy",
+   "title": "Актер из «Клана Сопрано» покончил с собой",
+   "link": "https://lenta.ru/news/2026/12/22/akter-iz-klana-soprano-pokonchil-s-soboy/",
+   "category": "Культура",
+   "date": "2026-12-21T23:52:00+00:00"
+  },
+  {
+   "id": "astronom-ob-yasnil-poyavlenie-ognennogo-shara-nad-uralom",
+   "title": "Астроном объяснил появление огненного шара над Уралом",
+   "link": "https://lenta.ru/news/2026/12/22/astronom-ob-yasnil-poyavlenie-ognennogo-shara-nad-uralom/",
+   "category": "Наука и техника",
+   "date": "2026-12-21T23:49:17+00:00"
+  },
+  {
+   "id": "v-kitae-vyyavili-tri-sluchaya-zarazheniya-smertelno-opasnym-virusom",
+   "title": "В Китае выявили три случая заражения смертельно опасным вирусом",
+   "link": "https://lenta.ru/news/2026/12/22/v-kitae-vyyavili-tri-sluchaya-zarazheniya-smertelno-opasnym-virusom/",
+   "category": "Наука и техника",
+   "date": "2026-12-21T23:31:04+00:00"
+  },
+  {
+   "id": "devushka-obozlilas-na-iskusstvennyy-intellekt-po-neozhidannoy-prichine",
+   "title": "Девушка обозлилась на искусственный интеллект по неожиданной причине",
+   "link": "https://lenta.ru/news/2026/12/22/devushka-obozlilas-na-iskusstvennyy-intellekt-po-neozhidannoy-prichine/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-21T23:30:45+00:00"
+  },
+  {
+   "id": "prezident-uefa-raskritikoval-evropu-za-otnoshenie-k-rossiyskim-sportsmenam",
+   "title": "Президент УЕФА раскритиковал Европу за отношение к российским спортсменам",
+   "link": "https://lenta.ru/news/2026/12/22/prezident-uefa-raskritikoval-evropu-za-otnoshenie-k-rossiyskim-sportsmenam/",
+   "category": "Спорт",
+   "date": "2026-12-21T22:14:54+00:00"
+  },
+  {
+   "id": "neyroseti",
+   "title": "Россиянам назвали правила безопасного использования нейросетей в новогодние праздники",
+   "link": "https://lenta.ru/news/2026/12/22/neyroseti/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-21T22:00:53+00:00"
+  },
+  {
+   "id": "muzhchinam-raskryli-glavnoe-pravilo-nezabyvaemogo-oralnogo-seksa",
+   "title": "Мужчинам раскрыли главное правило незабываемого орального секса",
+   "link": "https://lenta.ru/news/2026/12/22/muzhchinam-raskryli-glavnoe-pravilo-nezabyvaemogo-oralnogo-seksa/",
+   "category": "Забота о себе",
+   "date": "2026-12-21T22:00:40+00:00"
+  },
+  {
+   "id": "vosem-populyarnyh-pischevyh-krasiteley-svyazali-s-povyshennym-riskom-gipertonii",
+   "title": "Восемь популярных пищевых красителей связали с повышенным риском гипертонии",
+   "link": "https://lenta.ru/news/2026/12/22/vosem-populyarnyh-pischevyh-krasiteley-svyazali-s-povyshennym-riskom-gipertonii/",
+   "category": "Наука и техника",
+   "date": "2026-12-21T21:31:06+00:00"
+  },
+  {
+   "id": "ushel-iz-zhizni-sozdatel-skubi-du",
+   "title": "Ушел из жизни создатель «Скуби-Ду»",
+   "link": "https://lenta.ru/news/2026/12/22/ushel-iz-zhizni-sozdatel-skubi-du/",
+   "category": "Культура",
+   "date": "2026-12-21T21:30:00+00:00"
+  },
+  {
+   "id": "turizm-v-odnu-evropeyskuyu-stranu-dlya-rossiyan-zakonchilsya",
+   "title": "Туризм в одну европейскую страну для россиян закончился",
+   "link": "https://lenta.ru/news/2026/12/21/turizm-v-odnu-evropeyskuyu-stranu-dlya-rossiyan-zakonchilsya/",
+   "category": "Путешествия",
+   "date": "2026-12-21T20:42:00+00:00"
+  },
+  {
+   "id": "raskritikovali",
+   "title": "В сети раскритиковали видео с обсуждающими отмену блогеров Собчак и Лебедевым",
+   "link": "https://lenta.ru/news/2026/12/21/raskritikovali/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-21T20:17:00+00:00"
+  },
+  {
+   "id": "blogersha-iz-kanady-otsenila-rossiyskuyu-konfetu-na-20-ballov-iz-10",
+   "title": "Блогерша из Канады оценила российскую конфету на 20 баллов из 10",
+   "link": "https://lenta.ru/news/2026/12/21/blogersha-iz-kanady-otsenila-rossiyskuyu-konfetu-na-20-ballov-iz-10/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-21T19:22:00+00:00"
+  },
+  {
+   "id": "rossiyanka-nashla-v-pole-odnogo-iz-samyh-agressivnyh-zverey-pozhalela-ego-i-priyutila",
+   "title": "Россиянка нашла в поле одного из самых агрессивных зверей, пожалела его и приютила",
+   "link": "https://lenta.ru/news/2026/12/21/rossiyanka-nashla-v-pole-odnogo-iz-samyh-agressivnyh-zverey-pozhalela-ego-i-priyutila/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-21T18:19:00+00:00"
+  },
+  {
+   "id": "rossiyanam-nazvali-privodyaschuyu-k-samoy-muchitelnoy-smerti-bolezn",
+   "title": "Россиянам назвали приводящую к самой мучительной смерти болезнь",
+   "link": "https://lenta.ru/news/2026/12/21/rossiyanam-nazvali-privodyaschuyu-k-samoy-muchitelnoy-smerti-bolezn/",
+   "category": "Забота о себе",
+   "date": "2026-12-21T18:02:00+00:00"
+  },
+  {
+   "id": "situatsiyu-s-shengenskimi-vizami-dlya-rossiyan-opisali-frazoy-zakruchivayut-gayki",
+   "title": "Ситуацию с шенгенскими визами для россиян описали фразой «закручивают гайки»",
+   "link": "https://lenta.ru/news/2026/12/21/situatsiyu-s-shengenskimi-vizami-dlya-rossiyan-opisali-frazoy-zakruchivayut-gayki/",
+   "category": "Путешествия",
+   "date": "2026-12-21T17:56:00+00:00"
+  },
+  {
+   "id": "muzhchina-bez-bileta-pronik-v-aeroport-i-spryatalsya-v-priparkovannom-samolete",
+   "title": "Мужчина без билета проник в аэропорт и спрятался в припаркованном самолете",
+   "link": "https://lenta.ru/news/2026/12/21/muzhchina-bez-bileta-pronik-v-aeroport-i-spryatalsya-v-priparkovannom-samolete/",
+   "category": "Путешествия",
+   "date": "2026-12-21T17:43:00+00:00"
+  },
+  {
+   "id": "odnu-kategoriyu-lyudey-prizvali-s-ostorozhnostyu-est-blyuda-s-novogodnego-stola",
+   "title": "Одну категорию людей призвали с осторожностью есть блюда с новогоднего стола",
+   "link": "https://lenta.ru/news/2026/12/21/odnu-kategoriyu-lyudey-prizvali-s-ostorozhnostyu-est-blyuda-s-novogodnego-stola/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-21T17:43:00+00:00"
+  },
   {
    "id": "turistka-byla-iznasilovana-v-svoy-den-rozhdeniya-v-otele-v-ssha",
    "title": "Туристка оказалась изнасилована в свой день рождения в отеле в США",
@@ -51,132 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/21/turistka-otpravilas-plavat-s-akvalangom-i-propala-bez-vesti-v-tailande/",
    "category": "Путешествия",
    "date": "2026-12-21T16:59:00+00:00"
-  },
-  {
-   "id": "kultovaya-pevitsa-lara-fabian-napisala-pesni-dlya-rossiyskogo-filma",
-   "title": "Культовая певица Лара Фабиан написала песни для российского фильма",
-   "link": "https://lenta.ru/news/2026/12/21/kultovaya-pevitsa-lara-fabian-napisala-pesni-dlya-rossiyskogo-filma/",
-   "category": "Культура",
-   "date": "2026-12-21T16:42:00+00:00"
-  },
-  {
-   "id": "arab-pronik-na-villu-rossiyanki-na-bali-i-spravil-nuzhdu-v-ee-komnate",
-   "title": "Араб проник на виллу россиянки на Бали и справил нужду в ее комнате",
-   "link": "https://lenta.ru/news/2026/12/21/arab-pronik-na-villu-rossiyanki-na-bali-i-spravil-nuzhdu-v-ee-komnate/",
-   "category": "Путешествия",
-   "date": "2026-12-21T16:38:00+00:00"
-  },
-  {
-   "id": "raskryto-vazhneyshee-pravilo-bezopasnogo-novogodnego-zastolya",
-   "title": "Раскрыто важнейшее правило безопасного новогоднего застолья",
-   "link": "https://lenta.ru/news/2026/12/21/raskryto-vazhneyshee-pravilo-bezopasnogo-novogodnego-zastolya/",
-   "category": "Забота о себе",
-   "date": "2026-12-21T16:31:00+00:00"
-  },
-  {
-   "id": "nazvany-samye-populyarnye-u-rossiyan-moschnye-mashiny-iz-alternativnogo-importa",
-   "title": "Названы самые популярные у россиян мощные машины из альтернативного импорта",
-   "link": "https://lenta.ru/news/2026/12/21/nazvany-samye-populyarnye-u-rossiyan-moschnye-mashiny-iz-alternativnogo-importa/",
-   "category": "Авто",
-   "date": "2026-12-21T16:28:00+00:00"
-  },
-  {
-   "id": "sobchak-odnim-slovom-opisala-vizit-putina-na-zanimayuschiysya-yadernymi-issledovaniyami-ob-ekt",
-   "title": "Собчак одним словом описала визит Путина на занимающийся ядерными исследованиями объект",
-   "link": "https://lenta.ru/news/2026/12/21/sobchak-odnim-slovom-opisala-vizit-putina-na-zanimayuschiysya-yadernymi-issledovaniyami-ob-ekt/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-21T16:21:00+00:00"
-  },
-  {
-   "id": "v-rossii-rasskazali-ob-ekosisteme-bronetehniki-s-bmpt-i-tankami",
-   "title": "В России рассказали об «экосистеме бронетехники» с БМПТ и танками",
-   "link": "https://lenta.ru/news/2026/12/21/v-rossii-rasskazali-ob-ekosisteme-bronetehniki-s-bmpt-i-tankami/",
-   "category": "Наука и техника",
-   "date": "2026-12-21T16:18:00+00:00"
-  },
-  {
-   "id": "turist-lishilsya-zubov-vo-vremya-zhestokogo-izbieniya-na-ulitse-v-ssha",
-   "title": "Турист лишился зубов во время жестокого избиения на улице в США",
-   "link": "https://lenta.ru/news/2026/12/21/turist-lishilsya-zubov-vo-vremya-zhestokogo-izbieniya-na-ulitse-v-ssha/",
-   "category": "Путешествия",
-   "date": "2026-12-21T16:16:00+00:00"
-  },
-  {
-   "id": "reper-akon-prizval-rossiyanok-prihorashivatsya",
-   "title": "Рэпер Akon призвал россиянок прихорашиваться",
-   "link": "https://lenta.ru/news/2026/12/21/reper-akon-prizval-rossiyanok-prihorashivatsya/",
-   "category": "Культура",
-   "date": "2026-12-21T16:06:00+00:00"
-  },
-  {
-   "id": "doktor-myasnikov-vyskazalsya-o-shampanskom-v-novyy-god",
-   "title": "Доктор Мясников высказался о шампанском в Новый год",
-   "link": "https://lenta.ru/news/2026/12/21/doktor-myasnikov-vyskazalsya-o-shampanskom-v-novyy-god/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-21T15:50:00+00:00"
-  },
-  {
-   "id": "volochkova-otkazalas-ot-alkogolya",
-   "title": "Волочкова отказалась от алкоголя",
-   "link": "https://lenta.ru/news/2026/12/21/volochkova-otkazalas-ot-alkogolya/",
-   "category": "Культура",
-   "date": "2026-12-21T15:35:00+00:00"
-  },
-  {
-   "id": "kitayskaya-aug-vo-glave-s-byvshim-sovetskim-varyagom-pobila-rekord",
-   "title": "Китайская АУГ во главе с бывшим советским «Варягом» побила рекорд",
-   "link": "https://lenta.ru/news/2026/12/21/kitayskaya-aug-vo-glave-s-byvshim-sovetskim-varyagom-pobila-rekord/",
-   "category": "Наука и техника",
-   "date": "2026-12-21T15:34:00+00:00"
-  },
-  {
-   "id": "passazhirka-samoleta-razrydalas-iz-za-otkaza-ekipazha-vzyat-na-bort-rybku",
-   "title": "Пассажирка самолета разрыдалась из-за отказа экипажа взять на борт рыбку",
-   "link": "https://lenta.ru/news/2026/12/21/passazhirka-samoleta-razrydalas-iz-za-otkaza-ekipazha-vzyat-na-bort-rybku/",
-   "category": "Путешествия",
-   "date": "2026-12-21T15:32:00+00:00"
-  },
-  {
-   "id": "lyubiteley-samostoyatelnoy-zasolki-krasnoy-ikry-predupredili-o-tyazhelyh-posledstviyah",
-   "title": "Любителей самостоятельной засолки красной икры предупредили о тяжелых последствиях",
-   "link": "https://lenta.ru/news/2026/12/21/lyubiteley-samostoyatelnoy-zasolki-krasnoy-ikry-predupredili-o-tyazhelyh-posledstviyah/",
-   "category": "Забота о себе",
-   "date": "2026-12-21T15:30:00+00:00"
-  },
-  {
-   "id": "syabitova",
-   "title": "Сябитова рассказала о бросившем ее женихе на шоу «Давай поженимся!»",
-   "link": "https://lenta.ru/news/2026/12/21/syabitova/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-21T15:13:00+00:00"
-  },
-  {
-   "id": "batrakov-sravnyalsya-po-transfernoy-stoimosti-s-safonovym",
-   "title": "Батраков сравнялся по трансферной стоимости с Сафоновым",
-   "link": "https://lenta.ru/news/2026/12/21/batrakov-sravnyalsya-po-transfernoy-stoimosti-s-safonovym/",
-   "category": "Спорт",
-   "date": "2026-12-21T15:05:00+00:00"
-  },
-  {
-   "id": "passazhir-perepolnennogo-samoleta-otkazalsya-perevesti-telefon-v-rezhim-poleta-i-sorval-reys",
-   "title": "Пассажир переполненного самолета отказался перевести телефон в режим полета и сорвал рейс",
-   "link": "https://lenta.ru/news/2026/12/21/passazhir-perepolnennogo-samoleta-otkazalsya-perevesti-telefon-v-rezhim-poleta-i-sorval-reys/",
-   "category": "Путешествия",
-   "date": "2026-12-21T15:05:00+00:00"
-  },
-  {
-   "id": "zhirkov-porassuzhdal-o-stepeni-viny-stalina-v-massovyh-repressiyah",
-   "title": "Жирков порассуждал о степени вины Сталина в массовых репрессиях",
-   "link": "https://lenta.ru/news/2026/12/21/zhirkov-porassuzhdal-o-stepeni-viny-stalina-v-massovyh-repressiyah/",
-   "category": "Спорт",
-   "date": "2026-12-21T14:48:00+00:00"
-  },
-  {
-   "id": "rossiyskiy-spektr-rg-provedet-obzornye-nablyudeniya",
-   "title": "Российский «Спектр-РГ» проведет обзорные наблюдения",
-   "link": "https://lenta.ru/news/2026/12/21/rossiyskiy-spektr-rg-provedet-obzornye-nablyudeniya/",
-   "category": "Наука и техника",
-   "date": "2026-12-21T14:47:00+00:00"
   }
  ]
 }
