@@ -1,8 +1,78 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-22T21:17:30.015064+00:00",
+ "updated": "2026-12-23T01:59:59.945694+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "uchenye-nashli-sposob-vernut-podvizhnost-paralizovannym-lyudyam",
+   "title": "Ученые нашли способ вернуть подвижность парализованным людям",
+   "link": "https://lenta.ru/news/2026/12/23/uchenye-nashli-sposob-vernut-podvizhnost-paralizovannym-lyudyam/",
+   "category": "Наука и техника",
+   "date": "2026-12-23T01:31:11+00:00"
+  },
+  {
+   "id": "doch-babnika-stala-zhenoy-babnika",
+   "title": "Дочь бабника стала женой бабника",
+   "link": "https://lenta.ru/news/2026/12/23/doch-babnika-stala-zhenoy-babnika/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T01:00:06+00:00"
+  },
+  {
+   "id": "rospotrebnadzor-rasskazal-o-simptomah-koronavirusa-mers",
+   "title": "Роспотребнадзор рассказал о симптомах коронавируса MERS",
+   "link": "https://lenta.ru/news/2026/12/23/rospotrebnadzor-rasskazal-o-simptomah-koronavirusa-mers/",
+   "category": "Наука и техника",
+   "date": "2026-12-23T00:45:55+00:00"
+  },
+  {
+   "id": "rossiyanka-opisala-panamu-frazoy-idealnaya-strana-no-zhit-pridetsya-za-reshetkoy",
+   "title": "Россиянка описала Панаму фразой «идеальная страна, но жить придется за решеткой»",
+   "link": "https://lenta.ru/news/2026/12/23/rossiyanka-opisala-panamu-frazoy-idealnaya-strana-no-zhit-pridetsya-za-reshetkoy/",
+   "category": "Путешествия",
+   "date": "2026-12-23T00:30:35+00:00"
+  },
+  {
+   "id": "muzhchin-predosteregli-ot-rasprostranennoy-oshibki-vo-vremya-intimnoy-gigieny",
+   "title": "Мужчин предостерегли от распространенной ошибки во время интимной гигиены",
+   "link": "https://lenta.ru/news/2026/12/23/muzhchin-predosteregli-ot-rasprostranennoy-oshibki-vo-vremya-intimnoy-gigieny/",
+   "category": "Забота о себе",
+   "date": "2026-12-23T00:00:17+00:00"
+  },
+  {
+   "id": "turnoff",
+   "title": "Раскрыта опасность отключения электроприборов из розетки",
+   "link": "https://lenta.ru/news/2026/12/23/turnoff/",
+   "category": "Наука и техника",
+   "date": "2026-12-22T23:31:27+00:00"
+  },
+  {
+   "id": "reshivshiy-poradovat-babushku-vnuk-sprovotsiroval-haos-v-dome-prestarelyh",
+   "title": "Решивший порадовать бабушку внук спровоцировал хаос в доме престарелых",
+   "link": "https://lenta.ru/news/2026/12/23/reshivshiy-poradovat-babushku-vnuk-sprovotsiroval-haos-v-dome-prestarelyh/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T23:31:19+00:00"
+  },
+  {
+   "id": "bonya-pokazala-ustroennyy-docheryu-podrostkom-bardak-i-uzhasnula-polzovateley-seti",
+   "title": "Боня показала устроенный дочерью-подростком бардак и ужаснула пользователей сети",
+   "link": "https://lenta.ru/news/2026/12/23/bonya-pokazala-ustroennyy-docheryu-podrostkom-bardak-i-uzhasnula-polzovateley-seti/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T22:00:53+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-nepriyatnom-posledstvii-zapora-i-diarei",
+   "title": "Россиян предупредили о неприятном последствии запора и диареи",
+   "link": "https://lenta.ru/news/2026/12/23/rossiyan-predupredili-o-nepriyatnom-posledstvii-zapora-i-diarei/",
+   "category": "Забота о себе",
+   "date": "2026-12-22T22:00:43+00:00"
+  },
+  {
+   "id": "v-novogodnem-frukte-nashli-veschestvo-protiv-vospaleniya-kishechnika",
+   "title": "В новогоднем фрукте нашли вещество против воспаления кишечника",
+   "link": "https://lenta.ru/news/2026/12/23/v-novogodnem-frukte-nashli-veschestvo-protiv-vospaleniya-kishechnika/",
+   "category": "Наука и техника",
+   "date": "2026-12-22T21:30:22+00:00"
+  },
   {
    "id": "long-afini",
    "title": "«Здесь покоится ангел». Европейскую столицу потрясло жестокое убийство туристки. Ее тело нашли в чемодане в центре города",
@@ -107,76 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/22/prodyuser-predrek-otmenennym-artistam-zabvenie/",
    "category": "Культура",
    "date": "2026-12-22T16:59:00+00:00"
-  },
-  {
-   "id": "vneshnost-blogera-soboleva-v-video-sobchak-udivila-polzovateley-seti",
-   "title": "Внешность блогера Соболева в видео Собчак удивила пользователей сети",
-   "link": "https://lenta.ru/news/2026/12/22/vneshnost-blogera-soboleva-v-video-sobchak-udivila-polzovateley-seti/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-22T16:48:00+00:00"
-  },
-  {
-   "id": "rossiyskih-rezhisserov-prizvali-ne-zvat-dolinu-na-roli-zlodeek",
-   "title": "Российских режиссеров призвали не звать Долину на роли злодеек",
-   "link": "https://lenta.ru/news/2026/12/22/rossiyskih-rezhisserov-prizvali-ne-zvat-dolinu-na-roli-zlodeek/",
-   "category": "Культура",
-   "date": "2026-12-22T16:29:00+00:00"
-  },
-  {
-   "id": "kardiolog-predupredila-zhenschin-o-priznakah-infarkta",
-   "title": "Кардиолог предупредила женщин о признаках инфаркта",
-   "link": "https://lenta.ru/news/2026/12/22/kardiolog-predupredila-zhenschin-o-priznakah-infarkta/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T16:29:00+00:00"
-  },
-  {
-   "id": "psiholog-dala-sovet-zhelayuschim-priznatsya-detyam-v-nerealnosti-deda-moroza",
-   "title": "Психолог дала совет желающим признаться детям в нереальности Деда Мороза",
-   "link": "https://lenta.ru/news/2026/12/22/psiholog-dala-sovet-zhelayuschim-priznatsya-detyam-v-nerealnosti-deda-moroza/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T16:18:00+00:00"
-  },
-  {
-   "id": "rossiyskim-turistam-dali-sovety-na-fone-vspyshki-neizvestnoy-bolezni-v-egipte",
-   "title": "Российским туристам дали советы на фоне вспышки неизвестной болезни в Египте",
-   "link": "https://lenta.ru/news/2026/12/22/rossiyskim-turistam-dali-sovety-na-fone-vspyshki-neizvestnoy-bolezni-v-egipte/",
-   "category": "Путешествия",
-   "date": "2026-12-22T16:03:00+00:00"
-  },
-  {
-   "id": "problemy-sistemy-ohlazhdeniya-mks-sochli-nekritichnymi",
-   "title": "Проблемы системы охлаждения МКС сочли некритичными",
-   "link": "https://lenta.ru/news/2026/12/22/problemy-sistemy-ohlazhdeniya-mks-sochli-nekritichnymi/",
-   "category": "Наука и техника",
-   "date": "2026-12-22T16:02:00+00:00"
-  },
-  {
-   "id": "gibridnyy-krossover-volkswagen-poluchil-pyat-zvezd-c-ncap",
-   "title": "Гибридный кроссовер Volkswagen получил пять звезд C-NCAP",
-   "link": "https://lenta.ru/news/2026/12/22/gibridnyy-krossover-volkswagen-poluchil-pyat-zvezd-c-ncap/",
-   "category": "Авто",
-   "date": "2026-12-22T16:01:00+00:00"
-  },
-  {
-   "id": "otkazavsheysya-ot-prosekko-volochkovoy-predlozhili-otpravitsya-v-sibir",
-   "title": "Отказавшейся от просекко Волочковой предложили отправиться в Сибирь",
-   "link": "https://lenta.ru/news/2026/12/22/otkazavsheysya-ot-prosekko-volochkovoy-predlozhili-otpravitsya-v-sibir/",
-   "category": "Культура",
-   "date": "2026-12-22T15:50:00+00:00"
-  },
-  {
-   "id": "psiholog-ob-yasnila-voznikayuschee-v-kontse-dekabrya-chuvstvo-toski",
-   "title": "Психолог объяснила возникающее в конце декабря чувство тоски",
-   "link": "https://lenta.ru/news/2026/12/22/psiholog-ob-yasnila-voznikayuschee-v-kontse-dekabrya-chuvstvo-toski/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T15:47:00+00:00"
-  },
-  {
-   "id": "nazvana-glavnaya-oshibka-v-vospitanii-detey",
-   "title": "Названа главная ошибка в воспитании детей",
-   "link": "https://lenta.ru/news/2026/12/22/nazvana-glavnaya-oshibka-v-vospitanii-detey/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T15:36:46+00:00"
   }
  ]
 }
