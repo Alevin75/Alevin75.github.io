@@ -1,8 +1,169 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-23T16:24:45.587948+00:00",
+ "updated": "2026-12-23T21:51:48.217551+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "ilon-mask-predskazal",
+   "title": "Илон Маск предсказал очень странный год",
+   "link": "https://lenta.ru/news/2026/12/24/ilon-mask-predskazal/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T21:48:41+00:00"
+  },
+  {
+   "id": "populyarnaya-yagoda-okazalas-sredstvom-protiv-vistseralnogo-zhira",
+   "title": "Популярная ягода оказалась средством против висцерального жира",
+   "link": "https://lenta.ru/news/2026/12/24/populyarnaya-yagoda-okazalas-sredstvom-protiv-vistseralnogo-zhira/",
+   "category": "Наука и техника",
+   "date": "2026-12-23T21:30:17+00:00"
+  },
+  {
+   "id": "obladatel-kubka-stenli-vspomnil-o-zhizni-v-chelyabinske-na-tri-tysyachi-rubley-v-mesyats",
+   "title": "Обладатель Кубка Стэнли вспомнил о жизни в Челябинске на три тысячи рублей в месяц",
+   "link": "https://lenta.ru/news/2026/12/23/obladatel-kubka-stenli-vspomnil-o-zhizni-v-chelyabinske-na-tri-tysyachi-rubley-v-mesyats/",
+   "category": "Спорт",
+   "date": "2026-12-23T20:50:02+00:00"
+  },
+  {
+   "id": "izvestnaya-yumoristka-posetila-evropeyskiy-prazdnik-na-kladbische-i-podelilas-vpechatleniyami",
+   "title": "Известная юмористка посетила европейский праздник на кладбище и поделилась впечатлениями",
+   "link": "https://lenta.ru/news/2026/12/23/izvestnaya-yumoristka-posetila-evropeyskiy-prazdnik-na-kladbische-i-podelilas-vpechatleniyami/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T20:15:41+00:00"
+  },
+  {
+   "id": "mezhdunarodnyy-soyuz-biatlonistov-podderzhal-verdikt-cas-po-isku-iz-rossii",
+   "title": "Международный союз биатлонистов поддержал вердикт CAS по иску из России",
+   "link": "https://lenta.ru/news/2026/12/23/mezhdunarodnyy-soyuz-biatlonistov-podderzhal-verdikt-cas-po-isku-iz-rossii/",
+   "category": "Спорт",
+   "date": "2026-12-23T19:46:27+00:00"
+  },
+  {
+   "id": "v-ssha-predupredili-zelenskogo-o-posledstviyah-konflikta-s-trampom",
+   "title": "В США предупредили Зеленского о последствиях конфликта с Трампом",
+   "link": "https://lenta.ru/news/2026/12/23/v-ssha-predupredili-zelenskogo-o-posledstviyah-konflikta-s-trampom/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T19:28:00+00:00"
+  },
+  {
+   "id": "izvestnyy-veduschiy-uznal-o-rake-blagodarya-vizazhistam",
+   "title": "Известный ведущий узнал о раке благодаря визажистам",
+   "link": "https://lenta.ru/news/2026/12/23/izvestnyy-veduschiy-uznal-o-rake-blagodarya-vizazhistam/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T19:17:30+00:00"
+  },
+  {
+   "id": "ronaldu-zavoeval-36-y-trofey-v-kariere",
+   "title": "Роналду завоевал 36-й трофей в карьере",
+   "link": "https://lenta.ru/news/2026/12/23/ronaldu-zavoeval-36-y-trofey-v-kariere/",
+   "category": "Спорт",
+   "date": "2026-12-23T18:49:36+00:00"
+  },
+  {
+   "id": "long-izbili-do-poteri-soznaniya-i-zadushili-kakoy-prigovor-zhdet-ubiyts-brata-i-sestry-nazimovyh-v-tailande",
+   "title": "В Таиланде приговорили к казни убийц брата и сестры из России. Какие шокирующие подробности узнала их мать?",
+   "link": "https://lenta.ru/news/2026/12/23/long-izbili-do-poteri-soznaniya-i-zadushili-kakoy-prigovor-zhdet-ubiyts-brata-i-sestry-nazimovyh-v-tailande/",
+   "category": "Путешествия",
+   "date": "2026-12-23T18:42:00+00:00"
+  },
+  {
+   "id": "zvezda-slova-patsana-raskryl-nedostatki-rossiyskogo-kino",
+   "title": "Звезда «Слова пацана» раскрыл недостатки российского кино",
+   "link": "https://lenta.ru/news/2026/12/23/zvezda-slova-patsana-raskryl-nedostatki-rossiyskogo-kino/",
+   "category": "Культура",
+   "date": "2026-12-23T18:37:54+00:00"
+  },
+  {
+   "id": "izvestnyy-rossiyskiy-zhurnalist-pohvastalsya-alkogolnoy-amneziey",
+   "title": "Известный российский журналист похвастался алкогольной амнезией",
+   "link": "https://lenta.ru/news/2026/12/23/izvestnyy-rossiyskiy-zhurnalist-pohvastalsya-alkogolnoy-amneziey/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T18:15:57+00:00"
+  },
+  {
+   "id": "kanadskiy-hokkeist-rasskazal-o-zhelaemyh-blyudah-s-novogodnego-stola-rossii",
+   "title": "Канадский хоккеист рассказал о желаемых блюдах с новогоднего стола России",
+   "link": "https://lenta.ru/news/2026/12/23/kanadskiy-hokkeist-rasskazal-o-zhelaemyh-blyudah-s-novogodnego-stola-rossii/",
+   "category": "Спорт",
+   "date": "2026-12-23T17:46:18+00:00"
+  },
+  {
+   "id": "rossiyskie-turisty-massovo-ustremilis-v-odnu-stranu-afriki",
+   "title": "Российские туристы массово устремились в одну страну Африки",
+   "link": "https://lenta.ru/news/2026/12/23/rossiyskie-turisty-massovo-ustremilis-v-odnu-stranu-afriki/",
+   "category": "Путешествия",
+   "date": "2026-12-23T17:32:03+00:00"
+  },
+  {
+   "id": "passazhir-ugodil-v-tyurmu-posle-spora-ob-otkinutom-kresle-v-samolete",
+   "title": "Пассажир угодил в тюрьму после спора об откинутом кресле в самолете",
+   "link": "https://lenta.ru/news/2026/12/23/passazhir-ugodil-v-tyurmu-posle-spora-ob-otkinutom-kresle-v-samolete/",
+   "category": "Путешествия",
+   "date": "2026-12-23T17:06:35+00:00"
+  },
+  {
+   "id": "goblin-dal-sovet-adskim-komikam",
+   "title": "Гоблин дал совет «адским комикам»",
+   "link": "https://lenta.ru/news/2026/12/23/goblin-dal-sovet-adskim-komikam/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T17:05:00+00:00"
+  },
+  {
+   "id": "v-rossii-rasskazali-o-dorabotke-peroeda",
+   "title": "В России рассказали о доработке «Пероеда»",
+   "link": "https://lenta.ru/news/2026/12/23/v-rossii-rasskazali-o-dorabotke-peroeda/",
+   "category": "Наука и техника",
+   "date": "2026-12-23T17:04:05+00:00"
+  },
+  {
+   "id": "apellyatsionnaya-kollegiya-apl-rassmotrela-zhalobu-manchester-siti",
+   "title": "Апелляционная коллегия АПЛ рассмотрела жалобу «Манчестер Сити»",
+   "link": "https://lenta.ru/news/2026/12/23/apellyatsionnaya-kollegiya-apl-rassmotrela-zhalobu-manchester-siti/",
+   "category": "Спорт",
+   "date": "2026-12-23T17:00:44+00:00"
+  },
+  {
+   "id": "smolskie-vyigrali-singl-mikst-na-kubke-podmoskovya",
+   "title": "Смольские выиграли сингл-микст на Кубке Подмосковья",
+   "link": "https://lenta.ru/news/2026/12/23/smolskie-vyigrali-singl-mikst-na-kubke-podmoskovya/",
+   "category": "Спорт",
+   "date": "2026-12-23T16:59:43+00:00"
+  },
+  {
+   "id": "mishin-otsenil-vklyuchenie-semenenko-v-sostav-na-chempionat-evropy",
+   "title": "Мишин оценил включение Семененко в состав на чемпионат Европы",
+   "link": "https://lenta.ru/news/2026/12/23/mishin-otsenil-vklyuchenie-semenenko-v-sostav-na-chempionat-evropy/",
+   "category": "Спорт",
+   "date": "2026-12-23T16:58:43+00:00"
+  },
+  {
+   "id": "tyukavin-otkazalsya-perehodit-v-zenit-zimoy",
+   "title": "Тюкавин отказался переходить в «Зенит» зимой",
+   "link": "https://lenta.ru/news/2026/12/23/tyukavin-otkazalsya-perehodit-v-zenit-zimoy/",
+   "category": "Спорт",
+   "date": "2026-12-23T16:57:40+00:00"
+  },
+  {
+   "id": "angliyskiy-futbolist-rasskazal-ob-uvlechenii-russkim-pisatelem",
+   "title": "Английский футболист рассказал об увлечении русским писателем",
+   "link": "https://lenta.ru/news/2026/12/23/angliyskiy-futbolist-rasskazal-ob-uvlechenii-russkim-pisatelem/",
+   "category": "Спорт",
+   "date": "2026-12-23T16:55:56+00:00"
+  },
+  {
+   "id": "sergey-lazarev-priehal-k-fanatke-v-irkutsk",
+   "title": "Сергей Лазарев приехал к фанатке в Иркутск",
+   "link": "https://lenta.ru/news/2026/12/23/sergey-lazarev-priehal-k-fanatke-v-irkutsk/",
+   "category": "Культура",
+   "date": "2026-12-23T16:48:24+00:00"
+  },
+  {
+   "id": "zvezda-bumera-zayavil-ob-otvetstvennosti-za-svoyu-rol",
+   "title": "Звезда «Бумера» заявил об ответственности за свою роль",
+   "link": "https://lenta.ru/news/2026/12/23/zvezda-bumera-zayavil-ob-otvetstvennosti-za-svoyu-rol/",
+   "category": "Культура",
+   "date": "2026-12-23T16:45:15+00:00"
+  },
   {
    "id": "general-perechislil-luchshie-drony-vs-rossii",
    "title": "Генерал перечислил лучшие дроны ВС России",
@@ -16,167 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/23/prezident-putin-vruchil-baskovu-orden/",
    "category": "Культура",
    "date": "2026-12-23T16:15:37+00:00"
-  },
-  {
-   "id": "cas-otklonil-isk-po-delu-o-dopuske-rossiyskih-biatlonistov",
-   "title": "CAS отклонил иск по делу о допуске российских биатлонистов",
-   "link": "https://lenta.ru/news/2026/12/23/cas-otklonil-isk-po-delu-o-dopuske-rossiyskih-biatlonistov/",
-   "category": "Спорт",
-   "date": "2026-12-23T16:13:48+00:00"
-  },
-  {
-   "id": "avtogigant-reshil-ostanovit-svoy-krupneyshiy-zavod",
-   "title": "Автогигант решил остановить свой крупнейший завод",
-   "link": "https://lenta.ru/news/2026/12/23/avtogigant-reshil-ostanovit-svoy-krupneyshiy-zavod/",
-   "category": "Авто",
-   "date": "2026-12-23T16:12:21+00:00"
-  },
-  {
-   "id": "yapontsam-predlozhili-vstretit-novyy-god-v-rossii",
-   "title": "Японцам предложили встретить Новый год в России",
-   "link": "https://lenta.ru/news/2026/12/23/yapontsam-predlozhili-vstretit-novyy-god-v-rossii/",
-   "category": "Путешествия",
-   "date": "2026-12-23T16:04:00+00:00"
-  },
-  {
-   "id": "vrach-dala-neobychnyy-sovet-dlya-poleznogo-i-schastlivogo-novogodnego-zastolya",
-   "title": "Врач дала совет для полезного и счастливого новогоднего застолья",
-   "link": "https://lenta.ru/news/2026/12/23/vrach-dala-neobychnyy-sovet-dlya-poleznogo-i-schastlivogo-novogodnego-zastolya/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-23T16:03:28+00:00"
-  },
-  {
-   "id": "natasha-koroleva-otkazalas-ot-vystupleniy-v-novogodnyuyu-noch",
-   "title": "Наташа Королева отказалась от выступлений в новогоднюю ночь",
-   "link": "https://lenta.ru/news/2026/12/23/natasha-koroleva-otkazalas-ot-vystupleniy-v-novogodnyuyu-noch/",
-   "category": "Культура",
-   "date": "2026-12-23T15:54:00+00:00"
-  },
-  {
-   "id": "zvezda-papinyh-dochek-ob-yasnila-otkaz-ot-usynovleniya",
-   "title": "Звезда «Папиных дочек» объяснила отказ от усыновления",
-   "link": "https://lenta.ru/news/2026/12/23/zvezda-papinyh-dochek-ob-yasnila-otkaz-ot-usynovleniya/",
-   "category": "Культура",
-   "date": "2026-12-23T15:46:22+00:00"
-  },
-  {
-   "id": "presnyakov-reshil-uehat-iz-rossii-s-detmi",
-   "title": "Пресняков решил уехать из России с детьми",
-   "link": "https://lenta.ru/news/2026/12/23/presnyakov-reshil-uehat-iz-rossii-s-detmi/",
-   "category": "Культура",
-   "date": "2026-12-23T15:41:27+00:00"
-  },
-  {
-   "id": "avtoproizvoditeli-vozobnovili-sozdanie-skladov-zapchastey-v-rossii",
-   "title": "Автопроизводители возобновили создание складов запчастей в России",
-   "link": "https://lenta.ru/news/2026/12/23/avtoproizvoditeli-vozobnovili-sozdanie-skladov-zapchastey-v-rossii/",
-   "category": "Авто",
-   "date": "2026-12-23T15:29:17+00:00"
-  },
-  {
-   "id": "trener-baltiki-otreagiroval-na-sluhi-ob-uhode-iz-kluba",
-   "title": "Тренер «Балтики» отреагировал на слухи об уходе из клуба",
-   "link": "https://lenta.ru/news/2026/12/23/trener-baltiki-otreagiroval-na-sluhi-ob-uhode-iz-kluba/",
-   "category": "Спорт",
-   "date": "2026-12-23T15:28:50+00:00"
-  },
-  {
-   "id": "v-kitae-ob-yasnili-chastye-obnovleniya-mashin",
-   "title": "В Китае объяснили частые обновления машин",
-   "link": "https://lenta.ru/news/2026/12/23/v-kitae-ob-yasnili-chastye-obnovleniya-mashin/",
-   "category": "Авто",
-   "date": "2026-12-23T15:22:36+00:00"
-  },
-  {
-   "id": "rossiyan-predupredili-o-strogih-zapretah-na-shri-lanke-i-maldivah",
-   "title": "Россиян предупредили о строгих запретах на Шри-Ланке и Мальдивах",
-   "link": "https://lenta.ru/news/2026/12/23/rossiyan-predupredili-o-strogih-zapretah-na-shri-lanke-i-maldivah/",
-   "category": "Путешествия",
-   "date": "2026-12-23T15:20:00+00:00"
-  },
-  {
-   "id": "galkin-vyskazalsya-o-kontse-goda-i-poironiziroval-nad-svoim-nastroeniem",
-   "title": "Галкин высказался о конце года и поиронизировал над своим настроением",
-   "link": "https://lenta.ru/news/2026/12/23/galkin-vyskazalsya-o-kontse-goda-i-poironiziroval-nad-svoim-nastroeniem/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-23T15:16:00+00:00"
-  },
-  {
-   "id": "minoborony-rasskazalo-o-velikoy-chetverke-vks-rossii",
-   "title": "Минобороны рассказало о «великой четверке» ВКС России",
-   "link": "https://lenta.ru/news/2026/12/23/minoborony-rasskazalo-o-velikoy-chetverke-vks-rossii/",
-   "category": "Наука и техника",
-   "date": "2026-12-23T15:02:14+00:00"
-  },
-  {
-   "id": "olimpiyskiy-chempion-predrek-neskoroe-vozvraschenie-hokkeynyh-sbornyh-rossii-na-turniry",
-   "title": "Олимпийский чемпион предрек нескорое возвращение хоккейных сборных России на турниры",
-   "link": "https://lenta.ru/news/2026/12/23/olimpiyskiy-chempion-predrek-neskoroe-vozvraschenie-hokkeynyh-sbornyh-rossii-na-turniry/",
-   "category": "Спорт",
-   "date": "2026-12-23T14:49:01+00:00"
-  },
-  {
-   "id": "passazhir-rossiyskogo-samoleta-pokuril-v-tualete-vo-vremya-posadki-i-nikuda-ne-uletel",
-   "title": "Пассажир российского самолета покурил в туалете во время посадки и никуда не улетел",
-   "link": "https://lenta.ru/news/2026/12/23/passazhir-rossiyskogo-samoleta-pokuril-v-tualete-vo-vremya-posadki-i-nikuda-ne-uletel/",
-   "category": "Путешествия",
-   "date": "2026-12-23T14:45:07+00:00"
-  },
-  {
-   "id": "rossiyan-s-nekotorymi-boleznyami-prizvali-otkazatsya-ot-girlyand",
-   "title": "Россиян с некоторыми болезнями призвали отказаться от гирлянд",
-   "link": "https://lenta.ru/news/2026/12/23/rossiyan-s-nekotorymi-boleznyami-prizvali-otkazatsya-ot-girlyand/",
-   "category": "Забота о себе",
-   "date": "2026-12-23T14:39:10+00:00"
-  },
-  {
-   "id": "evropeyskiy-sud-prinyal-reshenie-po-delu-o-narushenii-avtorskih-prav-kitayskim-avtogigantom",
-   "title": "Европейский суд принял решение по делу о нарушении авторских прав китайским автогигантом",
-   "link": "https://lenta.ru/news/2026/12/23/evropeyskiy-sud-prinyal-reshenie-po-delu-o-narushenii-avtorskih-prav-kitayskim-avtogigantom/",
-   "category": "Авто",
-   "date": "2026-12-23T14:34:00+00:00"
-  },
-  {
-   "id": "dom-koula-palmera-ograbili-vo-vremya-matcha-chelsi",
-   "title": "Дом Коула Палмера ограбили во время матча «Челси»",
-   "link": "https://lenta.ru/news/2026/12/23/dom-koula-palmera-ograbili-vo-vremya-matcha-chelsi/",
-   "category": "Спорт",
-   "date": "2026-12-23T14:10:19+00:00"
-  },
-  {
-   "id": "rublev-voshel-v-sostav-sbornoy-mira-na-turnir-v-kitae",
-   "title": "Рублев вошел в состав сборной мира на турнир в Китае",
-   "link": "https://lenta.ru/news/2026/12/23/rublev-voshel-v-sostav-sbornoy-mira-na-turnir-v-kitae/",
-   "category": "Спорт",
-   "date": "2026-12-23T14:08:19+00:00"
-  },
-  {
-   "id": "vs-rossii-v-zone-svo-proizveli-bolee-2-5-tysyachi-nrtk",
-   "title": "ВС России в зоне СВО произвели более 2,5 тысячи НРТК",
-   "link": "https://lenta.ru/news/2026/12/23/vs-rossii-v-zone-svo-proizveli-bolee-2-5-tysyachi-nrtk/",
-   "category": "Наука и техника",
-   "date": "2026-12-23T14:08:00+00:00"
-  },
-  {
-   "id": "panatinaikos-zainteresovalsya-poluzaschitnikom-krasnodara",
-   "title": "«Панатинаикос» заинтересовался полузащитником «Краснодара»",
-   "link": "https://lenta.ru/news/2026/12/23/panatinaikos-zainteresovalsya-poluzaschitnikom-krasnodara/",
-   "category": "Спорт",
-   "date": "2026-12-23T14:07:07+00:00"
-  },
-  {
-   "id": "andreeva-priznana-luchshey-sportsmenkoy-rossii-2026-goda",
-   "title": "Андреева признана лучшей спортсменкой России 2026 года",
-   "link": "https://lenta.ru/news/2026/12/23/andreeva-priznana-luchshey-sportsmenkoy-rossii-2026-goda/",
-   "category": "Спорт",
-   "date": "2026-12-23T14:06:14+00:00"
-  },
-  {
-   "id": "fetisov-nazval-bessmyslennoy-ideyu-perenosa-chm-2027-v-aziyu",
-   "title": "Фетисов назвал бессмысленной идею переноса ЧМ-2027 в Азию",
-   "link": "https://lenta.ru/news/2026/12/23/fetisov-nazval-bessmyslennoy-ideyu-perenosa-chm-2027-v-aziyu/",
-   "category": "Спорт",
-   "date": "2026-12-23T14:05:10+00:00"
   }
  ]
 }
