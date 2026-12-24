@@ -1,8 +1,99 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-24T17:10:20.983188+00:00",
+ "updated": "2026-12-24T22:36:47.093419+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "rossiyanam-dali-sovety-dlya-zaschity-serdtsa-v-novogodnyuyu-noch",
+   "title": "Россиянам дали советы для защиты сердца в новогоднюю ночь",
+   "link": "https://lenta.ru/news/2026/12/25/rossiyanam-dali-sovety-dlya-zaschity-serdtsa-v-novogodnyuyu-noch/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-24T22:01:28+00:00"
+  },
+  {
+   "id": "energy-danger",
+   "title": "Названы опасные сочетания бытовых электроприборов",
+   "link": "https://lenta.ru/news/2026/12/25/energy-danger/",
+   "category": "Наука и техника",
+   "date": "2026-12-24T21:30:20+00:00"
+  },
+  {
+   "id": "raskryta-veroyatnost-nastupleniya-tsifrovogo-apokalipsisa",
+   "title": "Раскрыта вероятность наступления цифрового апокалипсиса",
+   "link": "https://lenta.ru/news/2026/12/25/raskryta-veroyatnost-nastupleniya-tsifrovogo-apokalipsisa/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-24T21:16:13+00:00"
+  },
+  {
+   "id": "vospityvayuschiy-12-detey-televeduschiy-raskryl-mnogomillionnye-traty-na-nih",
+   "title": "Воспитывающий 12 детей телеведущий раскрыл многомиллионные траты на них",
+   "link": "https://lenta.ru/news/2026/12/24/vospityvayuschiy-12-detey-televeduschiy-raskryl-mnogomillionnye-traty-na-nih/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-24T20:20:30+00:00"
+  },
+  {
+   "id": "mvd-frantsii-podverglos-kiberatake",
+   "title": "МВД Франции подверглось кибератаке",
+   "link": "https://lenta.ru/news/2026/12/24/mvd-frantsii-podverglos-kiberatake/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-24T20:02:01+00:00"
+  },
+  {
+   "id": "priyutivshaya-agressivnogo-homyaka-karbysha-devushka-raskryla-ego-sudbu-i-obespokoila-rossiyan",
+   "title": "Приютившая агрессивного хомяка-карбыша девушка раскрыла его судьбу и обеспокоила россиян",
+   "link": "https://lenta.ru/news/2026/12/24/priyutivshaya-agressivnogo-homyaka-karbysha-devushka-raskryla-ego-sudbu-i-obespokoila-rossiyan/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-24T19:15:00+00:00"
+  },
+  {
+   "id": "populyarnyy-brazilskiy-gorod-planiruet-vvesti-turisticheskiy-nalog",
+   "title": "Популярный бразильский город планирует ввести туристический налог",
+   "link": "https://lenta.ru/news/2026/12/24/populyarnyy-brazilskiy-gorod-planiruet-vvesti-turisticheskiy-nalog/",
+   "category": "Путешествия",
+   "date": "2026-12-24T18:57:19+00:00"
+  },
+  {
+   "id": "polzovateley-seti-rassmeshilo-video-s-novogodnim-tantsem-inoagentov",
+   "title": "Пользователей сети рассмешило видео с новогодним танцем иноагентов",
+   "link": "https://lenta.ru/news/2026/12/24/polzovateley-seti-rassmeshilo-video-s-novogodnim-tantsem-inoagentov/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-24T18:15:39+00:00"
+  },
+  {
+   "id": "zvezda-mastera-i-margarity-obmateril-eltsina-iz-za-kino",
+   "title": "Звезда «Мастера и Маргариты» обматерил Ельцина из-за кино",
+   "link": "https://lenta.ru/news/2026/12/24/zvezda-mastera-i-margarity-obmateril-eltsina-iz-za-kino/",
+   "category": "Культура",
+   "date": "2026-12-24T17:38:45+00:00"
+  },
+  {
+   "id": "populyarnaya-rossiyskaya-blogersha-rasskazala-ob-operatsii-i-pokazala-foto-iz-bolnitsy",
+   "title": "Популярная российская блогерша рассказала об операции и показала фото из больницы",
+   "link": "https://lenta.ru/news/2026/12/24/populyarnaya-rossiyskaya-blogersha-rasskazala-ob-operatsii-i-pokazala-foto-iz-bolnitsy/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-24T17:37:04+00:00"
+  },
+  {
+   "id": "baskov-ob-yasnil-poluchenie-ordena-za-zaslugi-pered-otechestvom",
+   "title": "Басков объяснил получение ордена «За заслуги перед Отечеством»",
+   "link": "https://lenta.ru/news/2026/12/24/baskov-ob-yasnil-poluchenie-ordena-za-zaslugi-pered-otechestvom/",
+   "category": "Культура",
+   "date": "2026-12-24T17:30:32+00:00"
+  },
+  {
+   "id": "turistka-ne-vyzhila-iz-za-vrezavshegosya-v-nee-v-indonezii-katera-i-popala-na-video",
+   "title": "Туристка не выжила из-за врезавшегося в нее в Индонезии катера и попала на видео",
+   "link": "https://lenta.ru/news/2026/12/24/turistka-ne-vyzhila-iz-za-vrezavshegosya-v-nee-v-indonezii-katera-i-popala-na-video/",
+   "category": "Путешествия",
+   "date": "2026-12-24T17:25:49+00:00"
+  },
+  {
+   "id": "stas-yarushin-izvinilsya-pered-zvezdoy-kvn-iz-za-ee-docheri",
+   "title": "Стас Ярушин извинился перед звездой КВН из-за ее дочери",
+   "link": "https://lenta.ru/news/2026/12/24/stas-yarushin-izvinilsya-pered-zvezdoy-kvn-iz-za-ee-docheri/",
+   "category": "Культура",
+   "date": "2026-12-24T17:12:19+00:00"
+  },
   {
    "id": "rossiyan-predupredili-o-novyh-usloviyah-dlya-polucheniya-avtokredita-v-2027-godu",
    "title": "Россиян предупредили о новых условиях для получения автокредита в 2027 году",
@@ -86,97 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/24/samoylova-rasskazala-o-shantazhe/",
    "category": "Интернет и СМИ",
    "date": "2026-12-24T15:47:51+00:00"
-  },
-  {
-   "id": "mirovoy-avtogigant-zafiksiroval-obval-prodazh",
-   "title": "Мировой автогигант зафиксировал обвал продаж",
-   "link": "https://lenta.ru/news/2026/12/24/mirovoy-avtogigant-zafiksiroval-obval-prodazh/",
-   "category": "Авто",
-   "date": "2026-12-24T15:32:15+00:00"
-  },
-  {
-   "id": "rossiyskiy-turist-ostalsya-bez-kryshi-nad-golovoy-v-tailande-iz-za-obokravshego-ego-ledi-boya",
-   "title": "Российский турист остался без крыши над головой в Таиланде из-за обокравшего его леди-боя",
-   "link": "https://lenta.ru/news/2026/12/24/rossiyskiy-turist-ostalsya-bez-kryshi-nad-golovoy-v-tailande-iz-za-obokravshego-ego-ledi-boya/",
-   "category": "Путешествия",
-   "date": "2026-12-24T15:23:41+00:00"
-  },
-  {
-   "id": "f-16-vsu-sravnili-s-mikroskopom-v-roli-molotka",
-   "title": "F-16 ВСУ сравнили с «микроскопом в роли молотка»",
-   "link": "https://lenta.ru/news/2026/12/24/f-16-vsu-sravnili-s-mikroskopom-v-roli-molotka/",
-   "category": "Наука и техника",
-   "date": "2026-12-24T15:13:24+00:00"
-  },
-  {
-   "id": "rossiyanam-nazvali-sposoby-pohudet-k-novomu-godu-za-nedelyu",
-   "title": "Россиянам назвали способы похудеть к Новому году за неделю",
-   "link": "https://lenta.ru/news/2026/12/24/rossiyanam-nazvali-sposoby-pohudet-k-novomu-godu-za-nedelyu/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-24T15:06:17+00:00"
-  },
-  {
-   "id": "v-tsentre-moskvy-proizoshlo-massovoe-dtp",
-   "title": "В центре Москвы произошло массовое ДТП с Aurus и двумя BMW",
-   "link": "https://lenta.ru/news/2026/12/24/v-tsentre-moskvy-proizoshlo-massovoe-dtp/",
-   "category": "Авто",
-   "date": "2026-12-24T15:03:00+00:00"
-  },
-  {
-   "id": "otseneny-shansy-mahacheva-sohranit-chempionskiy-poyas-ufc-do-kontsa-2027-goda",
-   "title": "Оценены шансы Махачева сохранить чемпионский пояс UFC до конца 2027 года",
-   "link": "https://lenta.ru/news/2026/12/24/otseneny-shansy-mahacheva-sohranit-chempionskiy-poyas-ufc-do-kontsa-2027-goda/",
-   "category": "Спорт",
-   "date": "2026-12-24T14:57:49+00:00"
-  },
-  {
-   "id": "tiktok-oshtrafovali-v-rossii",
-   "title": "TikTok оштрафовали в России",
-   "link": "https://lenta.ru/news/2026/12/24/tiktok-oshtrafovali-v-rossii/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-24T14:40:00+00:00"
-  },
-  {
-   "id": "v-atake-na-lenoblast-zametili-inostrannuyu-raketu",
-   "title": "При атаке на Ленобласть заметили иностранную ракету",
-   "link": "https://lenta.ru/news/2026/12/24/v-atake-na-lenoblast-zametili-inostrannuyu-raketu/",
-   "category": "Наука и техника",
-   "date": "2026-12-24T14:10:00+00:00"
-  },
-  {
-   "id": "populyarnaya-rossiyskaya-blogersha-v-slezah-rasskazala-o-razvode",
-   "title": "Популярная российская блогерша в слезах рассказала о разводе",
-   "link": "https://lenta.ru/news/2026/12/24/populyarnaya-rossiyskaya-blogersha-v-slezah-rasskazala-o-razvode/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-24T14:09:12+00:00"
-  },
-  {
-   "id": "v-rossiyskom-gorode-vystavili-na-prodazhu-lourayder-na-baze-sovetskoy-mashiny",
-   "title": "В российском городе выставили на продажу лоурайдер на базе советской машины",
-   "link": "https://lenta.ru/news/2026/12/24/v-rossiyskom-gorode-vystavili-na-prodazhu-lourayder-na-baze-sovetskoy-mashiny/",
-   "category": "Авто",
-   "date": "2026-12-24T14:09:09+00:00"
-  },
-  {
-   "id": "umer-schitavshiy-sebya-koldunom-byvshiy-vratar-treh-dinamo",
-   "title": "Умер считавший себя колдуном бывший вратарь трех «Динамо»",
-   "link": "https://lenta.ru/news/2026/12/24/umer-schitavshiy-sebya-koldunom-byvshiy-vratar-treh-dinamo/",
-   "category": "Спорт",
-   "date": "2026-12-24T14:08:51+00:00"
-  },
-  {
-   "id": "rossiyane-opisali-minusy-otdyha-v-egipte-frazoy-muhi-taksisty-kak-muhi-gryaz",
-   "title": "Россияне описали минусы отдыха в Египте фразой «мухи, таксисты как мухи, грязь»",
-   "link": "https://lenta.ru/news/2026/12/24/rossiyane-opisali-minusy-otdyha-v-egipte-frazoy-muhi-taksisty-kak-muhi-gryaz/",
-   "category": "Путешествия",
-   "date": "2026-12-24T14:03:39+00:00"
-  },
-  {
-   "id": "mihalkov-vstupilsya-za-vodku-v-kino-i-poluchil-otvet-ot-putina",
-   "title": "Михалков вступился за водку в кино и получил ответ от Путина",
-   "link": "https://lenta.ru/news/2026/12/24/mihalkov-vstupilsya-za-vodku-v-kino-i-poluchil-otvet-ot-putina/",
-   "category": "Культура",
-   "date": "2026-12-24T13:55:10+00:00"
   }
  ]
 }
