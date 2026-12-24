@@ -1,14 +1,49 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-23T21:51:48.217551+00:00",
+ "updated": "2026-12-24T02:19:04.776077+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "obnaruzheny-ostanki-ranee-neizvestnyh-nauke-suschestv",
+   "title": "Обнаружены останки ранее неизвестных науке существ",
+   "link": "https://lenta.ru/news/2026/12/24/obnaruzheny-ostanki-ranee-neizvestnyh-nauke-suschestv/",
+   "category": "Наука и техника",
+   "date": "2026-12-24T01:31:06+00:00"
+  },
+  {
+   "id": "devushka-iz-bogatoy-semi-ustydilas-parnya-rabotyagi-po-neozhidannoy-prichine",
+   "title": "Девушка из богатой семьи устыдилась парня-работяги по неожиданной причине",
+   "link": "https://lenta.ru/news/2026/12/24/devushka-iz-bogatoy-semi-ustydilas-parnya-rabotyagi-po-neozhidannoy-prichine/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-24T01:00:00+00:00"
+  },
+  {
+   "id": "bad-gift",
+   "title": "Раскрыта опасность покупки умных устройств в подарок",
+   "link": "https://lenta.ru/news/2026/12/24/bad-gift/",
+   "category": "Наука и техника",
+   "date": "2026-12-23T23:31:09+00:00"
+  },
+  {
+   "id": "nahodka-v-filtre-dlya-vody-vyzvala-otvraschenie-u-polzovateley-seti",
+   "title": "Находка в фильтре для воды вызвала отвращение у пользователей сети",
+   "link": "https://lenta.ru/news/2026/12/24/nahodka-v-filtre-dlya-vody-vyzvala-otvraschenie-u-polzovateley-seti/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T23:31:05+00:00"
+  },
+  {
+   "id": "uehavshiy-v-ssha-bloger-inoagent-pozhalovalsya-na-travlyu-ot-sumasshedshih-emigrantok",
+   "title": "Уехавший в США блогер-иноагент пожаловался на травлю от «сумасшедших» эмигранток",
+   "link": "https://lenta.ru/news/2026/12/24/uehavshiy-v-ssha-bloger-inoagent-pozhalovalsya-na-travlyu-ot-sumasshedshih-emigrantok/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T22:00:52+00:00"
+  },
   {
    "id": "ilon-mask-predskazal",
    "title": "Илон Маск предсказал очень странный год",
    "link": "https://lenta.ru/news/2026/12/24/ilon-mask-predskazal/",
    "category": "Интернет и СМИ",
-   "date": "2026-12-23T21:48:41+00:00"
+   "date": "2026-12-23T21:48:00+00:00"
   },
   {
    "id": "populyarnaya-yagoda-okazalas-sredstvom-protiv-vistseralnogo-zhira",
@@ -142,41 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/23/tyukavin-otkazalsya-perehodit-v-zenit-zimoy/",
    "category": "Спорт",
    "date": "2026-12-23T16:57:40+00:00"
-  },
-  {
-   "id": "angliyskiy-futbolist-rasskazal-ob-uvlechenii-russkim-pisatelem",
-   "title": "Английский футболист рассказал об увлечении русским писателем",
-   "link": "https://lenta.ru/news/2026/12/23/angliyskiy-futbolist-rasskazal-ob-uvlechenii-russkim-pisatelem/",
-   "category": "Спорт",
-   "date": "2026-12-23T16:55:56+00:00"
-  },
-  {
-   "id": "sergey-lazarev-priehal-k-fanatke-v-irkutsk",
-   "title": "Сергей Лазарев приехал к фанатке в Иркутск",
-   "link": "https://lenta.ru/news/2026/12/23/sergey-lazarev-priehal-k-fanatke-v-irkutsk/",
-   "category": "Культура",
-   "date": "2026-12-23T16:48:24+00:00"
-  },
-  {
-   "id": "zvezda-bumera-zayavil-ob-otvetstvennosti-za-svoyu-rol",
-   "title": "Звезда «Бумера» заявил об ответственности за свою роль",
-   "link": "https://lenta.ru/news/2026/12/23/zvezda-bumera-zayavil-ob-otvetstvennosti-za-svoyu-rol/",
-   "category": "Культура",
-   "date": "2026-12-23T16:45:15+00:00"
-  },
-  {
-   "id": "general-perechislil-luchshie-drony-vs-rossii",
-   "title": "Генерал перечислил лучшие дроны ВС России",
-   "link": "https://lenta.ru/news/2026/12/23/general-perechislil-luchshie-drony-vs-rossii/",
-   "category": "Наука и техника",
-   "date": "2026-12-23T16:17:00+00:00"
-  },
-  {
-   "id": "prezident-putin-vruchil-baskovu-orden",
-   "title": "Президент Путин вручил Баскову орден",
-   "link": "https://lenta.ru/news/2026/12/23/prezident-putin-vruchil-baskovu-orden/",
-   "category": "Культура",
-   "date": "2026-12-23T16:15:37+00:00"
   }
  ]
 }
