@@ -1,8 +1,92 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-25T17:31:29.391473+00:00",
+ "updated": "2026-12-25T22:37:57.703776+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "nazvany-sroki-zapuska-rossiyskogo-analoga-starlink-po-vsemu-miru",
+   "title": "Названы сроки запуска российского аналога Starlink «по всему миру»",
+   "link": "https://lenta.ru/news/2026/12/26/nazvany-sroki-zapuska-rossiyskogo-analoga-starlink-po-vsemu-miru/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-25T21:48:02+00:00"
+  },
+  {
+   "id": "shlemenko-stal-chempionom-aca",
+   "title": "Шлеменко стал чемпионом ACA",
+   "link": "https://lenta.ru/news/2026/12/25/shlemenko-stal-chempionom-aca/",
+   "category": "Спорт",
+   "date": "2026-12-25T20:33:53+00:00"
+  },
+  {
+   "id": "nevrolog-rasskazal-o-posledstviyah-pri-sboe-rezhima-sna-v-prazdniki",
+   "title": "Невролог рассказал о последствиях при сбое режима сна в праздники",
+   "link": "https://lenta.ru/news/2026/12/25/nevrolog-rasskazal-o-posledstviyah-pri-sboe-rezhima-sna-v-prazdniki/",
+   "category": "Наука и техника",
+   "date": "2026-12-25T20:18:43+00:00"
+  },
+  {
+   "id": "sobchak-zadala-gostie-intervyu-vopros-ob-intimnyh-fotografiyah-i-smutilas-iz-za-otveta",
+   "title": "Собчак задала гостье интервью вопрос об интимных фотографиях и смутилась из-за ответа",
+   "link": "https://lenta.ru/news/2026/12/25/sobchak-zadala-gostie-intervyu-vopros-ob-intimnyh-fotografiyah-i-smutilas-iz-za-otveta/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-25T20:15:00+00:00"
+  },
+  {
+   "id": "dietolog-ob-yasnila-prichinu-populyarnosti-grechki-na-zapade",
+   "title": "Диетолог объяснила причину популярности гречки на Западе",
+   "link": "https://lenta.ru/news/2026/12/25/dietolog-ob-yasnila-prichinu-populyarnosti-grechki-na-zapade/",
+   "category": "Наука и техника",
+   "date": "2026-12-25T19:39:01+00:00"
+  },
+  {
+   "id": "pchelki",
+   "title": "Раскрыта история создания ставшей мемом песни про пчелок",
+   "link": "https://lenta.ru/news/2026/12/25/pchelki/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-25T19:35:52+00:00"
+  },
+  {
+   "id": "v-kitae-soobschili-o-kriticheskoy-nehvatke-zapadnyh-istrebiteley-f-16-na-ukraine",
+   "title": "В Китае сообщили о критической нехватке западных истребителей F-16 на Украине",
+   "link": "https://lenta.ru/news/2026/12/25/v-kitae-soobschili-o-kriticheskoy-nehvatke-zapadnyh-istrebiteley-f-16-na-ukraine/",
+   "category": "Наука и техника",
+   "date": "2026-12-25T19:26:47+00:00"
+  },
+  {
+   "id": "nepredskazuemyy-kaban-na-ulitse-rossiyskogo-goroda-rassmeshil-polzovateley-seti",
+   "title": "Непредсказуемый кабан на улице российского города рассмешил пользователей сети",
+   "link": "https://lenta.ru/news/2026/12/25/nepredskazuemyy-kaban-na-ulitse-rossiyskogo-goroda-rassmeshil-polzovateley-seti/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-25T19:18:00+00:00"
+  },
+  {
+   "id": "pochtovyy-hosting-spaceweb-soobschil-o-hakerskoy-atake",
+   "title": "Почтовый хостинг SpaceWeb сообщил о хакерской атаке",
+   "link": "https://lenta.ru/news/2026/12/25/pochtovyy-hosting-spaceweb-soobschil-o-hakerskoy-atake/",
+   "category": "Наука и техника",
+   "date": "2026-12-25T18:58:00+00:00"
+  },
+  {
+   "id": "rossiyskie-polzovateli-pozhalovalis-na-sboi-v-rabote-telegram",
+   "title": "Российские пользователи пожаловались на сбои в работе Telegram",
+   "link": "https://lenta.ru/news/2026/12/25/rossiyskie-polzovateli-pozhalovalis-na-sboi-v-rabote-telegram/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-25T18:53:21+00:00"
+  },
+  {
+   "id": "na-populyarnom-kurorte-zapretili-prazdnovat-rozhdestvo",
+   "title": "На популярном курорте запретили праздновать Рождество",
+   "link": "https://lenta.ru/news/2026/12/25/na-populyarnom-kurorte-zapretili-prazdnovat-rozhdestvo/",
+   "category": "Путешествия",
+   "date": "2026-12-25T18:16:00+00:00"
+  },
+  {
+   "id": "glava-rfs-sdelal-predpolozhenie-o-vozvraschenii-fifa-sbornoy-rossii-v-sluchae-uhoda-v-aziyu",
+   "title": "Глава РФС сделал предположение о возвращении ФИФА сборной России в случае ухода в Азию",
+   "link": "https://lenta.ru/news/2026/12/25/glava-rfs-sdelal-predpolozhenie-o-vozvraschenii-fifa-sbornoy-rossii-v-sluchae-uhoda-v-aziyu/",
+   "category": "Спорт",
+   "date": "2026-12-25T17:47:22+00:00"
+  },
   {
    "id": "otsluzhivshiy-v-rosgvardii-reper-vozglavil-reyting-na-ukraine",
    "title": "Отслуживший в Росгвардии рэпер возглавил рейтинг на Украине",
@@ -93,90 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/25/evropeyskaya-stantsiya-uletit-k-asteroidu-benguella/",
    "category": "Наука и техника",
    "date": "2026-12-25T16:04:27+00:00"
-  },
-  {
-   "id": "kartunkova",
-   "title": "Звезда КВН погналась с вешалкой за непослушными детьми",
-   "link": "https://lenta.ru/news/2026/12/25/kartunkova/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-25T16:01:02+00:00"
-  },
-  {
-   "id": "obladateley-reliefnogo-tela-predupredili-ob-opasnosti",
-   "title": "Обладателей рельефного тела предупредили об опасности",
-   "link": "https://lenta.ru/news/2026/12/25/obladateley-reliefnogo-tela-predupredili-ob-opasnosti/",
-   "category": "Забота о себе",
-   "date": "2026-12-25T15:29:49+00:00"
-  },
-  {
-   "id": "nurmagomedov-prokommentiroval-informatsiyu-o-razvode",
-   "title": "Нурмагомедов прокомментировал информацию о разводе",
-   "link": "https://lenta.ru/news/2026/12/25/nurmagomedov-prokommentiroval-informatsiyu-o-razvode/",
-   "category": "Спорт",
-   "date": "2026-12-25T15:28:16+00:00"
-  },
-  {
-   "id": "sobchak-priznalas-v-neveroyatnoy-zavisti-k-blogeram",
-   "title": "Собчак призналась в невероятной зависти блогерам",
-   "link": "https://lenta.ru/news/2026/12/25/sobchak-priznalas-v-neveroyatnoy-zavisti-k-blogeram/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-25T15:13:00+00:00"
-  },
-  {
-   "id": "ekoaktivistka-eva-logoriya-razozlila-polzovateley-seti-chastymi-pereletami",
-   "title": "Экоактивистка Ева Лонгория разозлила пользователей сети частыми перелетами",
-   "link": "https://lenta.ru/news/2026/12/25/ekoaktivistka-eva-logoriya-razozlila-polzovateley-seti-chastymi-pereletami/",
-   "category": "Путешествия",
-   "date": "2026-12-25T15:03:27+00:00"
-  },
-  {
-   "id": "nasa-otpravit-na-lunu-drony",
-   "title": "НАСА отправит на Луну дроны",
-   "link": "https://lenta.ru/news/2026/12/25/nasa-otpravit-na-lunu-drony/",
-   "category": "Наука и техника",
-   "date": "2026-12-25T14:47:00+00:00"
-  },
-  {
-   "id": "akron-naznachil-buloychika-glavnym-trenerom",
-   "title": "«Акрон» назначил Булойчика главным тренером",
-   "link": "https://lenta.ru/news/2026/12/25/akron-naznachil-buloychika-glavnym-trenerom/",
-   "category": "Спорт",
-   "date": "2026-12-25T14:45:00+00:00"
-  },
-  {
-   "id": "yametova-rasskazala-o-rabote-s-plyuschenko",
-   "title": "Яметова рассказала о работе с Плющенко",
-   "link": "https://lenta.ru/news/2026/12/25/yametova-rasskazala-o-rabote-s-plyuschenko/",
-   "category": "Спорт",
-   "date": "2026-12-25T14:44:28+00:00"
-  },
-  {
-   "id": "glava-rfs-vyskazalsya-o-vozmozhnom-perehode-v-aziyu",
-   "title": "Глава РФС высказался о возможном переходе в Азию",
-   "link": "https://lenta.ru/news/2026/12/25/glava-rfs-vyskazalsya-o-vozmozhnom-perehode-v-aziyu/",
-   "category": "Спорт",
-   "date": "2026-12-25T14:40:00+00:00"
-  },
-  {
-   "id": "stepanova-rasskazala-o-tseli-posle-vosmi-pobed-podryad",
-   "title": "Степанова рассказала о цели после восьми побед подряд",
-   "link": "https://lenta.ru/news/2026/12/25/stepanova-rasskazala-o-tseli-posle-vosmi-pobed-podryad/",
-   "category": "Спорт",
-   "date": "2026-12-25T14:24:00+00:00"
-  },
-  {
-   "id": "chzhan-chzhichzhen-propustit-kvalifikatsiyu-australian-open",
-   "title": "Чжан Чжичжэнь пропустит квалификацию Australian Open",
-   "link": "https://lenta.ru/news/2026/12/25/chzhan-chzhichzhen-propustit-kvalifikatsiyu-australian-open/",
-   "category": "Спорт",
-   "date": "2026-12-25T14:22:00+00:00"
-  },
-  {
-   "id": "legkov-otsenil-shansy-rossiyan-na-tur-de-ski",
-   "title": "Легков оценил шансы россиян на «Тур де Ски»",
-   "link": "https://lenta.ru/news/2026/12/25/legkov-otsenil-shansy-rossiyan-na-tur-de-ski/",
-   "category": "Спорт",
-   "date": "2026-12-25T14:21:00+00:00"
   }
  ]
 }
