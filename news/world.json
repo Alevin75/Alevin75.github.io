@@ -1,8 +1,71 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-24T22:36:47.093419+00:00",
+ "updated": "2026-12-25T02:56:02.807620+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "rossiyanin-pobyval-na-safari-v-kenii-i-raskryl-realnye-traty-na-poezdku",
+   "title": "Россиянин побывал на сафари в Кении и раскрыл реальные траты на поездку",
+   "link": "https://lenta.ru/news/2026/12/25/rossiyanin-pobyval-na-safari-v-kenii-i-raskryl-realnye-traty-na-poezdku/",
+   "category": "Путешествия",
+   "date": "2026-12-25T02:36:30+00:00"
+  },
+  {
+   "id": "v-ssha-otsenili-sostoyanie-vsu",
+   "title": "В США оценили состояние ВСУ",
+   "link": "https://lenta.ru/news/2026/12/25/v-ssha-otsenili-sostoyanie-vsu/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-25T02:22:17+00:00"
+  },
+  {
+   "id": "avtomobilistam-dali-sovet-po-obzhalovaniyu-shtrafa-za-razvorot-bez-zapreschayuschego-znaka",
+   "title": "Автомобилистам дали совет по обжалованию штрафа за разворот без запрещающего знака",
+   "link": "https://lenta.ru/news/2026/12/25/avtomobilistam-dali-sovet-po-obzhalovaniyu-shtrafa-za-razvorot-bez-zapreschayuschego-znaka/",
+   "category": "Авто",
+   "date": "2026-12-25T02:01:25+00:00"
+  },
+  {
+   "id": "stomatolog-rasskazala-o-rasprostranennoy-oshibke-rossiyan-pered-novogodnim-zastoliem",
+   "title": "Стоматолог рассказала о распространенной ошибке россиян перед новогодним застольем",
+   "link": "https://lenta.ru/news/2026/12/25/stomatolog-rasskazala-o-rasprostranennoy-oshibke-rossiyan-pered-novogodnim-zastoliem/",
+   "category": "Забота о себе",
+   "date": "2026-12-25T02:01:15+00:00"
+  },
+  {
+   "id": "vozmozhnosti-protivominnogo-diamanta-rossiyskih-tralschikov-otsenili",
+   "title": "Возможности противоминного «Диаманта» российских тральщиков оценили",
+   "link": "https://lenta.ru/news/2026/12/25/vozmozhnosti-protivominnogo-diamanta-rossiyskih-tralschikov-otsenili/",
+   "category": "Наука и техника",
+   "date": "2026-12-25T01:30:24+00:00"
+  },
+  {
+   "id": "devushka-vyshla-v-sad-i-edva-ne-stala-korolevoy-belok",
+   "title": "Девушка вышла в сад и едва не стала «королевой белок»",
+   "link": "https://lenta.ru/news/2026/12/25/devushka-vyshla-v-sad-i-edva-ne-stala-korolevoy-belok/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-25T01:04:00+00:00"
+  },
+  {
+   "id": "trevel-blogersha-raskryla-traty-zhivuschih-v-germanii-rossiyan",
+   "title": "Тревел-блогерша раскрыла траты живущих в Германии россиян",
+   "link": "https://lenta.ru/news/2026/12/25/trevel-blogersha-raskryla-traty-zhivuschih-v-germanii-rossiyan/",
+   "category": "Путешествия",
+   "date": "2026-12-25T00:39:13+00:00"
+  },
+  {
+   "id": "chast-zhiteley-zaporozhya-reshila-ekstrenno-evakuirovatsya-iz-za-ugrozy-vtorogo-mariupolya",
+   "title": "Жители Запорожья начали экстренно эвакуироваться после заявления Путина",
+   "link": "https://lenta.ru/news/2026/12/25/chast-zhiteley-zaporozhya-reshila-ekstrenno-evakuirovatsya-iz-za-ugrozy-vtorogo-mariupolya/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-25T00:24:00+00:00"
+  },
+  {
+   "id": "curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse",
+   "title": "Curiosity установил рекорд продолжительности миссии на Марсе",
+   "link": "https://lenta.ru/news/2026/12/25/curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse/",
+   "category": "Наука и техника",
+   "date": "2026-12-24T23:30:20+00:00"
+  },
   {
    "id": "rossiyanam-dali-sovety-dlya-zaschity-serdtsa-v-novogodnyuyu-noch",
    "title": "Россиянам дали советы для защиты сердца в новогоднюю ночь",
@@ -114,69 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/24/medinskiy-otreagiroval-na-zapret-biografii-chaykovskogo/",
    "category": "Культура",
    "date": "2026-12-24T16:47:53+00:00"
-  },
-  {
-   "id": "ministr-kultury-zayavila-o-nehvatke-rezhisserov",
-   "title": "Министр культуры заявила о нехватке режиссеров",
-   "link": "https://lenta.ru/news/2026/12/24/ministr-kultury-zayavila-o-nehvatke-rezhisserov/",
-   "category": "Культура",
-   "date": "2026-12-24T16:41:41+00:00"
-  },
-  {
-   "id": "mihalkov-ob-yasnil-znachenie-frazy-byt-russkim",
-   "title": "Михалков объяснил значение фразы «быть русским»",
-   "link": "https://lenta.ru/news/2026/12/24/mihalkov-ob-yasnil-znachenie-frazy-byt-russkim/",
-   "category": "Культура",
-   "date": "2026-12-24T16:29:51+00:00"
-  },
-  {
-   "id": "stavshaya-materyu-rossiyskaya-blogersha-pozhalovalas-na-idiotskie-gadosti-ot-heyterov",
-   "title": "Ставшая матерью российская блогерша пожаловалась на «идиотские гадости» от хейтеров",
-   "link": "https://lenta.ru/news/2026/12/24/stavshaya-materyu-rossiyskaya-blogersha-pozhalovalas-na-idiotskie-gadosti-ot-heyterov/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-24T16:24:02+00:00"
-  },
-  {
-   "id": "long-putin-i-mihalkov-posporili-o-tsenzure-v-kino-rezhisser-vystupil-protiv-usluzhlivyh-durakov-a-prezident-napravil-ego-k-batyushke",
-   "title": "Путин и Михалков поспорили о цензуре в кино. Режиссер выступил против «услужливых дураков», а президент направил его к батюшке",
-   "link": "https://lenta.ru/news/2026/12/24/long-putin-i-mihalkov-posporili-o-tsenzure-v-kino-rezhisser-vystupil-protiv-usluzhlivyh-durakov-a-prezident-napravil-ego-k-batyushke/",
-   "category": "Культура",
-   "date": "2026-12-24T16:24:00+00:00"
-  },
-  {
-   "id": "f-16-vsu-sochli-dekorativnymi-samoletami",
-   "title": "F-16 ВСУ сочли «декоративными» самолетами",
-   "link": "https://lenta.ru/news/2026/12/24/f-16-vsu-sochli-dekorativnymi-samoletami/",
-   "category": "Наука и техника",
-   "date": "2026-12-24T16:20:39+00:00"
-  },
-  {
-   "id": "turist-vypal-iz-tuk-tuka-vo-vremya-otpuska-mechty-v-tailande-i-ostalsya-s-perelomom-cherepa",
-   "title": "Турист выпал из тук-тука во время отпуска мечты в Таиланде и остался с переломом черепа",
-   "link": "https://lenta.ru/news/2026/12/24/turist-vypal-iz-tuk-tuka-vo-vremya-otpuska-mechty-v-tailande-i-ostalsya-s-perelomom-cherepa/",
-   "category": "Путешествия",
-   "date": "2026-12-24T16:09:49+00:00"
-  },
-  {
-   "id": "v-rossiyu-nachali-postavlyat-deshevye-sedany-volkswagen",
-   "title": "В Россию начали поставлять дешевые седаны Volkswagen",
-   "link": "https://lenta.ru/news/2026/12/24/v-rossiyu-nachali-postavlyat-deshevye-sedany-volkswagen/",
-   "category": "Авто",
-   "date": "2026-12-24T16:09:11+00:00"
-  },
-  {
-   "id": "bryus-uillis-utratil-sposobnost-proiznosit-koronnuyu-frazu-iz-krepkogo-oreshka",
-   "title": "Брюс Уиллис утратил способность произносить коронную фразу из «Крепкого орешка»",
-   "link": "https://lenta.ru/news/2026/12/24/bryus-uillis-utratil-sposobnost-proiznosit-koronnuyu-frazu-iz-krepkogo-oreshka/",
-   "category": "Культура",
-   "date": "2026-12-24T15:51:11+00:00"
-  },
-  {
-   "id": "samoylova-rasskazala-o-shantazhe",
-   "title": "Самойлова рассказала о шантаже",
-   "link": "https://lenta.ru/news/2026/12/24/samoylova-rasskazala-o-shantazhe/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-24T15:47:51+00:00"
   }
  ]
 }
