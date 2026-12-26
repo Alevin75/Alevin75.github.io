@@ -1,182 +1,182 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-26T02:49:46.201370+00:00",
+ "updated": "2026-12-26T09:35:24.421844+00:00",
  "count": 25,
  "items": [
   {
-   "id": "rossiyanam-ukazali-na-vazhnye-nyuansy-pri-pokupke-avtomobilya-s-probegom",
-   "title": "Россиянам указали на важные нюансы при покупке автомобиля с пробегом",
-   "link": "https://lenta.ru/news/2026/12/25/rossiyanam-ukazali-na-vazhnye-nyuansy-pri-pokupke-avtomobilya-s-probegom/",
-   "category": "Авто",
-   "date": "2026-12-26T02:45:50+00:00"
+   "id": "rekordsmen-v-bege-umer-v-28-let",
+   "title": "Рекордсмен в беге умер в 28 лет",
+   "link": "https://lenta.ru/news/2026/12/26/rekordsmen-v-bege-umer-v-28-let/",
+   "category": "Спорт",
+   "date": "2026-12-26T09:21:11+00:00"
   },
   {
-   "id": "rossiyanam-dali-sovet-naschet-novogodnego-zastolya",
-   "title": "Академик дал россиянам совет насчет новогоднего застолья",
-   "link": "https://lenta.ru/news/2026/12/26/rossiyanam-dali-sovet-naschet-novogodnego-zastolya/",
+   "id": "syn-bari-alibasova-rasskazal-o-sostoyanii-ego-zdorovya",
+   "title": "Сын Бари Алибасова рассказал о состоянии здоровья продюсера",
+   "link": "https://lenta.ru/news/2026/12/26/syn-bari-alibasova-rasskazal-o-sostoyanii-ego-zdorovya/",
+   "category": "Культура",
+   "date": "2026-12-26T09:19:57+00:00"
+  },
+  {
+   "id": "trusova-rasskazala-o-travmah-s-kotorymi-vystupala-ves-sezon",
+   "title": "Трусова рассказала о травмах, с которыми выступала весь сезон",
+   "link": "https://lenta.ru/news/2026/12/26/trusova-rasskazala-o-travmah-s-kotorymi-vystupala-ves-sezon/",
+   "category": "Спорт",
+   "date": "2026-12-26T09:19:57+00:00"
+  },
+  {
+   "id": "uefa-nachal-rassledovanie-iz-za-bannerov-galatasaraya",
+   "title": "УЕФА начал расследование из-за баннеров «Галатасарая»",
+   "link": "https://lenta.ru/news/2026/12/26/uefa-nachal-rassledovanie-iz-za-bannerov-galatasaraya/",
+   "category": "Спорт",
+   "date": "2026-12-26T09:18:11+00:00"
+  },
+  {
+   "id": "sobolenko-obygrala-osaku-i-vyshla-v-polufinal-the-six",
+   "title": "Соболенко обыграла Осаку и вышла в полуфинал The Six",
+   "link": "https://lenta.ru/news/2026/12/26/sobolenko-obygrala-osaku-i-vyshla-v-polufinal-the-six/",
+   "category": "Спорт",
+   "date": "2026-12-26T09:16:36+00:00"
+  },
+  {
+   "id": "oklahoma-obygrala-minnesotu-v-matche-nba",
+   "title": "«Оклахома» обыграла «Миннесоту» в матче НБА",
+   "link": "https://lenta.ru/news/2026/12/26/oklahoma-obygrala-minnesotu-v-matche-nba/",
+   "category": "Спорт",
+   "date": "2026-12-26T09:15:54+00:00"
+  },
+  {
+   "id": "dzhokovich-planiruet-sygrat-za-sbornuyu-serbii-v-kubke-devisa",
+   "title": "Джокович планирует сыграть за сборную Сербии в Кубке Дэвиса",
+   "link": "https://lenta.ru/news/2026/12/26/dzhokovich-planiruet-sygrat-za-sbornuyu-serbii-v-kubke-devisa/",
+   "category": "Спорт",
+   "date": "2026-12-26T09:14:24+00:00"
+  },
+  {
+   "id": "rossiyanam-stalo-dostupno-novoe-prilozhenie-populyarnoy-videoplatformy",
+   "title": "Россиянам стало доступно новое приложение популярной видеоплатформы",
+   "link": "https://lenta.ru/news/2026/12/26/rossiyanam-stalo-dostupno-novoe-prilozhenie-populyarnoy-videoplatformy/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-26T08:33:40+00:00"
+  },
+  {
+   "id": "rossiyane-s-ochen-redkimi-familiyami-nazvali-ih",
+   "title": "Россияне с очень редкими фамилиями назвали их",
+   "link": "https://lenta.ru/news/2026/12/26/rossiyane-s-ochen-redkimi-familiyami-nazvali-ih/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-26T08:31:26+00:00"
+  },
+  {
+   "id": "ukrainskiy-olimpiyskiy-chempion-pereehal-v-moskvu",
+   "title": "Украинский олимпийский чемпион переехал в Москву",
+   "link": "https://lenta.ru/news/2026/12/26/ukrainskiy-olimpiyskiy-chempion-pereehal-v-moskvu/",
+   "category": "Спорт",
+   "date": "2026-12-26T08:10:20+00:00"
+  },
+  {
+   "id": "fedor-konyuhov-proplyvet-na-plotu-tri-okeana",
+   "title": "Федор Конюхов проплывет на плоту три океана",
+   "link": "https://lenta.ru/news/2026/12/26/fedor-konyuhov-proplyvet-na-plotu-tri-okeana/",
+   "category": "Путешествия",
+   "date": "2026-12-26T07:36:35+00:00"
+  },
+  {
+   "id": "dzheyms-ustanovil-rekord-nba-po-peredacham-v-rozhdestvenskih-matchah",
+   "title": "Джеймс установил рекорд НБА по передачам в рождественских матчах",
+   "link": "https://lenta.ru/news/2026/12/26/dzheyms-ustanovil-rekord-nba-po-peredacham-v-rozhdestvenskih-matchah/",
+   "category": "Спорт",
+   "date": "2026-12-26T07:27:34+00:00"
+  },
+  {
+   "id": "boston-razgromil-mayami-v-matche-regulyarnogo-chempionata-nba",
+   "title": "«Бостон» разгромил «Майами» в матче регулярного чемпионата НБА",
+   "link": "https://lenta.ru/news/2026/12/26/boston-razgromil-mayami-v-matche-regulyarnogo-chempionata-nba/",
+   "category": "Спорт",
+   "date": "2026-12-26T07:26:45+00:00"
+  },
+  {
+   "id": "rfs-ne-uvidel-osnovaniy-dlya-nakazaniya-torpedo",
+   "title": "РФС не увидел оснований для наказания «Торпедо»",
+   "link": "https://lenta.ru/news/2026/12/26/rfs-ne-uvidel-osnovaniy-dlya-nakazaniya-torpedo/",
+   "category": "Спорт",
+   "date": "2026-12-26T07:26:04+00:00"
+  },
+  {
+   "id": "grigoryan-vozglavil-kostromskoy-spartak",
+   "title": "Григорян возглавил костромской «Спартак»",
+   "link": "https://lenta.ru/news/2026/12/26/grigoryan-vozglavil-kostromskoy-spartak/",
+   "category": "Спорт",
+   "date": "2026-12-26T07:24:11+00:00"
+  },
+  {
+   "id": "povetkin-i-emelyanenko-dogovorilis-o-boe-v-2027-godu",
+   "title": "Поветкин и Емельяненко договорились о бое в 2027 году",
+   "link": "https://lenta.ru/news/2026/12/26/povetkin-i-emelyanenko-dogovorilis-o-boe-v-2027-godu/",
+   "category": "Спорт",
+   "date": "2026-12-26T07:23:32+00:00"
+  },
+  {
+   "id": "vartanyan-pobedil-tumenova-i-popal-v-bolnitsu",
+   "title": "Вартанян победил Туменова и попал в больницу",
+   "link": "https://lenta.ru/news/2026/12/26/vartanyan-pobedil-tumenova-i-popal-v-bolnitsu/",
+   "category": "Спорт",
+   "date": "2026-12-26T07:22:49+00:00"
+  },
+  {
+   "id": "nazvana-skrytaya-opasnost-novogodney-elki-dlya-detey",
+   "title": "Названа скрытая опасность новогодней елки для детей",
+   "link": "https://lenta.ru/news/2026/12/26/nazvana-skrytaya-opasnost-novogodney-elki-dlya-detey/",
    "category": "Забота о себе",
-   "date": "2026-12-25T23:43:00+00:00"
+   "date": "2026-12-26T07:10:13+00:00"
   },
   {
-   "id": "v-rossiyskom-regione-dva-cheloveka-stali-zhertvoy-massovogo-dtp",
-   "title": "В российском регионе два человека стали жертвой массового ДТП",
-   "link": "https://lenta.ru/news/2026/12/26/v-rossiyskom-regione-dva-cheloveka-stali-zhertvoy-massovogo-dtp/",
-   "category": "Авто",
-   "date": "2026-12-25T22:47:13+00:00"
-  },
-  {
-   "id": "nazvany-sroki-zapuska-rossiyskogo-analoga-starlink-po-vsemu-miru",
-   "title": "Названы сроки запуска российского аналога Starlink «по всему миру»",
-   "link": "https://lenta.ru/news/2026/12/26/nazvany-sroki-zapuska-rossiyskogo-analoga-starlink-po-vsemu-miru/",
+   "id": "sup",
+   "title": "Француз рассказал о шокировавшем его отношении россиян к супу",
+   "link": "https://lenta.ru/news/2026/12/26/sup/",
    "category": "Интернет и СМИ",
-   "date": "2026-12-25T21:48:02+00:00"
+   "date": "2026-12-26T06:31:06+00:00"
   },
   {
-   "id": "shlemenko-stal-chempionom-aca",
-   "title": "Шлеменко стал чемпионом ACA",
-   "link": "https://lenta.ru/news/2026/12/25/shlemenko-stal-chempionom-aca/",
+   "id": "dietolog-nazvala-samye-poleznye-produkty-dlya-zhenskogo-zdorovya",
+   "title": "Диетолог назвала самые полезные продукты для женского здоровья",
+   "link": "https://lenta.ru/news/2026/12/26/dietolog-nazvala-samye-poleznye-produkty-dlya-zhenskogo-zdorovya/",
+   "category": "Забота о себе",
+   "date": "2026-12-26T05:36:00+00:00"
+  },
+  {
+   "id": "rossiyanam-rasskazali-o-nezamenimyh-v-zimnem-ratsione-produktah",
+   "title": "Россиянам рассказали о незаменимых в зимнем рационе продуктах",
+   "link": "https://lenta.ru/news/2026/12/26/rossiyanam-rasskazali-o-nezamenimyh-v-zimnem-ratsione-produktah/",
+   "category": "Забота о себе",
+   "date": "2026-12-26T05:08:02+00:00"
+  },
+  {
+   "id": "mvd-rf-predupredilo-o-moshennicheskih-saytah-i-botah-dlya-igry-v-taynogo-santu",
+   "title": "В МВД предупредили о схеме мошенников с новогодней игрой",
+   "link": "https://lenta.ru/news/2026/12/26/mvd-rf-predupredilo-o-moshennicheskih-saytah-i-botah-dlya-igry-v-taynogo-santu/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-26T04:58:00+00:00"
+  },
+  {
+   "id": "nazvan-sposob-snizit-nagruzku-na-kishechnik-vo-vremya-novogodnih-prazdnikov",
+   "title": "Назван способ снизить нагрузку на кишечник во время новогодних праздников",
+   "link": "https://lenta.ru/news/2026/12/26/nazvan-sposob-snizit-nagruzku-na-kishechnik-vo-vremya-novogodnih-prazdnikov/",
+   "category": "Забота о себе",
+   "date": "2026-12-26T04:47:00+00:00"
+  },
+  {
+   "id": "stali-izvestny-zarplaty-fitnes-trenerov-v-rossii",
+   "title": "Стали известны зарплаты фитнес-тренеров в России",
+   "link": "https://lenta.ru/news/2026/12/25/stali-izvestny-zarplaty-fitnes-trenerov-v-rossii/",
    "category": "Спорт",
-   "date": "2026-12-25T20:33:53+00:00"
+   "date": "2026-12-26T04:07:59+00:00"
   },
   {
-   "id": "nevrolog-rasskazal-o-posledstviyah-pri-sboe-rezhima-sna-v-prazdniki",
-   "title": "Невролог рассказал о последствиях при сбое режима сна в праздники",
-   "link": "https://lenta.ru/news/2026/12/25/nevrolog-rasskazal-o-posledstviyah-pri-sboe-rezhima-sna-v-prazdniki/",
-   "category": "Наука и техника",
-   "date": "2026-12-25T20:18:43+00:00"
-  },
-  {
-   "id": "sobchak-zadala-gostie-intervyu-vopros-ob-intimnyh-fotografiyah-i-smutilas-iz-za-otveta",
-   "title": "Собчак задала гостье интервью вопрос об интимных фотографиях и смутилась из-за ответа",
-   "link": "https://lenta.ru/news/2026/12/25/sobchak-zadala-gostie-intervyu-vopros-ob-intimnyh-fotografiyah-i-smutilas-iz-za-otveta/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-25T20:15:00+00:00"
-  },
-  {
-   "id": "dietolog-ob-yasnila-prichinu-populyarnosti-grechki-na-zapade",
-   "title": "Диетолог объяснила причину популярности гречки на Западе",
-   "link": "https://lenta.ru/news/2026/12/25/dietolog-ob-yasnila-prichinu-populyarnosti-grechki-na-zapade/",
-   "category": "Наука и техника",
-   "date": "2026-12-25T19:39:01+00:00"
-  },
-  {
-   "id": "pchelki",
-   "title": "Раскрыта история создания ставшей мемом песни про пчелок",
-   "link": "https://lenta.ru/news/2026/12/25/pchelki/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-25T19:35:52+00:00"
-  },
-  {
-   "id": "v-kitae-soobschili-o-kriticheskoy-nehvatke-zapadnyh-istrebiteley-f-16-na-ukraine",
-   "title": "В Китае сообщили о критической нехватке западных истребителей F-16 на Украине",
-   "link": "https://lenta.ru/news/2026/12/25/v-kitae-soobschili-o-kriticheskoy-nehvatke-zapadnyh-istrebiteley-f-16-na-ukraine/",
-   "category": "Наука и техника",
-   "date": "2026-12-25T19:26:47+00:00"
-  },
-  {
-   "id": "nepredskazuemyy-kaban-na-ulitse-rossiyskogo-goroda-rassmeshil-polzovateley-seti",
-   "title": "Непредсказуемый кабан на улице российского города рассмешил пользователей сети",
-   "link": "https://lenta.ru/news/2026/12/25/nepredskazuemyy-kaban-na-ulitse-rossiyskogo-goroda-rassmeshil-polzovateley-seti/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-25T19:18:00+00:00"
-  },
-  {
-   "id": "pochtovyy-hosting-spaceweb-soobschil-o-hakerskoy-atake",
-   "title": "Почтовый хостинг SpaceWeb сообщил о хакерской атаке",
-   "link": "https://lenta.ru/news/2026/12/25/pochtovyy-hosting-spaceweb-soobschil-o-hakerskoy-atake/",
-   "category": "Наука и техника",
-   "date": "2026-12-25T18:58:00+00:00"
-  },
-  {
-   "id": "rossiyskie-polzovateli-pozhalovalis-na-sboi-v-rabote-telegram",
-   "title": "Российские пользователи пожаловались на сбои в работе Telegram",
-   "link": "https://lenta.ru/news/2026/12/25/rossiyskie-polzovateli-pozhalovalis-na-sboi-v-rabote-telegram/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-25T18:53:21+00:00"
-  },
-  {
-   "id": "na-populyarnom-kurorte-zapretili-prazdnovat-rozhdestvo",
-   "title": "На популярном курорте запретили праздновать Рождество",
-   "link": "https://lenta.ru/news/2026/12/25/na-populyarnom-kurorte-zapretili-prazdnovat-rozhdestvo/",
-   "category": "Путешествия",
-   "date": "2026-12-25T18:16:00+00:00"
-  },
-  {
-   "id": "glava-rfs-sdelal-predpolozhenie-o-vozvraschenii-fifa-sbornoy-rossii-v-sluchae-uhoda-v-aziyu",
-   "title": "Глава РФС сделал предположение о возвращении ФИФА сборной России в случае ухода в Азию",
-   "link": "https://lenta.ru/news/2026/12/25/glava-rfs-sdelal-predpolozhenie-o-vozvraschenii-fifa-sbornoy-rossii-v-sluchae-uhoda-v-aziyu/",
-   "category": "Спорт",
-   "date": "2026-12-25T17:47:22+00:00"
-  },
-  {
-   "id": "otsluzhivshiy-v-rosgvardii-reper-vozglavil-reyting-na-ukraine",
-   "title": "Отслуживший в Росгвардии рэпер возглавил рейтинг на Украине",
-   "link": "https://lenta.ru/news/2026/12/25/otsluzhivshiy-v-rosgvardii-reper-vozglavil-reyting-na-ukraine/",
-   "category": "Культура",
-   "date": "2026-12-25T17:27:00+00:00"
-  },
-  {
-   "id": "v-belorussii-zapretili-prokat-filma-o-baste",
-   "title": "В Белоруссии запретили прокат фильма о Басте",
-   "link": "https://lenta.ru/news/2026/12/25/v-belorussii-zapretili-prokat-filma-o-baste/",
-   "category": "Культура",
-   "date": "2026-12-25T17:18:14+00:00"
-  },
-  {
-   "id": "naryazhennym-v-dedov-morozov-rossiyanam-razreshat-letat-na-samoletah-za-rubl",
-   "title": "Наряженным в Деда Мороза россиянам разрешат летать на самолетах за рубль",
-   "link": "https://lenta.ru/news/2026/12/25/naryazhennym-v-dedov-morozov-rossiyanam-razreshat-letat-na-samoletah-za-rubl/",
-   "category": "Путешествия",
-   "date": "2026-12-25T17:15:00+00:00"
-  },
-  {
-   "id": "neozhidanno",
-   "title": "Звезда КВН рассказал о неожиданной встрече с Масляковым",
-   "link": "https://lenta.ru/news/2026/12/25/neozhidanno/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-25T17:04:48+00:00"
-  },
-  {
-   "id": "samolet-inostrannoy-aviakompanii-podal-signal-bedstviya-nad-evropoy",
-   "title": "Самолет иностранной авиакомпании подал сигнал бедствия над Европой",
-   "link": "https://lenta.ru/news/2026/12/25/samolet-inostrannoy-aviakompanii-podal-signal-bedstviya-nad-evropoy/",
-   "category": "Путешествия",
-   "date": "2026-12-25T16:56:00+00:00"
-  },
-  {
-   "id": "rodnina-prizvala-valievu-vernut-medali",
-   "title": "Роднина призвала Валиеву вернуть медали",
-   "link": "https://lenta.ru/news/2026/12/25/rodnina-prizvala-valievu-vernut-medali/",
-   "category": "Спорт",
-   "date": "2026-12-25T16:34:49+00:00"
-  },
-  {
-   "id": "geely-ispytala-kuzov-vnedorozhnika-galaxy-battleship-700-na-prochnost",
-   "title": "Geely испытала кузов внедорожника Galaxy Battleship 700 на прочность",
-   "link": "https://lenta.ru/news/2026/12/25/geely-ispytala-kuzov-vnedorozhnika-galaxy-battleship-700-na-prochnost/",
-   "category": "Авто",
-   "date": "2026-12-25T16:33:05+00:00"
-  },
-  {
-   "id": "avtor-metro-2033-i-teksta-popal-pod-novye-ogranichitelnye-mery",
-   "title": "Автор «Метро 2033» и «Текста» попал под новые ограничительные меры",
-   "link": "https://lenta.ru/news/2026/12/25/avtor-metro-2033-i-teksta-popal-pod-novye-ogranichitelnye-mery/",
-   "category": "Культура",
-   "date": "2026-12-25T16:32:10+00:00"
-  },
-  {
-   "id": "morgenshterna-i-oksimirona-vnesli-v-novyy-reestr",
-   "title": "Моргенштерна и Оксимирона внесли в новый реестр",
-   "link": "https://lenta.ru/news/2026/12/25/morgenshterna-i-oksimirona-vnesli-v-novyy-reestr/",
-   "category": "Культура",
-   "date": "2026-12-25T16:27:23+00:00"
-  },
-  {
-   "id": "putin-poruchil-otmenit-podtverzhdenie-sportivnyh-razryadov",
-   "title": "Путин поручил отменить подтверждение спортивных разрядов",
-   "link": "https://lenta.ru/news/2026/12/25/putin-poruchil-otmenit-podtverzhdenie-sportivnyh-razryadov/",
-   "category": "Спорт",
-   "date": "2026-12-25T16:15:00+00:00"
+   "id": "rossiyan-predupredili-ob-opasnom-vliyanii-pirotehniki-i-bengalskih-ogney-na-glaza",
+   "title": "Россиян предупредили об опасном влиянии пиротехники и бенгальских огней на глаза",
+   "link": "https://lenta.ru/news/2026/12/26/rossiyan-predupredili-ob-opasnom-vliyanii-pirotehniki-i-bengalskih-ogney-na-glaza/",
+   "category": "Забота о себе",
+   "date": "2026-12-26T04:05:43+00:00"
   }
  ]
 }
