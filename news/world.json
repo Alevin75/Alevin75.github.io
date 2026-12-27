@@ -1,8 +1,29 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-26T20:41:46.515840+00:00",
+ "updated": "2026-12-27T00:27:41.815689+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "zhena-popavshego-v-reanimatsiyu-solista-nepary-rasskazala-o-ego-sostoyanii",
+   "title": "Жена попавшего в реанимацию солиста «Непары» рассказала о его состоянии",
+   "link": "https://lenta.ru/news/2026/12/27/zhena-popavshego-v-reanimatsiyu-solista-nepary-rasskazala-o-ego-sostoyanii/",
+   "category": "Культура",
+   "date": "2026-12-27T00:04:00+00:00"
+  },
+  {
+   "id": "zaharova-postavila-diagnoz-inostrannym-zhurnalistam",
+   "title": "Захарова поставила диагноз иностранным журналистам",
+   "link": "https://lenta.ru/news/2026/12/27/zaharova-postavila-diagnoz-inostrannym-zhurnalistam/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-26T22:42:00+00:00"
+  },
+  {
+   "id": "poyavilis-podrobnosti-o-sostoyanii-popavshego-v-reanimatsiyu-solista-nepary",
+   "title": "Появились подробности о состоянии попавшего в реанимацию солиста «Непары»",
+   "link": "https://lenta.ru/news/2026/12/26/poyavilis-podrobnosti-o-sostoyanii-popavshego-v-reanimatsiyu-solista-nepary/",
+   "category": "Культура",
+   "date": "2026-12-26T20:48:23+00:00"
+  },
   {
    "id": "evropu-vysmeyali-posle-zayavleniya-putina",
    "title": "Европу высмеяли после заявления Путина",
@@ -156,27 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/26/putin-poruchil-razrabotat-kontseptsiyu-razvitiya-massovogo-sporta/",
    "category": "Спорт",
    "date": "2026-12-26T10:32:06+00:00"
-  },
-  {
-   "id": "putin-poruchil-rassmotret-zayavku-rossii-na-chempionaty-po-plavaniyu",
-   "title": "Путин поручил рассмотреть заявку России на чемпионаты по плаванию",
-   "link": "https://lenta.ru/news/2026/12/26/putin-poruchil-rassmotret-zayavku-rossii-na-chempionaty-po-plavaniyu/",
-   "category": "Спорт",
-   "date": "2026-12-26T10:31:16+00:00"
-  },
-  {
-   "id": "parma-obygrala-mba-v-chempionate-edinoy-ligi-vtb",
-   "title": "«Парма» обыграла МБА в чемпионате Единой лиги ВТБ",
-   "link": "https://lenta.ru/news/2026/12/26/parma-obygrala-mba-v-chempionate-edinoy-ligi-vtb/",
-   "category": "Спорт",
-   "date": "2026-12-26T10:29:13+00:00"
-  },
-  {
-   "id": "dyukov-dopustil-otmenu-otstraneniya-sbornoy-rossii-fifa",
-   "title": "Дюков допустил отмену отстранения сборной России ФИФА",
-   "link": "https://lenta.ru/news/2026/12/26/dyukov-dopustil-otmenu-otstraneniya-sbornoy-rossii-fifa/",
-   "category": "Спорт",
-   "date": "2026-12-26T10:27:45+00:00"
   }
  ]
 }
