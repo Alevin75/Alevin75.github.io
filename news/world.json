@@ -1,8 +1,106 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-27T14:20:51.082119+00:00",
+ "updated": "2026-12-27T19:29:56.336809+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "dvukratnyy-olimpiyskiy-chempion-iz-yaponii-na-russkom-yazyke-vyskazalsya-o-smerti-tarasovoy",
+   "title": "Двукратный олимпийский чемпион из Японии на русском языке высказался о смерти Тарасовой",
+   "link": "https://lenta.ru/news/2026/12/27/dvukratnyy-olimpiyskiy-chempion-iz-yaponii-na-russkom-yazyke-vyskazalsya-o-smerti-tarasovoy/",
+   "category": "Спорт",
+   "date": "2026-12-27T19:27:13+00:00"
+  },
+  {
+   "id": "yagudin-cherez-slezy-obratilsya-k-tatyane-tarasovoy",
+   "title": "Ягудин через слезы обратился к Татьяне Тарасовой",
+   "link": "https://lenta.ru/news/2026/12/27/yagudin-cherez-slezy-obratilsya-k-tatyane-tarasovoy/",
+   "category": "Спорт",
+   "date": "2026-12-27T18:45:00+00:00"
+  },
+  {
+   "id": "vrach-nevrolog-rasskazala-o-posledstviyah-raboty-v-mnogozadachnom-rezhime",
+   "title": "Врач-невролог рассказала о последствиях работы в многозадачном режиме",
+   "link": "https://lenta.ru/news/2026/12/27/vrach-nevrolog-rasskazala-o-posledstviyah-raboty-v-mnogozadachnom-rezhime/",
+   "category": "Забота о себе",
+   "date": "2026-12-27T18:35:33+00:00"
+  },
+  {
+   "id": "navka-otreagirovala-na-smert-tarasovoy",
+   "title": "Навка отреагировала на смерть Тарасовой",
+   "link": "https://lenta.ru/news/2026/12/27/navka-otreagirovala-na-smert-tarasovoy/",
+   "category": "Спорт",
+   "date": "2026-12-27T18:12:47+00:00"
+  },
+  {
+   "id": "gustoy-tuman-paralizoval-aviasoobschenie-v-moskve",
+   "title": "Густой туман парализовал авиасообщение в Москве",
+   "link": "https://lenta.ru/news/2026/12/27/gustoy-tuman-paralizoval-aviasoobschenie-v-moskve/",
+   "category": "Путешествия",
+   "date": "2026-12-27T17:51:00+00:00"
+  },
+  {
+   "id": "rasstrel",
+   "title": "В Кремле оценили мем о расстреле россиян",
+   "link": "https://lenta.ru/news/2026/12/27/rasstrel/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-27T17:03:09+00:00"
+  },
+  {
+   "id": "dzyudoist-s-bratom-spasli-lyzhnikov-iz-pod-laviny-vo-frantsii",
+   "title": "Дзюдоист с братом спасли лыжников из-под лавины во Франции",
+   "link": "https://lenta.ru/news/2026/12/27/dzyudoist-s-bratom-spasli-lyzhnikov-iz-pod-laviny-vo-frantsii/",
+   "category": "Спорт",
+   "date": "2026-12-27T16:56:32+00:00"
+  },
+  {
+   "id": "eks-uchastnika-olimpiady-2008-zaderzhali-po-delu-o-narkotorgovle",
+   "title": "Экс-участника Олимпиады-2008 задержали по делу о наркоторговле",
+   "link": "https://lenta.ru/news/2026/12/27/eks-uchastnika-olimpiady-2008-zaderzhali-po-delu-o-narkotorgovle/",
+   "category": "Спорт",
+   "date": "2026-12-27T16:55:15+00:00"
+  },
+  {
+   "id": "napadayuschiy-sibiri-poluchil-travmu-do-kontsa-sezona",
+   "title": "Нападающий «Сибири» получил травму до конца сезона",
+   "link": "https://lenta.ru/news/2026/12/27/napadayuschiy-sibiri-poluchil-travmu-do-kontsa-sezona/",
+   "category": "Спорт",
+   "date": "2026-12-27T16:54:32+00:00"
+  },
+  {
+   "id": "putin-prokommentiroval-smert-tarasovoy",
+   "title": "Путин выразил соболезнования родным Тарасовой",
+   "link": "https://lenta.ru/news/2026/12/27/putin-prokommentiroval-smert-tarasovoy/",
+   "category": "Спорт",
+   "date": "2026-12-27T16:45:00+00:00"
+  },
+  {
+   "id": "rodnina-vyskazalas-o-smerti-tarasovoy",
+   "title": "Роднина высказалась о смерти Тарасовой",
+   "link": "https://lenta.ru/news/2026/12/27/rodnina-vyskazalas-o-smerti-tarasovoy/",
+   "category": "Спорт",
+   "date": "2026-12-27T15:45:04+00:00"
+  },
+  {
+   "id": "safiullin",
+   "title": "Умер актер из сериала «Глухарь»",
+   "link": "https://lenta.ru/news/2026/12/27/safiullin/",
+   "category": "Культура",
+   "date": "2026-12-27T14:57:00+00:00"
+  },
+  {
+   "id": "advokatov-durova-atakovali-hakery",
+   "title": "Адвокатов Дурова атаковали хакеры",
+   "link": "https://lenta.ru/news/2026/12/27/advokatov-durova-atakovali-hakery/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-27T14:56:22+00:00"
+  },
+  {
+   "id": "mezhdunarodnyy-soyuz-konkobezhtsev-otreagiroval-na-smert-tarasovoy",
+   "title": "Международный союз конькобежцев отреагировал на смерть Тарасовой",
+   "link": "https://lenta.ru/news/2026/12/27/mezhdunarodnyy-soyuz-konkobezhtsev-otreagiroval-na-smert-tarasovoy/",
+   "category": "Спорт",
+   "date": "2026-12-27T14:49:57+00:00"
+  },
   {
    "id": "postekoglu-ob-yasnil-prichinu-zameny-ronaldu-v-finale",
    "title": "Постекоглу объяснил причину замены Роналду в финале",
@@ -79,104 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/27/kihira-vpervye-vyigrala-chempionat-yaponii-v-tantsah-na-ldu/",
    "category": "Спорт",
    "date": "2026-12-27T14:09:54+00:00"
-  },
-  {
-   "id": "florida-razgromila-tampu-v-samom-grubom-matche-sezona",
-   "title": "«Флорида» разгромила «Тампу» в самом грубом матче сезона",
-   "link": "https://lenta.ru/news/2026/12/27/florida-razgromila-tampu-v-samom-grubom-matche-sezona/",
-   "category": "Спорт",
-   "date": "2026-12-27T14:09:15+00:00"
-  },
-  {
-   "id": "tarasovu-pohoronyat-na-vagankovskom-kladbische",
-   "title": "Тарасову похоронят на Ваганьковском кладбище",
-   "link": "https://lenta.ru/news/2026/12/27/tarasovu-pohoronyat-na-vagankovskom-kladbische/",
-   "category": "Спорт",
-   "date": "2026-12-27T14:05:24+00:00"
-  },
-  {
-   "id": "nazvano-vremya-ozhidaniya-na-rossiysko-polskoy-granitse",
-   "title": "Польша усилила досмотры на границе с Россией",
-   "link": "https://lenta.ru/news/2026/12/27/nazvano-vremya-ozhidaniya-na-rossiysko-polskoy-granitse/",
-   "category": "Путешествия",
-   "date": "2026-12-27T13:25:00+00:00"
-  },
-  {
-   "id": "long-tatyana-tarasova",
-   "title": "Умерла тренер Татьяна Тарасова, воспитавшая множество фигуристов-чемпионов. Ее обожали миллионы россиян",
-   "link": "https://lenta.ru/news/2026/12/27/long-tatyana-tarasova/",
-   "category": "Спорт",
-   "date": "2026-12-27T13:08:00+00:00"
-  },
-  {
-   "id": "osnova",
-   "title": "Тутта Ларсен высказалась об уехавших из России артистах",
-   "link": "https://lenta.ru/news/2026/12/27/osnova/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-27T13:00:00+00:00"
-  },
-  {
-   "id": "nazvana-prichina-smerti-tatyany-tarasovoy",
-   "title": "Названа причина смерти Татьяны Тарасовой",
-   "link": "https://lenta.ru/news/2026/12/27/nazvana-prichina-smerti-tatyany-tarasovoy/",
-   "category": "Спорт",
-   "date": "2026-12-27T12:44:44+00:00"
-  },
-  {
-   "id": "olimpiyskaya-chempionka-otreagirovala-na-smert-tarasovoy",
-   "title": "Олимпийская чемпионка отреагировала на смерть Тарасовой",
-   "link": "https://lenta.ru/news/2026/12/27/olimpiyskaya-chempionka-otreagirovala-na-smert-tarasovoy/",
-   "category": "Спорт",
-   "date": "2026-12-27T12:29:00+00:00"
-  },
-  {
-   "id": "rossiyan-poprosili-ne-prevraschat-zastolie-v-ispytanie-na-vynoslivost",
-   "title": "Россиян попросили не превращать застолье в испытание на выносливость",
-   "link": "https://lenta.ru/news/2026/12/27/rossiyan-poprosili-ne-prevraschat-zastolie-v-ispytanie-na-vynoslivost/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-27T12:17:00+00:00"
-  },
-  {
-   "id": "umerla-tatyana-tarasova",
-   "title": "Умерла Татьяна Тарасова",
-   "link": "https://lenta.ru/news/2026/12/27/umerla-tatyana-tarasova/",
-   "category": "Спорт",
-   "date": "2026-12-27T12:00:00+00:00"
-  },
-  {
-   "id": "stali-izvestny-podrobnosti-o-sostoyanii-solista-nepary",
-   "title": "Стали известны подробности о состоянии солиста «Непары»",
-   "link": "https://lenta.ru/news/2026/12/27/stali-izvestny-podrobnosti-o-sostoyanii-solista-nepary/",
-   "category": "Культура",
-   "date": "2026-12-27T11:59:01+00:00"
-  },
-  {
-   "id": "blogeru-prigrozili-sudom-v-saudovskoy-aravii-posle-zhaloby-na-mestnuyu-kliniku",
-   "title": "Блогеру из России пригрозили судом в Саудовской Аравии после жалобы на местную клинику",
-   "link": "https://lenta.ru/news/2026/12/27/blogeru-prigrozili-sudom-v-saudovskoy-aravii-posle-zhaloby-na-mestnuyu-kliniku/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-27T11:43:00+00:00"
-  },
-  {
-   "id": "minkult-prokommentiroval-tsenzuru-v-kino",
-   "title": "Минкульт прокомментировал цензуру в кино",
-   "link": "https://lenta.ru/news/2026/12/27/minkult-prokommentiroval-tsenzuru-v-kino/",
-   "category": "Культура",
-   "date": "2026-12-27T10:48:49+00:00"
-  },
-  {
-   "id": "razrabotchik-gosrasstrela-otvetil-mizulinoy",
-   "title": "Разработчик «Госрасстрела» ответил Мизулиной",
-   "link": "https://lenta.ru/news/2026/12/27/razrabotchik-gosrasstrela-otvetil-mizulinoy/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-27T10:48:00+00:00"
-  },
-  {
-   "id": "bruklin-obygral-nyu-orlean-v-regulyarnom-chempionate-nba",
-   "title": "«Бруклин» обыграл «Нью-Орлеан» в регулярном чемпионате НБА",
-   "link": "https://lenta.ru/news/2026/12/27/bruklin-obygral-nyu-orlean-v-regulyarnom-chempionate-nba/",
-   "category": "Спорт",
-   "date": "2026-12-27T10:38:00+00:00"
   }
  ]
 }
