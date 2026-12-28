@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Booking — ALMA-TAU</title>
+<meta name="description" content="">
+<link rel="icon" href="../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="page-booking">
+<div class="demobar"><b>Demo sample</b> · made as an example website · not the official ALMA-TAU website</div>
+<header class="head" id="head">
+  <div class="container">
+    <a class="logo" href="index.html" aria-label="ALMA-TAU"><img src="../assets/img/brand/logo-white.png" alt="ALMA-TAU Mountain Resort"></a>
+    <nav class="nav" aria-label="Menu"><a href="index.html" class="">Home</a><a href="rooms.html" class="">Rooms</a><a href="booking.html" class="is-active">Booking</a><a href="leisure.html" class="">Leisure</a><a href="events.html" class="">Events</a><a href="contacts.html" class="">Contacts</a></nav>
+    <div class="head-act">
+      <div class="lang" aria-label="Language"><a href="../booking.html" class="" hreflang="ru">RU</a><span>/</span><a href="booking.html" class="is-on" hreflang="en">EN</a></div>
+      <a class="head-tel" href="tel:+77252610081">8 /7252/ 61 00 81</a>
+      <a class="btn btn-gold btn-sm" href="booking.html">Book a room</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mnav" id="mnav">
+  <a class="mn-link" href="index.html">Home</a><a class="mn-link" href="rooms.html">Rooms</a><a class="mn-link" href="booking.html">Booking</a><a class="mn-link" href="leisure.html">Leisure</a><a class="mn-link" href="events.html">Events</a><a class="mn-link" href="contacts.html">Contacts</a>
+  <div class="mn-side">
+    <a href="tel:+77252610081">8 /7252/ 61 00 81</a>
+    <a href="mailto:almatau.kazakhstan@gmail.com">almatau.kazakhstan@gmail.com</a>
+    <div class="mn-lang"><a href="../booking.html">Русский</a><a href="booking.html">English</a></div>
+  </div>
+</div>
+<main>
+<section class="section pt-head" style="background:var(--paper)">
+  <div class="container">
+    <div style="max-width:48em;margin-bottom:32px">
+      <div class="kicker">Booking</div>
+      <h1 class="display" style="font-size:clamp(32px,4.2vw,54px)">Booking</h1>
+      <p class="lead" style="margin-top:16px">Pick your dates and a room type — the price is calculated from the resort rate list: Mon-Thu / Fri-Sun.</p>
+    </div>
+    <div class="bk">
+      <div class="bk-main">
+        <div class="step" id="step1">
+          <div class="step-h"><div class="step-n">1</div><h3>Dates and guests</h3></div>
+          <div class="fields">
+            <div class="field"><label for="bIn">Check-in</label><input type="date" id="bIn"></div>
+            <div class="field"><label for="bOut">Check-out</label><input type="date" id="bOut"></div>
+            <div class="field"><label for="bGuests">Guests</label><select id="bGuests"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option></select></div>
+          </div>
+          <p class="note" id="datesNote"></p>
+        </div>
+        <div class="step" id="step2">
+          <div class="step-h"><div class="step-n">2</div><h3>Room type and price</h3></div>
+          <div class="calc-list" id="calcList"></div>
+          <p class="note">A night from Friday to Sunday is charged at the Fri-Sun rate; nights from Monday to Thursday — at the Mon-Thu rate.</p>
+        </div>
+        <div class="step" id="step3">
+          <div class="step-h"><div class="step-n">3</div><h3>Extra services</h3></div>
+          <div class="svc" id="svcList"></div>
+          <p class="note">Prices and conditions are from the resort price list.</p>
+        </div>
+        <div class="step" id="step4">
+          <div class="step-h"><div class="step-n">4</div><h3>Guest details</h3></div>
+          <div class="fields">
+            <div class="field" id="fld-name"><label for="fName">Name</label><input id="fName" autocomplete="name"><div class="msg">Required field</div></div>
+            <div class="field" id="fld-phone"><label for="fPhone">Phone</label><input id="fPhone" type="tel" autocomplete="tel"><div class="msg">Required field</div></div>
+            <div class="field" id="fld-email"><label for="fEmail">E-mail</label><input id="fEmail" type="email" autocomplete="email"><div class="msg">Required field</div></div>
+          </div>
+          <div class="field" style="margin-top:16px"><label for="fNote">Notes</label><textarea id="fNote"></textarea></div>
+        </div>
+        <div class="done" id="done">
+          <div class="ok"><i>✓</i><h3>Request received</h3></div>
+          <div class="num" id="doneNum"></div>
+          <dl id="doneList"></dl>
+          <p class="note">Demo mode: the request is stored in this browser and shown in the demo “Reception” panel. In the live version it goes straight to the front desk in Ostrov Control.</p>
+          <div class="done-act" style="margin-top:20px">
+            <a class="btn btn-dark" href="../admin.html">Open demo “Reception” panel</a>
+            <button class="btn btn-outline" type="button" id="btnNew">New request</button>
+          </div>
+        </div>
+      </div>
+      <aside class="sum" id="sum">
+        <h3>Your request</h3>
+        <p class="sm" id="sumDates">Choose dates and a room type</p>
+        <ul class="sum-lines" id="sumLines"></ul>
+        <div class="sum-total"><span>Total</span><b id="sumTotal">0 KZT</b></div>
+        <button class="btn btn-gold" id="btnSubmit" type="button">Send request</button>
+        <p class="sum-note">Demo sample: the request is not sent to a server and is stored in this browser only.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot" id="contacts">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><img src="../assets/img/brand/logo-white.png" alt="ALMA-TAU Mountain Resort"></div>
+        <p class="foot-note">Demo sample of the ALMA-TAU website (not a turnkey project). Texts, photos, rates and contacts are taken from alma-tau-yg.kz as of 28.12.2026.</p>
+      </div>
+      <div>
+        <h4>Sections</h4>
+        <a class="fl" href="index.html">Home</a><a class="fl" href="rooms.html">Rooms</a><a class="fl" href="booking.html">Booking</a><a class="fl" href="leisure.html">Leisure</a><a class="fl" href="events.html">Events</a><a class="fl" href="contacts.html">Contacts</a>
+        <a class="fl" href="../admin.html">Demo “Reception” panel</a>
+      </div>
+      <div>
+        <h4>Contacts</h4>
+        <div class="fl" style="color:#d8d3c4">Republic of Kazakhstan, TO,Tolebiysky district, Akbastau village</div>
+        <a class="fl" href="tel:+77252610081">8 /7252/ 61 00 81</a><a class="fl" href="tel:+77252610082">8 /7252/ 61 00 82</a><a class="fl" href="tel:+77020610081">8 702 061 00 81</a><a class="fl" href="tel:+77019610082">8 701 961 00 82</a><a class="fl" href="tel:+77780610080">8 778 061 00 80</a><a class="fl" href="tel:+77780610088">8 778 061 00 88</a>
+        <a class="fl" href="mailto:almatau.kazakhstan@gmail.com">almatau.kazakhstan@gmail.com</a>
+      </div>
+      <div>
+        <h4>Follow us</h4>
+        <div class="soc">
+      <a href="https://www.instagram.com/almatau_shymkent/" target="_blank" rel="noopener">IG</a>
+      <a href="https://www.facebook.com/almatauyg" target="_blank" rel="noopener">FB</a>
+      <a href="https://vk.com/almatauyg" target="_blank" rel="noopener">VK</a>
+    </div>
+        <a class="fl" href="https://www.alma-tau-yg.kz/docs/dogovor-offer.pdf" target="_blank" rel="noopener" style="margin-top:14px">Public offer (PDF)</a>
+        <a class="fl" href="https://yandex.kz/maps/-/CCUKEBan~B" target="_blank" rel="noopener">Open Yandex map with the route</a>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>Demo sample of the ALMA-TAU website (not a turnkey project).</span>
+      <span>ALMA-TAU · demo build 28.12.2026</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
