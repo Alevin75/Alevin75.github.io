@@ -157,6 +157,123 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
  .hdr{height:66px}
  .brand{font-size:19px}
 }
+
+/* ---------- motion & depth ---------- */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.04;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+#stay{background:radial-gradient(900px 520px at 82% 0%,rgba(169,129,75,.09),transparent 62%)}
+#gallery{background:radial-gradient(760px 480px at 8% 30%,rgba(62,74,53,.07),transparent 65%)}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.rv.in{opacity:1;transform:none}
+.sec-h h2::after{content:"";display:block;width:56px;height:1px;margin-top:18px;background:var(--bronze);transform:scaleX(0);transform-origin:left center;transition:transform 1.1s .2s cubic-bezier(.2,.7,.2,1)}
+.sec-h.in h2::after{transform:scaleX(1)}
+
+/* scroll progress */
+.prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--bronze),#e0bf8b);z-index:60;transition:width .08s linear}
+
+/* hero slides */
+.hero-bg{position:absolute;inset:0;will-change:transform}
+.hero-bg .slide{position:absolute;inset:0;background-position:center 45%;background-size:cover;background-repeat:no-repeat;opacity:0;transition:opacity 2.2s ease;animation:kb 26s ease-in-out infinite alternate}
+.hero-bg .slide.on{opacity:1}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.13)}}
+.hero h1,.hero .lead{text-shadow:0 2px 26px rgba(10,14,9,.35)}
+
+/* hero entrance */
+.ha{opacity:0;animation:up 1.05s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.a1{animation-delay:.15s}.a2{animation-delay:.28s}.a3{animation-delay:.42s}.a4{animation-delay:.55s}.a5{animation-delay:.68s}
+
+/* header */
+.hdr{transition:height .3s}
+header.solid .hdr{height:64px}
+.brand svg{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+header.solid .brand svg{transform:rotate(-8deg)}
+.nav a{position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left center;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.nav a:hover::after{transform:scaleX(1)}
+
+/* buttons */
+.btn{position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,background .25s,border-color .25s,color .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(25,30,20,.18)}
+.btn:active{transform:translateY(0) scale(.985)}
+.btn-bronze:hover{background:#b98f57}
+.btn-light:hover{background:#fff}
+.btn-wa:hover{background:#2bd16a}
+.btn-out:hover{background:var(--paper)}
+
+/* booking */
+.bk{transition:box-shadow .4s}
+.bk-sum{animation:sumIn .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes sumIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+.bk input,.bk select{transition:border-color .25s,background .25s,box-shadow .25s}
+.bk input:focus,.bk select:focus{box-shadow:0 0 0 4px rgba(169,129,75,.14)}
+
+/* cards */
+.card{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s,border-color .5s}
+.card:hover{transform:translateY(-8px);box-shadow:0 26px 52px rgba(25,30,20,.14);border-color:rgba(29,34,25,.07)}
+.card .ph{overflow:hidden}
+.card .ph img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.08)}
+.card .price{transition:transform .5s,background .5s}
+.card:hover .price{transform:translateY(-2px);background:#fff}
+.card .pick{position:relative;align-self:flex-start;position:relative}
+.card .pick::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:var(--bronze);transform:scaleX(0);transform-origin:left center;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.card:hover .pick::after{transform:scaleX(1)}
+
+/* parallax boxes */
+.plxbox{overflow:hidden;border-radius:16px}
+.plxbox img{border-radius:0;transform:scale(1.14);will-change:transform}
+
+/* chips, distances */
+.chip{transition:background .3s,color .3s,border-color .3s,transform .3s}
+.chip:hover{background:var(--olive);border-color:var(--olive);color:#fff;transform:translateY(-2px)}
+.dist li{transition:padding-left .35s,color .35s}
+.dist li:hover{padding-left:8px;color:var(--ink)}
+
+/* gallery */
+.gal img{position:relative;transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s}
+.gal img:hover{transform:scale(1.035);filter:saturate(1.1) contrast(1.04);z-index:2}
+.gal img.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;height:100%}
+@media(max-width:1000px){.gal img.big{grid-column:span 2;grid-row:span 2}}
+
+/* lightbox */
+.lb{display:flex;opacity:0;pointer-events:none;transition:opacity .32s}
+.lb.open{opacity:1;pointer-events:auto}
+.lb img{transform:scale(.96);transition:transform .38s cubic-bezier(.2,.7,.2,1)}
+.lb.open img{transform:scale(1)}
+.lb-btn{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;border:0;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:28px;line-height:1;cursor:pointer;transition:background .25s;backdrop-filter:blur(6px)}
+.lb-btn:hover{background:rgba(255,255,255,.24)}
+.lb-prev{left:20px}.lb-next{right:20px}
+
+/* back to top */
+.totop{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border:0;border-radius:50%;background:var(--olive);color:#fff;font-size:19px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .3s,transform .3s,background .3s;z-index:55;box-shadow:0 12px 26px rgba(25,30,20,.28)}
+.totop.show{opacity:1;pointer-events:auto;transform:none}
+.totop:hover{background:var(--bronze)}
+
+/* marquee ticker */
+.mq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;padding:13px 0}
+.mq-track{display:flex;align-items:center;gap:26px;width:max-content;white-space:nowrap;font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;color:rgba(29,34,25,.78);animation:mq 40s linear infinite}
+.mq-track .dot{color:var(--bronze);font-size:13px;opacity:.8}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* headline words */
+h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.1em;margin-bottom:-.1em}
+h1 .w>i{display:inline-block;font-style:normal;transform:translateY(115%);animation:wordUp 1s cubic-bezier(.25,.8,.25,1) forwards;animation-delay:calc(var(--i) * 90ms + 200ms)}
+@keyframes wordUp{to{transform:translateY(0)}}
+
+/* card tilt */
+.card{transform-style:preserve-3d;will-change:transform}
+
+@media (prefers-reduced-motion: reduce){
+ .rv{opacity:1;transform:none;transition:none}
+ .ha{opacity:1;animation:none}
+ .hero-bg .slide{animation:none}
+ .sec-h h2::after{transform:scaleX(1);transition:none}
+ .bk-sum{animation:none}
+ .mq-track{animation:none}
+ h1 .w>i{transform:none;animation:none}
+}
 </style>
 </head>
 <body>
@@ -199,16 +316,20 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
 <main id="top">
 
 <section class="hero">
-  <div class="hero-bg"></div>
+  <div class="hero-bg" id="heroBg">
+    <div class="slide on" style="background-image:url(img/hero.jpg)"></div>
+    <div class="slide" style="background-image:url(img/around.jpg)"></div>
+    <div class="slide" style="background-image:url(img/g-view.jpg)"></div>
+  </div>
   <div class="wrap">
-    <p class="eyebrow" data-i18n="hero.eb">Lješevići · Boka Bay · Montenegro</p>
-    <h1 data-i18n="hero.h1">Glamping Montenegro</h1>
-    <p class="lead" data-i18n="hero.lead">Hidden above Boka Bay — four thousand square metres of hillside, stone cottages, a canvas tent, and the whole bay in front of you. Ten minutes from Kotor.</p>
-    <div class="hero-cta">
+    <p class="eyebrow ha a1" data-i18n="hero.eb">Lješevići · Boka Bay · Montenegro</p>
+    <h1 class="ha a2" data-i18n="hero.h1">Glamping Montenegro</h1>
+    <p class="lead ha a3" data-i18n="hero.lead">Hidden above Boka Bay — four thousand square metres of hillside, stone cottages, a canvas tent, and the whole bay in front of you. Ten minutes from Kotor.</p>
+    <div class="hero-cta ha a4">
       <a class="btn btn-light" href="#booking" data-i18n="hero.cta1">Check availability</a>
       <a class="btn btn-ghost" href="https://wa.me/38269239025?text=Hello%21%20I%20am%20interested%20in%20Glamping%20Montenegro" target="_blank" rel="noopener" data-i18n="hero.cta2">WhatsApp the hosts</a>
     </div>
-    <div class="facts">
+    <div class="facts ha a5">
       <span data-i18n="hero.f1">4,000 m² private hillside</span>
       <span data-i18n="hero.f2">Sea and mountain views</span>
       <span data-i18n="hero.f3">9 km to Tivat airport</span>
@@ -254,6 +375,16 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
   </div>
 </section>
 
+<div class="mq" aria-hidden="true">
+  <div class="mq-track" id="mqTrack">
+    <span data-i18n="mq1">Stone cottages</span><span class="dot">✦</span>
+    <span data-i18n="mq2">Canvas tent</span><span class="dot">✦</span>
+    <span data-i18n="mq3">Solar power &amp; rainwater</span><span class="dot">✦</span>
+    <span data-i18n="mq4">Sea and mountain views</span><span class="dot">✦</span>
+    <span data-i18n="mq5">Ten minutes from Kotor</span><span class="dot">✦</span>
+  </div>
+</div>
+
 <section class="blk" id="stay">
   <div class="wrap">
     <div class="sec-h">
@@ -295,7 +426,7 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
 
 <section class="blk" id="property" style="padding-top:0">
   <div class="wrap split">
-    <img src="img/aerial.jpg" alt="The property from above">
+    <div class="plxbox" data-plx="26"><img src="img/aerial.jpg" alt="The property from above"></div>
     <div>
       <div class="sec-h" style="margin-bottom:0">
         <p class="eyebrow" data-i18n="prop.eb">The property</p>
@@ -336,7 +467,7 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
       </ul>
       <p class="ar-note" data-i18n="ar.note">The hosts rent out a 4×4, ATVs, kayaks and bicycles, and can point you to private camping spots around the area.</p>
     </div>
-    <img src="img/around.jpg" alt="View over Boka Bay">
+    <div class="plxbox" data-plx="26"><img src="img/around.jpg" alt="View over Boka Bay"></div>
   </div>
 </section>
 
@@ -347,14 +478,15 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
       <h2 data-i18n="gal.h">How it looks</h2>
     </div>
     <div class="gal">
+      <img class="big" src="img/g-view.jpg" alt="">
       <img src="img/g-hammock.jpg" alt="">
-      <img src="img/g-view.jpg" alt="">
       <img src="img/night-cottage.jpg" alt="">
       <img src="img/g-fire.jpg" alt="">
-      <img src="img/int-bed.jpg" alt="">
-      <img src="img/int-dining.jpg" alt="">
       <img src="img/stay-tent-2.jpg" alt="">
       <img src="img/g-terrace.jpg" alt="">
+      <img src="img/int-bed.jpg" alt="">
+      <img src="img/int-dining.jpg" alt="">
+      <img src="img/stay-cottage-2.jpg" alt="">
       <img src="img/g-cove.jpg" alt="">
       <img src="img/g-sunset.jpg" alt="">
       <img src="img/stay-mobile-2.jpg" alt="">
@@ -406,7 +538,14 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
   </div>
 </footer>
 
-<div class="lb" id="lb"><img src="" alt=""></div>
+<div class="lb" id="lb">
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous">‹</button>
+  <img src="" alt="">
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next">›</button>
+</div>
+
+<div class="prog" id="prog"></div>
+<button class="totop" id="totop" type="button" aria-label="Back to top">↑</button>
 
 <script>
 (function(){
@@ -440,6 +579,7 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
     'ar.note':'Хозяева сдают 4×4, квадроциклы, каяки и велосипеды и подскажут приватные стоянки для кемпинга в округе.',
     'gal.eb':'Галерея','gal.h':'Как это выглядит',
     'ct.eb':'Контакты','ct.h':'Напишите хозяевам','ct.p':'Марийана и Иван отвечают сами — по телефону, в WhatsApp или на почту.','ct.mail':'Почта','ct.wa':'WhatsApp','ct.map':'Открыть в Google Maps ↗','ct.eb2':'Где это','ct.addr':'Лешевичи, община Котор, Черногория','ct.addr2':'Склон над бухтой, между Котором и Тиватом; последний километр — узкая местная дорога, и точную метку хозяева пришлют после брони.',
+    'mq1':'Каменные домики','mq2':'Брезентовый шатёр','mq3':'Солнце и дождевая вода','mq4':'Вид на море и горы','mq5':'Десять минут до Котора',
     'ft.disc':'Это демонстрационный макет возможного нового сайта Glamping Montenegro — не официальный сайт. Фотографии, тексты и цены принадлежат Glamping Montenegro и взяты с сайта glampingmontenegro.com. Форма брони ничего не сохраняет: она только открывает WhatsApp или готовое письмо.'
   };
 
@@ -470,6 +610,7 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
     'ar.note':'Domaćini iznajmljuju 4×4, quadove, kajake i bicikle i pokazat će vam privatna mjesta za kampovanje u okolini.',
     'gal.eb':'Galerija','gal.h':'Kako to izgleda',
     'ct.eb':'Kontakt','ct.h':'Pišite domaćinima','ct.p':'Marijana i Ivan odgovaraju lično — telefonom, na WhatsApp ili na e-mail.','ct.mail':'E-mail','ct.wa':'WhatsApp','ct.map':'Otvori u Google Maps ↗','ct.eb2':'Gdje je','ct.addr':'Lješevići, opština Kotor, Crna Gora','ct.addr2':'Brdo iznad boke, između Kotora i Tivta; zadnji kilometar je uska lokalna cesta, a tačnu lokaciju poslat će vam domaćini kad rezervišete.',
+    'mq1':'Kamene kuće','mq2':'Šator','mq3':'Solarna energija i kišnica','mq4':'Pogled na more i planine','mq5':'Deset minuta od Kotora',
     'ft.disc':'Ovo je demonstracioni maket mogućeg novog sajta Glamping Montenegro — nije zvanični sajt. Fotografije, tekstovi i cijene pripadaju Glamping Montenegro i preuzeti su sa sajta glampingmontenegro.com. Forma za rezervaciju ništa ne čuva: samo otvara WhatsApp ili gotov e-mail.'
   };
 
@@ -484,10 +625,20 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
 
   function t(k){ var d = DIC[lang] || EN; return (k in d && d[k]) ? d[k] : (EN[k] || ''); }
 
+  var h1El = document.querySelector('.hero h1');
+  function splitTitle(){
+    if(!h1El) return;
+    var words = h1El.textContent.trim().split(/\s+/);
+    h1El.innerHTML = words.map(function(w, i){
+      return '<span class="w" style="--i:' + i + '"><i>' + w.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</i></span>';
+    }).join(' ');
+  }
+
   function applyLang(l){
     lang = l;
     document.documentElement.lang = (l === 'ru') ? 'ru' : (l === 'sr' ? 'sr-Latn' : 'en');
     document.querySelectorAll('[data-i18n]').forEach(function(e){ var v = t(e.dataset.i18n); if(v) e.textContent = v; });
+    splitTitle();
     document.querySelector('meta[name=description]').setAttribute('content', DESC[l] || DESC.en);
     document.querySelectorAll('.lang button').forEach(function(b){ b.classList.toggle('on', b.dataset.lang === l); });
     try{ localStorage.setItem('gm_lang', l); }catch(e){}
@@ -509,12 +660,21 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
   mnav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mnav.classList.remove('open'); }); });
 
   // lightbox
-  var lb = document.getElementById('lb');
-  document.querySelectorAll('.gal img').forEach(function(im){
-    im.addEventListener('click', function(){ lb.querySelector('img').src = im.src; lb.classList.add('open'); });
-  });
+  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+  var galImgs = [].slice.call(document.querySelectorAll('.gal img'));
+  var lbIx = 0;
+  function showLb(i){ lbIx = (i + galImgs.length) % galImgs.length; lbImg.src = galImgs[lbIx].src; }
+  galImgs.forEach(function(im, i){ im.addEventListener('click', function(){ showLb(i); lb.classList.add('open'); }); });
+  document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); showLb(lbIx - 1); });
+  document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); showLb(lbIx + 1); });
   lb.addEventListener('click', function(){ lb.classList.remove('open'); });
-  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ lb.classList.remove('open'); mnav.classList.remove('open'); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ lb.classList.remove('open'); mnav.classList.remove('open'); }
+    if(lb.classList.contains('open')){
+      if(e.key === 'ArrowLeft') showLb(lbIx - 1);
+      if(e.key === 'ArrowRight') showLb(lbIx + 1);
+    }
+  });
 
   // booking
   var ci = document.getElementById('ci'), co = document.getElementById('co'),
@@ -568,10 +728,13 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
     if(n < 2){ sumText.textContent = T.minNights; sum.querySelector('.acts').style.display = 'none'; return; }
     var total = RATE[kind] * n * (kind === 'tent' ? g : 1);
     var name = (NAMES[lang] || NAMES.en)[kind];
-    var line = name + ' · ' + pluralN(n) + ' · ' + guestWord(g) + ' — ' + T.from + ' <b>' + total + ' €</b>';
+    var line = name + ' · ' + pluralN(n) + ' · ' + guestWord(g) + ' — ' + T.from + ' <b id="totN">' + total + '</b> €';
     var capNote = '';
     if(g > CAP[kind]) capNote = '<br>' + T.cap.replace('{stay}', name).replace('{cap}', CAP[kind]);
     sumText.innerHTML = line + capNote;
+    var tn = document.getElementById('totN');
+    if(tn) animateNum(tn, lastTotal, total);
+    lastTotal = total;
     sum.querySelector('.acts').style.display = '';
     var msg = T.wa.replace('{stay}', name).replace('{ci}', fmt(ci.value)).replace('{co}', fmt(co.value)).replace('{nights}', pluralN(n)).replace('{guests}', guestWord(g)).replace('{total}', String(total));
     wa.href = 'https://wa.me/38269239025?text=' + encodeURIComponent(msg);
@@ -598,6 +761,98 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);fo
       update();
     });
   });
+
+  // ---------- motion & depth ----------
+  var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var lastTotal = 0;
+  function animateNum(el, from, to){
+    if(reduce || from === to || Math.abs(to - from) > 20000){ el.textContent = to; return; }
+    var t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var k = Math.min(1, (ts - t0) / 520);
+      var e = 1 - Math.pow(1 - k, 4);
+      el.textContent = Math.round(from + (to - from) * e);
+      if(k < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  // reveal on scroll
+  var rvSel = '.sec-h, .card, .chip, .plxbox, .dist li, .ar-note, .contact > div, .bk, .gal';
+  var rvs = [].slice.call(document.querySelectorAll(rvSel));
+  rvs.forEach(function(el){ el.classList.add('rv'); });
+  ['.cards', '.chips', '.dist'].forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(g){
+      [].slice.call(g.children).forEach(function(c, i){ c.style.setProperty('--d', (i * 80) + 'ms'); });
+    });
+  });
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold: 0.12, rootMargin: '0px 0px -30px 0px'});
+    rvs.forEach(function(el){ io.observe(el); });
+  } else {
+    rvs.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // hero slideshow
+  var slides = [].slice.call(document.querySelectorAll('.hero-bg .slide'));
+  if(slides.length > 1 && !reduce){
+    var si = 0;
+    setInterval(function(){
+      slides[si].classList.remove('on');
+      si = (si + 1) % slides.length;
+      slides[si].classList.add('on');
+    }, 7000);
+  }
+
+  // parallax, progress bar, back-to-top
+  var heroBg = document.getElementById('heroBg');
+  var plx = [].slice.call(document.querySelectorAll('[data-plx]'));
+  var prog = document.getElementById('prog'), totop = document.getElementById('totop');
+  var ticking = false;
+  function frame(){
+    ticking = false;
+    var y = window.scrollY || window.pageYOffset || 0;
+    if(heroBg && y < window.innerHeight * 1.4){
+      heroBg.style.transform = 'translate3d(0,' + (y * 0.28).toFixed(1) + 'px,0)';
+    }
+    if(!reduce){
+      plx.forEach(function(box){
+        var r = box.getBoundingClientRect();
+        if(r.bottom < -200 || r.top > window.innerHeight + 200) return;
+        var p = (r.top + r.height / 2 - window.innerHeight / 2) / window.innerHeight;
+        var img = box.querySelector('img');
+        if(img) img.style.transform = 'scale(1.14) translate3d(0,' + (-p * (+box.dataset.plx || 0)).toFixed(1) + 'px,0)';
+      });
+    }
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    if(prog) prog.style.width = (max > 0 ? Math.min(100, y / max * 100) : 0) + '%';
+    if(totop) totop.classList.toggle('show', y > 500);
+  }
+  function onScroll2(){ if(!ticking){ ticking = true; requestAnimationFrame(frame); } }
+  window.addEventListener('scroll', onScroll2, {passive:true});
+  window.addEventListener('resize', onScroll2);
+  if(totop) totop.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'}); });
+  frame();
+
+  // marquee: duplicate the row so the loop is seamless
+  var mqTrack = document.getElementById('mqTrack');
+  if(mqTrack) mqTrack.innerHTML += mqTrack.innerHTML;
+
+  // subtle 3D tilt on the stay cards (desktop, pointer devices only)
+  if(!reduce && window.matchMedia('(hover: hover)').matches){
+    document.querySelectorAll('.card').forEach(function(card){
+      card.addEventListener('mousemove', function(e){
+        var r = card.getBoundingClientRect();
+        var px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5;
+        card.style.transform = 'perspective(900px) translateY(-8px) rotateX(' + (-py * 5).toFixed(2) + 'deg) rotateY(' + (px * 5).toFixed(2) + 'deg)';
+      });
+      card.addEventListener('mouseleave', function(){ card.style.transform = ''; });
+    });
+  }
 
   var saved = null;
   try{ saved = localStorage.getItem('gm_lang'); }catch(e){}
