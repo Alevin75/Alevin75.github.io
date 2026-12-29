@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b3f5c">
+<title>Lake Shkodra Resort — mobile version preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0; font-family:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  color:#0e2a38; background:#efe9dc; -webkit-font-smoothing:antialiased}
+.wrap{max-width:960px; margin:0 auto; padding:34px 18px 60px}
+.eyebrow{font-size:12px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#1573a8; margin:0 0 8px}
+h1{font-size:clamp(26px,4.4vw,38px); line-height:1.1; letter-spacing:-.02em; font-weight:800; margin:0 0 12px}
+.sub{margin:0 0 26px; font-size:16px; color:#4c6472; max-width:60ch}
+.cols{display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:start}
+@media (max-width:720px){ .cols{grid-template-columns:1fr} }
+.col-tag{display:inline-flex; align-items:center; gap:8px; font-size:12.5px; font-weight:800; letter-spacing:.06em;
+  text-transform:uppercase; padding:7px 13px; border-radius:999px; margin-bottom:12px}
+.tag-now{background:#fff; color:#8a5a2b; border:1px solid #e4d5bd}
+.tag-new{background:#0b3f5c; color:#fff}
+.phone{border:11px solid #132128; border-radius:36px; overflow:hidden; background:#fff;
+  box-shadow:0 24px 60px rgba(13,42,56,.22)}
+.phone img{width:100%; height:auto; display:block}
+.cap{font-size:13.5px; color:#5c7381; margin:12px 2px 0; line-height:1.45}
+.cta{display:inline-flex; align-items:center; gap:10px; margin-top:30px; background:#0b3f5c; color:#fff;
+  font-weight:800; font-size:16px; padding:16px 24px; border-radius:18px; text-decoration:none;
+  box-shadow:0 12px 26px rgba(11,63,92,.25)}
+.cta svg{width:18px; height:18px}
+.note{margin:34px 0 0; padding-top:16px; border-top:1px solid #dcd2bf; font-size:12.5px; color:#7a8b96; line-height:1.5}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Lake Shkodra Resort · mobile version preview</p>
+  <h1>The home page on a phone: now and with a mobile version</h1>
+  <p class="sub">Both screenshots are the home page opened on the same phone-sized screen (390&nbsp;px wide). The texts, photos, offers and booking are the same — only the layout is different.</p>
+
+  <div class="cols">
+    <div>
+      <span class="col-tag tag-now">Now · lakeshkodraresort.com</span>
+      <div class="phone"><img src="img/cmp-before.jpg" alt="Current home page on a phone screen"></div>
+      <p class="cap">The current site has no mobile version: the page is designed for a wide screen, so on a phone it appears zoomed out. Text is small and has to be zoomed in and scrolled sideways.</p>
+    </div>
+    <div>
+      <span class="col-tag tag-new">With a mobile version</span>
+      <div class="phone"><img src="img/cmp-after.jpg" alt="Mobile version of the home page on a phone screen"></div>
+      <p class="cap">Same content, laid out for a phone: readable text, a menu button, booking dates in one tap, WhatsApp and call buttons always at hand.</p>
+    </div>
+  </div>
+
+  <a class="cta" href="index.html">
+    Open the mobile version
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+
+  <p class="note">This is a preview mock-up prepared as a proposal for Lake Shkodra Resort. All texts, photos and logos belong to Lake Shkodra Resort. This is not the official website.</p>
+</div>
+</body>
+</html>

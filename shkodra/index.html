@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b3f5c">
+<title>Lake Shkodra Resort — mobile demo</title>
+<meta name="description" content="Lake Shkodra Resort: campsite, glamping hotel, beach bar & restaurant on Lake Shkodra, Albania.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{
+  --ink:#0e2a38; --muted:#5c7381; --line:#e2eaee;
+  --deep:#0b3f5c; --blue:#1573a8; --green:#3f9d2e; --green-deep:#2d7a1f;
+  --bg:#f4f7f6; --sand:#efe9dc; --card:#fff;
+  --r:20px; --shadow:0 10px 26px rgba(13,42,56,.10);
+}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  color:var(--ink); background:var(--sand);
+  -webkit-font-smoothing:antialiased; line-height:1.5;
+}
+img{max-width:100%; display:block}
+a{color:inherit; text-decoration:none}
+
+/* --- phone frame (desktop preview) --- */
+.phone{max-width:440px; margin:0 auto; background:var(--bg); min-height:100vh;
+  box-shadow:0 0 0 1px rgba(0,0,0,.05), 0 30px 90px rgba(0,0,0,.16); position:relative; overflow-x:hidden}
+
+/* --- header --- */
+.hdr{position:sticky; top:0; z-index:60; display:flex; align-items:center; justify-content:space-between;
+  gap:12px; padding:10px 16px; background:rgba(255,255,255,.86); backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line)}
+.hdr-logo{height:36px; width:auto}
+.hdr-actions{display:flex; align-items:center; gap:8px}
+.hdr-book{display:none}
+.hdr-book, .btn-top{background:var(--deep); color:#fff; font-weight:700; font-size:13px; padding:10px 14px; border-radius:999px}
+.burger{width:42px; height:42px; border-radius:14px; border:1px solid var(--line); background:#fff;
+  display:grid; place-items:center; cursor:pointer; padding:0}
+.burger span{display:block; width:18px; height:2px; background:var(--ink); border-radius:2px; position:relative}
+.burger span::before,.burger span::after{content:""; position:absolute; left:0; width:18px; height:2px; background:var(--ink); border-radius:2px}
+.burger span::before{top:-6px} .burger span::after{top:6px}
+
+/* --- menu overlay --- */
+.menu{position:fixed; inset:0; z-index:100; background:rgba(11,63,92,.98); color:#fff; display:none;
+  padding:18px 18px 28px; overflow:auto}
+.menu.open{display:block}
+.menu-top{display:flex; justify-content:space-between; align-items:center; margin-bottom:18px}
+.menu-top img{height:34px; filter:brightness(0) invert(1)}
+.menu-close{background:rgba(255,255,255,.12); border:0; color:#fff; font-size:22px; width:42px; height:42px;
+  border-radius:14px; cursor:pointer; line-height:1}
+.menu a{display:block; padding:14px 4px; font-size:18px; font-weight:600; border-bottom:1px solid rgba(255,255,255,.12)}
+.menu a:last-of-type{border-bottom:0}
+.menu-foot{margin-top:22px; display:grid; gap:10px}
+.menu-foot a{background:rgba(255,255,255,.12); border-radius:16px; text-align:center; padding:14px; font-size:15px; border:0}
+
+/* --- hero --- */
+.hero{position:relative; height:min(66vh,560px); min-height:420px; overflow:hidden; background:#0b3f5c}
+.hero .slide{position:absolute; inset:0; background-size:cover; background-position:center; opacity:0;
+  animation:heroFade 24s linear infinite}
+.hero .slide:nth-child(1){animation-delay:0s}
+.hero .slide:nth-child(2){animation-delay:8s}
+.hero .slide:nth-child(3){animation-delay:16s}
+@keyframes heroFade{0%{opacity:0} 3%{opacity:1} 30%{opacity:1} 36%{opacity:0} 100%{opacity:0}}
+.hero::after{content:""; position:absolute; inset:0;
+  background:linear-gradient(180deg, rgba(6,30,44,.35) 0%, rgba(6,30,44,.05) 32%, rgba(6,30,44,.72) 100%)}
+.hero-txt{position:absolute; left:18px; right:18px; bottom:60px; z-index:2; color:#fff}
+.chip{display:inline-flex; align-items:center; gap:7px; background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.34); backdrop-filter:blur(6px); color:#fff;
+  font-size:12.5px; font-weight:700; letter-spacing:.02em; padding:7px 12px; border-radius:999px}
+.chip .dot{width:7px; height:7px; border-radius:50%; background:#7ddc4d; box-shadow:0 0 0 3px rgba(125,220,77,.25)}
+.hero h1{font-size:37px; line-height:1.08; font-weight:800; letter-spacing:-.02em; margin:14px 0 8px}
+.hero p{margin:0; font-size:15px; opacity:.94; max-width:32ch}
+.pool{display:inline-flex; align-items:center; gap:8px; margin-top:14px; background:#fff; color:var(--deep);
+  font-size:13px; font-weight:700; padding:9px 13px; border-radius:999px}
+.pool svg{width:15px;height:15px}
+
+/* --- booking card --- */
+.booking{margin:-42px 14px 0; position:relative; z-index:5; background:#fff; border-radius:22px;
+  box-shadow:var(--shadow); padding:16px 16px 14px}
+.booking h3{margin:0 0 12px; font-size:14px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
+.booking .row{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.field{border:1px solid var(--line); border-radius:14px; padding:9px 12px; background:#fafcfc}
+.field label{display:block; font-size:11.5px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:.05em}
+.field input{border:0; background:transparent; font:inherit; font-size:16px; font-weight:700; color:var(--ink);
+  width:100%; padding:2px 0 0; outline:none; min-height:26px}
+.btn{display:flex; align-items:center; justify-content:center; gap:8px; width:100%; border:0; cursor:pointer;
+  font:inherit; font-weight:800; font-size:16px; border-radius:16px; padding:15px 16px; margin-top:12px;
+  background:var(--deep); color:#fff; box-shadow:0 8px 18px rgba(11,63,92,.25)}
+.booking .note{margin:10px 0 0; font-size:12px; color:var(--muted); text-align:center}
+
+/* --- quick actions --- */
+.quick{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:14px 14px 4px}
+.quick a{background:#fff; border:1px solid var(--line); border-radius:18px; padding:12px 6px; text-align:center;
+  font-size:12.5px; font-weight:700; color:var(--ink); display:grid; gap:7px; justify-items:center}
+.quick svg{width:22px; height:22px; stroke:var(--blue); fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.quick a.wa svg{stroke:#25d366}
+
+/* --- sections --- */
+section{padding:26px 16px 0}
+.eyebrow{font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--blue); margin:0 0 6px}
+h2{font-size:26px; line-height:1.15; letter-spacing:-.02em; font-weight:800; margin:0 0 12px}
+.lead{font-size:15.5px; color:var(--muted); margin:0 0 18px}
+
+.card{background:#fff; border-radius:var(--r); overflow:hidden; box-shadow:0 4px 16px rgba(13,42,56,.07); margin-bottom:16px}
+.card img{width:100%; height:190px; object-fit:cover}
+.card .body{padding:16px 16px 18px}
+.card h3{margin:0 0 8px; font-size:19px; font-weight:800; letter-spacing:-.01em}
+.card p{margin:0; font-size:15px; color:#3c5566}
+.facts{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:16px 0 4px}
+.fact{background:#fff; border-radius:16px; padding:12px 14px; border:1px solid var(--line)}
+.fact b{display:block; font-size:20px; font-weight:800; letter-spacing:-.01em}
+.fact span{font-size:12.5px; color:var(--muted)}
+
+/* --- lists --- */
+.ticklist{display:grid; gap:8px; margin:0 0 4px; padding:0; list-style:none}
+.ticklist li{background:#fff; border:1px solid var(--line); border-radius:14px; padding:12px 14px;
+  font-size:14.5px; font-weight:600; display:flex; gap:10px; align-items:flex-start}
+.ticklist li svg{flex:0 0 18px; width:18px; height:18px; margin-top:1px}
+.tick{fill:none; stroke:var(--green); stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+
+/* --- offers --- */
+.offer{background:#fff; border-radius:var(--r); padding:16px; box-shadow:0 4px 16px rgba(13,42,56,.07); margin-bottom:14px;
+  border-left:5px solid var(--green)}
+.offer h3{margin:0 0 4px; font-size:17px; font-weight:800}
+.offer .big{font-size:15px; font-weight:700; color:var(--green-deep); margin:6px 0 8px}
+.offer p{margin:0; font-size:13.5px; color:var(--muted)}
+.offer .line{display:flex; justify-content:space-between; gap:10px; font-size:13.5px; padding:7px 0; border-top:1px dashed var(--line)}
+.offer .line:first-of-type{border-top:0}
+.offer .line b{color:var(--green-deep); font-weight:800; white-space:nowrap}
+
+/* --- reviews --- */
+.reviews{display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; padding:2px 16px 10px; margin:0 -16px}
+.reviews::-webkit-scrollbar{display:none}
+.review{flex:0 0 78%; scroll-snap-align:start; background:#fff; border-radius:18px; padding:16px;
+  box-shadow:0 4px 16px rgba(13,42,56,.07)}
+.review .stars{color:#f5a623; font-size:14px; letter-spacing:2px}
+.review p{margin:8px 0 10px; font-size:14.5px; color:#2f4858; font-weight:600}
+.review span{font-size:12.5px; color:var(--muted)}
+
+/* --- solar / info strip --- */
+.strip{background:linear-gradient(135deg,#0b3f5c,#1573a8); color:#fff; border-radius:var(--r); padding:18px;
+  display:flex; gap:14px; align-items:center; margin-bottom:16px}
+.strip svg{width:34px; height:34px; flex:0 0 34px; stroke:#ffd86b; fill:none; stroke-width:1.8; stroke-linecap:round}
+.strip p{margin:0; font-size:15px; font-weight:700; line-height:1.35}
+.strip small{display:block; font-weight:500; opacity:.85; font-size:12.5px; margin-top:3px}
+
+.note-card{background:#fff; border-radius:var(--r); padding:16px; border:1px solid var(--line); margin-bottom:16px}
+.note-card h3{margin:0 0 6px; font-size:16px; font-weight:800}
+.note-card p{margin:0 0 10px; font-size:14px; color:#3c5566}
+.note-card a{font-weight:700; color:var(--blue)}
+
+/* --- find us --- */
+.contact{background:#fff; border-radius:var(--r); padding:18px; box-shadow:0 4px 16px rgba(13,42,56,.07); margin-bottom:16px}
+.contact .row{display:flex; gap:12px; padding:11px 0; border-bottom:1px solid var(--line); align-items:flex-start}
+.contact .row:last-of-type{border-bottom:0}
+.contact svg{width:20px; height:20px; flex:0 0 20px; margin-top:2px; stroke:var(--blue); fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.contact b{display:block; font-size:14.5px; font-weight:700}
+.contact span{font-size:13.5px; color:var(--muted)}
+.mapbtn{margin-top:14px; background:var(--green); color:#fff; box-shadow:0 8px 18px rgba(63,157,46,.28)}
+
+/* --- footer --- */
+footer{padding:26px 16px 110px; color:var(--muted); font-size:12.5px}
+footer .flogo{height:34px; margin-bottom:10px}
+footer nav{display:grid; gap:6px; margin:12px 0 16px; font-size:13.5px; font-weight:600; color:var(--ink)}
+footer .demo{border-top:1px solid var(--line); padding-top:12px; line-height:1.45}
+
+/* --- sticky bottom bar --- */
+.bottombar{position:fixed; left:50%; transform:translateX(-50%) translateY(120%); bottom:0; width:100%; max-width:440px; z-index:55;
+  display:flex; gap:10px; padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg, rgba(244,247,246,0) 0%, rgba(244,247,246,.96) 34%);
+  transition:transform .28s ease; pointer-events:none}
+.bottombar.show{transform:translateX(-50%) translateY(0); pointer-events:auto}
+.bottombar a{flex:1; text-align:center; font-weight:800; font-size:15px; border-radius:16px; padding:14px 10px}
+.bottombar .wa{background:#25d366; color:#fff}
+.bottombar .bk{background:var(--deep); color:#fff}
+
+@media (min-width:441px){
+  .hdr-book{display:inline-flex}
+}
+</style>
+</head>
+<body>
+<div class="phone">
+
+<header class="hdr">
+  <a href="#top"><img class="hdr-logo" src="img/1379408546.jpg" alt="Lake Shkodra Resort"></a>
+  <div class="hdr-actions">
+    <a class="hdr-book" href="#booking">Book</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <div class="menu-top">
+    <img src="img/1379408546.jpg" alt="Lake Shkodra Resort">
+    <button class="menu-close" id="menuclose" aria-label="Close">×</button>
+  </div>
+  <a href="https://www.lakeshkodraresort.com/camping.html">Camping</a>
+  <a href="https://www.lakeshkodraresort.com/glamping-hotel.html">Glamping Hotel</a>
+  <a href="https://www.lakeshkodraresort.com/reservations.html">Reservations</a>
+  <a href="https://www.lakeshkodraresort.com/restaurant--bar.html">Restaurant &amp; Bar</a>
+  <a href="https://www.lakeshkodraresort.com/overnight-trips---thethi-koman-valbona--vermosh.html">Overnight Trips — Thethi, Koman, Valbona &amp; Vermosh</a>
+  <a href="https://www.lakeshkodraresort.com/shkoder-thethi--lake-koman-excursions.html">Shkoder, Thethi &amp; Lake Koman Excursions</a>
+  <a href="https://www.lakeshkodraresort.com/lake-shkodra--fishing.html">Lake Shkodra &amp; Fishing</a>
+  <a href="https://www.lakeshkodraresort.com/getting-here.html">Getting Here</a>
+  <a href="https://www.lakeshkodraresort.com/albania.html">Albania</a>
+  <div class="menu-foot">
+    <a href="#booking">Book a stay</a>
+    <a href="https://wa.me/355686051330">WhatsApp +355 68 605 1330</a>
+    <a href="tel:+355692750337">Call reception — 07:30–22:00</a>
+  </div>
+</div>
+
+<div id="top"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="slide" style="background-image:url('img/shkodra-lake-resort-110.jpg')"></div>
+  <div class="slide" style="background-image:url('img/pier-2.jpg')"></div>
+  <div class="slide" style="background-image:url('img/beach-3.jpg')"></div>
+  <div class="hero-txt">
+    <span class="chip"><i class="dot"></i> Open 15.03.27 – 01.11.27</span>
+    <h1>Lake Shkodra Resort</h1>
+    <p>Campsite, glamping hotel and beach bar on the shore of Lake Shkodra, Albania.</p>
+    <span class="pool">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 17c2 0 3-1.5 5-1.5S10 17 12 17s3-1.5 5-1.5S20 17 22 17M2 21c2 0 3-1.5 5-1.5S10 21 12 21s3-1.5 5-1.5S20 21 22 21M6 14V5a2 2 0 0 1 4 0M14 14V5a2 2 0 0 1 4 0"/></svg>
+      New pool for 2027! <span style="font-weight:500">(entrance fee applies)</span>
+    </span>
+  </div>
+</div>
+
+<!-- BOOKING -->
+<div class="booking" id="booking">
+  <h3>Book your stay</h3>
+  <form id="bookform" action="https://book.octorate.com/octobook/site/reservation/result.xhtml" method="get" target="_blank">
+    <input type="hidden" name="siteKey" value="7f6ba455d2c519132bb8405cd2ae2019">
+    <input type="hidden" name="lang" value="en">
+    <input type="hidden" name="ota" value="false">
+    <input type="hidden" name="checkin" id="ci">
+    <input type="hidden" name="checkout" id="co">
+    <div class="row">
+      <div class="field"><label>Check in</label><input type="date" id="ci_d" value="2027-07-15" min="2027-03-15" max="2027-11-01"></div>
+      <div class="field"><label>Check out</label><input type="date" id="co_d" value="2027-07-18" min="2027-03-15" max="2027-11-01"></div>
+    </div>
+    <button class="btn" type="submit">
+      Check availability
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+    <p class="note">Season 15 March – 1 November · prices and booking by Lake Shkodra Resort</p>
+  </form>
+</div>
+
+<!-- QUICK ACTIONS -->
+<div class="quick">
+  <a class="wa" href="https://wa.me/355686051330">
+    <svg viewBox="0 0 24 24"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M8.7 8.3c.3-.6.6-.5.9-.5h.5c.2 0 .4 0 .6.5l.7 1.7c.1.3 0 .5-.2.7l-.5.6c-.2.2-.2.4-.1.6.3.6 1.4 1.9 2.7 2.4.3.1.5.1.7-.1l.5-.6c.2-.2.4-.3.7-.2l1.6.8c.4.2.4.4.4.6 0 .3 0 .9-.6 1.4-.5.5-1.3.7-2 .7-1.1 0-2.7-.4-4.2-1.6-1.8-1.4-2.9-3.2-3.2-4.4-.3-1 .1-1.9.5-2.4z"/></svg>
+    WhatsApp
+  </a>
+  <a href="tel:+355692750337">
+    <svg viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v3a1.5 1.5 0 0 1-1.7 1.5C10 19 5 14 3.5 6.7A1.5 1.5 0 0 1 5 4z"/></svg>
+    Call
+  </a>
+  <a href="https://maps.google.com/?q=Lake+Shkodra+Resort+Omaraj+Vrake+Shkoder+Albania">
+    <svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+    Map
+  </a>
+</div>
+
+<!-- WELCOME -->
+<section>
+  <p class="eyebrow">Lake Shkodra, Albania</p>
+  <h2>Welcome to Lake Shkodra Resort</h2>
+  <p class="lead">Situated on the serene shores of Lake Shkodra, our Albanian and English family-owned campsite and resort, offers a peaceful rural escape where breath-taking Albanian landscapes meet comfort and relaxation.</p>
+
+  <div class="facts">
+    <div class="fact"><b>10 ha</b><span>of peaceful grounds</span></div>
+    <div class="fact"><b>Private beach</b><span>direct access to the lake</span></div>
+    <div class="fact"><b>7 km</b><span>to Shkodër city centre</span></div>
+    <div class="fact"><b>24 km</b><span>to the Montenegrin border</span></div>
+  </div>
+</section>
+
+<!-- OUR RESORT -->
+<section>
+  <div class="card">
+    <img src="img/pier-2.jpg" alt="Private beach and pier on Lake Shkodra">
+    <div class="body">
+      <h3>Our Resort</h3>
+      <p>Enjoy over 10 hectares of peaceful grounds, featuring a private secluded beach with direct access to the calm waters of Lake Shkodra. We are conveniently located just 7 km from Shkodër city centre and 24 km from the Montenegrin border.</p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="img/img-6096-1.jpg" alt="Beachfront restaurant and bar">
+    <div class="body">
+      <h3>Restaurant &amp; Bar</h3>
+      <p>Our beachfront restaurant and bar specialises in traditional Albanian cuisine, fresh seafood, free-range meat and dishes prepared with local produce.</p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="img/7292233.jpg" alt="Thethi, Albanian Alps">
+    <div class="body">
+      <h3>Explore Albania</h3>
+      <p>Discover the beauty of the region with excursions to the spectacular Albanian Alps, including Theth and Valbonë, as well as the striking Lake Koman.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ON SITE -->
+<section>
+  <p class="eyebrow">On-site</p>
+  <h2>Everything at the resort</h2>
+  <ul class="ticklist">
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Beach bar &amp; restaurant</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Mini-market &amp; reception</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Laundry service</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Money exchange &amp; ATM</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Semi-fast electric car charging points</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Professional padel court hire</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Professional double tennis court hire</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Canoe, paddle boards &amp; pedalo hire</li>
+  </ul>
+</section>
+
+<!-- FREE FOR GUESTS -->
+<section>
+  <p class="eyebrow">Included</p>
+  <h2>Free for guests</h2>
+  <ul class="ticklist">
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Wi-Fi</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Sunbeds &amp; umbrellas</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Private beach</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Children's play area</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Bikes</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Hot showers</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Table tennis</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Volleyball &amp; badminton</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Fishing permit free</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>BBQ &amp; gas hobs</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Ironing area</li>
+    <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Communal kitchen with fridge &amp; seating</li>
+  </ul>
+</section>
+
+<!-- OFFERS -->
+<section>
+  <p class="eyebrow">2027 offers</p>
+  <h2>Discounts for campers</h2>
+
+  <div class="offer">
+    <h3>2027 Pincamp · ADAC CampCard &amp; Camping Key Europe</h3>
+    <div class="big">15% discount — 01.04–30.04 &amp; 01.10–31.10</div>
+    <div class="line"><span>5% discount</span><b>01.07–31.08</b></div>
+    <p style="margin-top:8px">7 day min stay applies to accommodation bookings in July &amp; Aug. Can't be used with other offers.</p>
+  </div>
+
+  <div class="offer">
+    <h3>2027 ACSI Offer</h3>
+    <div class="big">€21 per night — 2 adults, motorhome &amp; electric</div>
+    <div class="line"><span>Dates</span><b>01.05–14.06 &amp; 13.09–30.09</b></div>
+    <div class="line"><span>Discount</span><b>7 = 6</b></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section>
+  <p class="eyebrow">Guests say</p>
+  <h2>What people write</h2>
+  <div class="reviews">
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>“The Rolls Royce of campgrounds.”</p>
+      <span>Carl R</span>
+    </div>
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>“Unique … everything here represents beauty and calm, wow.”</p>
+      <span>Zermatt, Switzerland</span>
+    </div>
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>“Amazing campsite, everything was perfect.”</p>
+      <span>Nina, Bulgaria</span>
+    </div>
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>“It's amazing, you must stay here if you are in Albania!”</p>
+      <span>Gracey, Ireland</span>
+    </div>
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>“Best camp site in Europe.”</p>
+      <span>Windy 500 European Rally</span>
+    </div>
+  </div>
+</section>
+
+<!-- SOLAR -->
+<section>
+  <div class="strip">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.2 5.2l1.7 1.7M17.1 17.1l1.7 1.7M18.8 5.2l-1.7 1.7M6.9 17.1l-1.7 1.7"/></svg>
+    <p>We are proud to be powered by 100% solar energy!<small>One of the Top Ten Best Campsites in Europe — Stunning Places Magazine</small></p>
+  </div>
+
+  <div class="note-card">
+    <h3>Travel safely through Albania</h3>
+    <p>Avoid the queue at the border checkpoint — book your insurance via email at <a href="mailto:pjerin.marashi@uniqa.al">pjerin.marashi@uniqa.al</a> or WhatsApp <a href="https://wa.me/355686051330">+355 68 605 1330</a>.</p>
+  </div>
+</section>
+
+<!-- FIND US -->
+<section>
+  <p class="eyebrow">Find us</p>
+  <h2>Getting here &amp; contacts</h2>
+  <div class="contact">
+    <div class="row">
+      <svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <div><b>Rruga E Liqenit, Omaraj</b><span>Vrake, Shkoder, 4001, Albania</span></div>
+    </div>
+    <div class="row">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+      <div><b>Reception 07:30 – 22:00</b><span>Office 09:00 – 18:00</span></div>
+    </div>
+    <div class="row">
+      <svg viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v3a1.5 1.5 0 0 1-1.7 1.5C10 19 5 14 3.5 6.7A1.5 1.5 0 0 1 5 4z"/></svg>
+      <div><b><a href="tel:+355692750337">00355 (0)692 750337</a></b><span>WhatsApp or call</span></div>
+    </div>
+    <div class="row">
+      <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+      <div><b><a href="mailto:faye@lakeshkodraresort.com">faye@lakeshkodraresort.com</a></b><span>Email the office (09:00 – 18:00)</span></div>
+    </div>
+    <a class="btn mapbtn" href="https://maps.google.com/?q=Lake+Shkodra+Resort+Omaraj+Vrake+Shkoder+Albania">Open in Google Maps</a>
+  </div>
+</section>
+
+<footer>
+  <img class="flogo" src="img/1379408546.jpg" alt="Lake Shkodra Resort">
+  <nav>
+    <a href="https://www.lakeshkodraresort.com/camping.html">Camping</a>
+    <a href="https://www.lakeshkodraresort.com/glamping-hotel.html">Glamping Hotel</a>
+    <a href="https://www.lakeshkodraresort.com/reservations.html">Reservations</a>
+    <a href="https://www.lakeshkodraresort.com/restaurant--bar.html">Restaurant &amp; Bar</a>
+    <a href="https://www.lakeshkodraresort.com/getting-here.html">Getting Here</a>
+  </nav>
+  <div class="demo">
+    Mobile version mock-up of the Lake Shkodra Resort home page — prepared as a proposal for the resort.
+    All texts, photos and logos belong to Lake Shkodra Resort. This is not the official website.
+  </div>
+</footer>
+
+</div>
+
+<div class="bottombar">
+  <a class="wa" href="https://wa.me/355686051330">WhatsApp</a>
+  <a class="bk" href="#booking">Book a stay</a>
+</div>
+
+<script>
+(function(){
+  var m=document.getElementById('menu');
+  document.getElementById('burger').addEventListener('click',function(){m.classList.add('open');document.body.style.overflow='hidden';});
+  document.getElementById('menuclose').addEventListener('click',function(){m.classList.remove('open');document.body.style.overflow='';});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');document.body.style.overflow='';});});
+
+  function fmt(d){var p=d.split('-');return p[2]+'/'+p[1]+'/'+p[0];}
+  var f=document.getElementById('bookform');
+  f.addEventListener('submit',function(e){
+    var ci=document.getElementById('ci_d').value, co=document.getElementById('co_d').value;
+    if(!ci||!co){e.preventDefault();alert('Please choose your dates');return;}
+    document.getElementById('ci').value=fmt(ci);
+    document.getElementById('co').value=fmt(co);
+  });
+  var bar=document.querySelector('.bottombar');
+  var bk=document.getElementById('booking');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ bar.classList.toggle('show', !es[0].isIntersecting); },{threshold:0.2}).observe(bk);
+  } else { bar.classList.add('show'); }
+
+  document.getElementById('ci_d').addEventListener('change',function(){
+    var co=document.getElementById('co_d');
+    if(co.value<=this.value){var d=new Date(this.value);d.setDate(d.getDate()+3);co.value=d.toISOString().slice(0,10);}
+  });
+})();
+</script>
+</body>
+</html>
