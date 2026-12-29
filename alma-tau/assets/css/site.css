@@ -594,3 +594,22 @@ ul.tick li::before{background:var(--apple-d);height:2px;width:14px}
 .gal-count{background:rgba(44,21,51,.8);color:var(--cream)}
 
 .gal .gal-track{background:var(--cream-2)}
+
+/* --- скругления: кнопки-пилюли, строка брони, чипы --- */
+.btn,.btn-lg,.btn-sm{border-radius:999px}
+.bbar{border-radius:28px;overflow:hidden}
+.bbar .go .btn{border-radius:0}
+ul.chips li,.chips span{border-radius:999px}
+.pick span{border-radius:999px}
+.step{border-radius:24px}
+.tbl-wrap{border-radius:20px;overflow:hidden}
+.tbl tr:first-child td:first-child{border-radius:20px 0 0 0}
+.tbl tr:first-child td:last-child{border-radius:0 20px 0 0}
+.tbl tr:last-child td:first-child{border-radius:0 0 0 20px}
+.tbl tr:last-child td:last-child{border-radius:0 0 20px 0}
+.section.white .kicker,.section.alt .kicker{border-radius:999px}
+.price-from b,.rr-price b{border-radius:999px;padding:3px 14px 4px}
+.demobar b{border-radius:999px;padding:3px 11px 2px}
+.menu-btn{border-radius:999px}
+.gal-count{border-radius:999px;padding:4px 12px}
+@media(max-width:900px){.bbar{border-radius:22px}}
