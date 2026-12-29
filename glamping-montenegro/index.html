@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1d2219">
+<title data-i18n="title">Glamping Montenegro — stone cottages &amp; canvas tent above Boka Bay</title>
+<meta name="description" content="Glamping Montenegro in Lješevići above Boka Bay: two stone cottages, a mobile home and a canvas tent on 4,000 m² with sea and mountain views, 10 km from Kotor.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;color:var(--ink);background:var(--paper)}
+:root{--ink:#1d2219;--paper:#f7f4ed;--sand:#ece5d7;--olive:#3e4a35;--bronze:#a9814b;--line:rgba(29,34,25,.15);--mute:rgba(29,34,25,.58)}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;color:#fff;transition:color .3s,background .3s,box-shadow .3s}
+header.solid{color:var(--ink);background:rgba(247,244,237,.94);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(10px)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:"Cormorant Garamond",serif;font-size:23px;letter-spacing:.02em;line-height:1}
+.brand svg{width:30px;height:30px;flex:none}
+.brand b{font-weight:600}
+.brand i{font-style:italic;opacity:.9}
+.nav{display:flex;gap:26px}
+.nav a{text-decoration:none;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.nav a:hover{opacity:1}
+.hdr-r{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:inherit;font:inherit;font-size:11px;letter-spacing:.08em;padding:5px 9px;cursor:pointer;opacity:.85}
+.lang button.on{background:var(--bronze);color:#fff;opacity:1}
+.burger{display:none;background:none;border:0;color:inherit;width:36px;height:36px;padding:7px;cursor:pointer}
+.burger i{display:block;height:1.5px;background:currentColor;margin:5px 0}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--paper);padding:104px 28px 32px;display:none;flex-direction:column;gap:18px;color:var(--ink)}
+.mnav.open{display:flex}
+.mnav a{text-decoration:none;font-family:"Cormorant Garamond",serif;font-size:36px;line-height:1.05}
+.mnav .mfoot{margin-top:auto;font-size:14px;line-height:1.7;color:var(--mute)}
+.mnav .mfoot a{font-family:Inter,sans-serif;font-size:14px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;text-decoration:none;font:inherit;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:15px 24px;border-radius:999px;transition:.2s;white-space:nowrap}
+.btn-sm{padding:11px 18px;font-size:11.5px}
+.btn-bronze{background:var(--bronze);color:#fff}
+.btn-bronze:hover{background:#96733f}
+.btn-light{background:var(--paper);color:var(--ink)}
+.btn-ghost{border:1px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-wa{background:#22c15e;color:#06331a}
+.btn-out{border:1px solid var(--line);background:#fff;color:var(--ink)}
+.btn-out:hover{border-color:var(--ink)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:130px 0 200px;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(img/hero.jpg) center 42%/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,23,14,.62),rgba(17,23,14,.22) 38%,rgba(17,23,14,.84))}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;opacity:.85}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor;opacity:.6}
+h1{font-size:clamp(46px,7.4vw,100px);line-height:.95;letter-spacing:-.01em}
+.hero .lead{max-width:620px;margin:22px 0 30px;font-size:clamp(16px,1.6vw,20px);line-height:1.55;opacity:.9}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:14px 30px;flex-wrap:wrap;margin-top:46px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:13px}
+.facts span{display:flex;align-items:center;gap:9px;opacity:.88}
+.facts span::before{content:"";width:5px;height:5px;border-radius:50%;background:#d2a76a}
+
+/* booking */
+.bk-wrap{position:relative;z-index:6;margin-top:-120px}
+.bk{background:#fff;border-radius:18px;box-shadow:0 26px 60px rgba(25,30,20,.16);padding:22px}
+.bk-grid{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:14px;align-items:end}
+.bk label{display:block;margin-bottom:7px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.bk input,.bk select{width:100%;font:inherit;font-size:15px;color:var(--ink);background:var(--paper);border:1px solid transparent;border-radius:11px;padding:11px 13px;outline:none;appearance:none}
+.bk input:focus,.bk select:focus{border-color:var(--bronze);background:#fff}
+.bk select{padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%231d2219' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}
+.bk-sum{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:var(--paper);border-radius:12px;padding:14px 18px}
+.bk-sum[hidden]{display:none}
+.bk-sum .t{font-size:15.5px;line-height:1.45}
+.bk-sum .t b{font-weight:600}
+.bk-sum .acts{display:flex;gap:10px;flex-wrap:wrap}
+.bk-note{margin:12px 4px 0;font-size:12.5px;line-height:1.5;color:var(--mute)}
+
+/* sections */
+section.blk{padding:100px 0}
+section{scroll-margin-top:86px}
+.sec-h{max-width:740px;margin-bottom:44px}
+.sec-h h2{font-size:clamp(34px,4.6vw,56px);line-height:1.02;margin-bottom:14px}
+.sec-h p{margin:0;font-size:17px;color:var(--mute)}
+.sec-h .eyebrow{opacity:.6;color:var(--ink)}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{position:relative}
+.card .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .price{position:absolute;top:14px;left:14px;background:rgba(247,244,237,.95);border-radius:999px;padding:7px 13px;font-size:12.5px}
+.card .bd{padding:22px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:30px;line-height:1.05;margin-bottom:6px}
+.card .meta{margin-bottom:14px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.card p{margin:0 0 20px;font-size:15px;color:rgba(29,34,25,.8)}
+.card .pick{margin-top:auto;padding:0;background:none;border:0;font:inherit;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);cursor:pointer;text-align:left}
+.card .pick:hover{text-decoration:underline}
+
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.split img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13.5px;background:#fff}
+.dist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.dist li{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.dist li span{color:var(--mute);white-space:nowrap}
+.ar-note{margin:22px 0 0;font-size:14.5px;color:var(--mute)}
+
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;cursor:zoom-in;transition:transform .35s}
+.gal img:hover{transform:scale(1.025)}
+
+.contact{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:40px}
+.contact h2{font-size:clamp(32px,4vw,48px);line-height:1.02;margin-bottom:14px}
+.contact p{color:var(--mute);margin:0 0 8px}
+.clines{display:flex;flex-direction:column;gap:2px;margin:22px 0 26px}
+.clines a{text-decoration:none;font-size:19px;font-family:"Cormorant Garamond",serif}
+.clines a:hover{color:var(--bronze)}
+.clines small{display:block;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.cacts{display:flex;gap:10px;flex-wrap:wrap}
+
+footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+.fin{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.fin img{height:44px;width:auto}
+.fineprint{margin-top:20px;font-size:12px;line-height:1.65;max-width:860px}
+
+.lb{position:fixed;inset:0;z-index:100;background:rgba(15,18,13,.94);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:8px}
+
+@media(max-width:1000px){
+ .nav{display:none}
+ .burger{display:block}
+ .hdr-r .btn{display:none}
+ .hdr{gap:12px}
+ .bk-grid{grid-template-columns:1fr 1fr}
+ .bk-go{grid-column:1/-1}
+ .cards{grid-template-columns:1fr}
+ .split{grid-template-columns:1fr;gap:28px}
+ .gal{grid-template-columns:repeat(2,1fr)}
+ .contact{grid-template-columns:1fr;gap:26px;padding:26px}
+ section.blk{padding:64px 0}
+ .hero{padding:110px 0 140px}
+ .bk-wrap{margin-top:-100px}
+}
+@media(max-width:560px){
+ h1{font-size:46px}
+ .facts{font-size:12px;gap:12px 20px}
+ .btn{padding:14px 18px;font-size:11.5px}
+ .hdr{height:66px}
+ .brand{font-size:19px}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap hdr">
+    <a class="brand" href="#top" aria-label="Glamping Montenegro">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="16" cy="16" r="14.2"/><path d="M5.6 21.4l6.4-8 4 4.6 3.1-3.4 7 6.8"/></svg>
+      <span><b>Glamping</b> <i>Montenegro</i></span>
+    </a>
+    <nav class="nav">
+      <a href="#stay" data-i18n="nav.stay">Stay</a>
+      <a href="#property" data-i18n="nav.property">The property</a>
+      <a href="#around" data-i18n="nav.around">Around</a>
+      <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="hdr-r">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" class="on">EN</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="sr">SR</button>
+      </div>
+      <a class="btn btn-bronze btn-sm" href="#booking" data-i18n="nav.book">Book</a>
+      <button class="burger" id="burger" type="button" aria-label="Menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav">
+  <a href="#stay" data-i18n="nav.stay">Stay</a>
+  <a href="#property" data-i18n="nav.property">The property</a>
+  <a href="#around" data-i18n="nav.around">Around</a>
+  <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+  <a href="#contact" data-i18n="nav.contact">Contact</a>
+  <div class="mfoot">
+    Marijana +382 69 239 025<br>Ivan +382 69 695 555<br>
+    <a href="mailto:info@glampingmontenegro.com">info@glampingmontenegro.com</a>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="hero.eb">Lješevići · Boka Bay · Montenegro</p>
+    <h1 data-i18n="hero.h1">Glamping Montenegro</h1>
+    <p class="lead" data-i18n="hero.lead">Hidden above Boka Bay — four thousand square metres of hillside, stone cottages, a canvas tent, and the whole bay in front of you. Ten minutes from Kotor.</p>
+    <div class="hero-cta">
+      <a class="btn btn-light" href="#booking" data-i18n="hero.cta1">Check availability</a>
+      <a class="btn btn-ghost" href="https://wa.me/38269239025?text=Hello%21%20I%20am%20interested%20in%20Glamping%20Montenegro" target="_blank" rel="noopener" data-i18n="hero.cta2">WhatsApp the hosts</a>
+    </div>
+    <div class="facts">
+      <span data-i18n="hero.f1">4,000 m² private hillside</span>
+      <span data-i18n="hero.f2">Sea and mountain views</span>
+      <span data-i18n="hero.f3">9 km to Tivat airport</span>
+      <span data-i18n="hero.f4">Solar power &amp; rainwater</span>
+    </div>
+  </div>
+</section>
+
+<section class="bk-wrap" id="booking">
+  <div class="wrap">
+    <form class="bk" id="bk" novalidate>
+      <div class="bk-grid">
+        <div><label for="ci" data-i18n="bk.ci">Check-in</label><input type="date" id="ci"></div>
+        <div><label for="co" data-i18n="bk.co">Check-out</label><input type="date" id="co"></div>
+        <div><label for="guests" data-i18n="bk.guests">Guests</label>
+          <select id="guests">
+            <option value="1" data-i18n="g1">1 guest</option>
+            <option value="2" data-i18n="g2" selected>2 guests</option>
+            <option value="3" data-i18n="g3">3 guests</option>
+            <option value="4" data-i18n="g4">4 guests</option>
+            <option value="5" data-i18n="g5">5 guests</option>
+            <option value="6" data-i18n="g6">6 guests</option>
+          </select>
+        </div>
+        <div><label for="stay" data-i18n="bk.stay">Stay</label>
+          <select id="stay">
+            <option value="cottage" data-i18n="bk.o1">Stone cottage — sleeps 4</option>
+            <option value="mobile" data-i18n="bk.o2">Mobile home — sleeps 3</option>
+            <option value="tent" data-i18n="bk.o3">Glamping tent — 20 € per person</option>
+          </select>
+        </div>
+        <div class="bk-go"><button class="btn btn-bronze" type="submit" data-i18n="bk.check">Check</button></div>
+      </div>
+      <div class="bk-sum" id="sum" hidden>
+        <div class="t" id="sumText"></div>
+        <div class="acts">
+          <a class="btn btn-wa btn-sm" id="wa" href="#" target="_blank" rel="noopener" data-i18n="bk.wa">Send on WhatsApp</a>
+          <a class="btn btn-out btn-sm" id="mail" href="#" data-i18n="bk.mail">Send by e-mail</a>
+        </div>
+      </div>
+      <p class="bk-note" data-i18n="bk.note">Prices are taken from the current glampingmontenegro.com website; the hosts confirm availability and the final price. Nothing is charged here — the message opens in WhatsApp or in your e-mail app, and you send it yourself.</p>
+    </form>
+  </div>
+</section>
+
+<section class="blk" id="stay">
+  <div class="wrap">
+    <div class="sec-h">
+      <p class="eyebrow" data-i18n="stay.eb">Stay</p>
+      <h2 data-i18n="stay.h">Where you will stay</h2>
+      <p data-i18n="stay.p">Three options on the same hillside: two stone cottages, a mobile home and a canvas tent. Real beds, hot water, electricity and the bay in front of every window.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="ph"><img src="img/stay-cottage.jpg" alt="Stone cottage"><span class="price" data-i18n="s1.pr">from 120 € / night</span></div>
+        <div class="bd">
+          <h3 data-i18n="s1.n">Stone Cottage</h3>
+          <div class="meta" data-i18n="s1.m">Sleeps 4 · minimum 2 nights</div>
+          <p data-i18n="s1.t">A stone cottage with a glass-fronted living room, a kitchen, a bathroom and a bedroom with a double bed; two sofa beds in the living room. By day you look at Tivat Bay, by night the glass wall is the view. There are two such cottages on the property.</p>
+          <button class="pick" type="button" data-pick="cottage" data-i18n="stay.pick">Select in the booking form →</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="img/stay-mobile.jpg" alt="Mobile home"><span class="price" data-i18n="s2.pr">from 90 € / night</span></div>
+        <div class="bd">
+          <h3 data-i18n="s2.n">Mobile Home</h3>
+          <div class="meta" data-i18n="s2.m">Sleeps 3 · minimum 2 nights</div>
+          <p data-i18n="s2.t">A wooden mobile home with a double bed, a kitchen, a bathroom and a terrace under the olive trees. Booked together with the canvas tent it takes up to six guests.</p>
+          <button class="pick" type="button" data-pick="mobile" data-i18n="stay.pick">Select in the booking form →</button>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="img/stay-tent.jpg" alt="Glamping tent"><span class="price" data-i18n="s3.pr">from 20 € per person</span></div>
+        <div class="bd">
+          <h3 data-i18n="s3.n">Glamping Tent</h3>
+          <div class="meta" data-i18n="s3.m">Up to 6 together with the mobile home</div>
+          <p data-i18n="s3.t">A canvas tent on a wooden platform: proper beds, power, and string lights in the trees at night. It is added to the mobile home — together they sleep up to six.</p>
+          <button class="pick" type="button" data-pick="tent" data-i18n="stay.pick">Select in the booking form →</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="property" style="padding-top:0">
+  <div class="wrap split">
+    <img src="img/aerial.jpg" alt="The property from above">
+    <div>
+      <div class="sec-h" style="margin-bottom:0">
+        <p class="eyebrow" data-i18n="prop.eb">The property</p>
+        <h2 data-i18n="prop.h">Four thousand square metres of hillside</h2>
+        <p data-i18n="prop.p">The property stands alone above the village of Lješevići: two stone cottages, a mobile home and a canvas tent, with nothing around but olive trees, stone terraces and the bay below. Electricity comes from the sun and water from the rain. Bicycles, archery, badminton, snorkelling gear and a barbecue are yours to use; organic local food on request.</p>
+      </div>
+      <div class="chips">
+        <span class="chip" data-i18n="c1">Hot water</span>
+        <span class="chip" data-i18n="c2">Fridge</span>
+        <span class="chip" data-i18n="c3">Solar power</span>
+        <span class="chip" data-i18n="c4">Rainwater</span>
+        <span class="chip" data-i18n="c5">Bicycles</span>
+        <span class="chip" data-i18n="c6">Archery</span>
+        <span class="chip" data-i18n="c7">Badminton</span>
+        <span class="chip" data-i18n="c8">Snorkelling gear</span>
+        <span class="chip" data-i18n="c9">Barbecue</span>
+        <span class="chip" data-i18n="c10">Organic local food on request</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="around" style="padding-top:0">
+  <div class="wrap split">
+    <div>
+      <div class="sec-h" style="margin-bottom:0">
+        <p class="eyebrow" data-i18n="ar.eb">Around</p>
+        <h2 data-i18n="ar.h">Close to everything, away from everything</h2>
+      </div>
+      <ul class="dist">
+        <li><span data-i18n="ar.i1">Tivat airport &amp; Porto Montenegro</span><span>9 km</span></li>
+        <li><span data-i18n="ar.i2">Kotor Old Town</span><span>10 km</span></li>
+        <li><span data-i18n="ar.i3">Budva</span><span>19 km</span></li>
+        <li><span data-i18n="ar.i4">Bigova fishing village</span><span>3 km</span></li>
+        <li><span data-i18n="ar.i5">Nearest shop</span><span>4 km</span></li>
+        <li><span data-i18n="ar.i6">The beach</span><span data-i18n="ar.i6b">≈ 10 min by car</span></li>
+        <li><span data-i18n="ar.i7">Solila nature reserve</span><span data-i18n="ar.i7b">across the bay</span></li>
+      </ul>
+      <p class="ar-note" data-i18n="ar.note">The hosts rent out a 4×4, ATVs, kayaks and bicycles, and can point you to private camping spots around the area.</p>
+    </div>
+    <img src="img/around.jpg" alt="View over Boka Bay">
+  </div>
+</section>
+
+<section class="blk" id="gallery" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-h">
+      <p class="eyebrow" data-i18n="gal.eb">Gallery</p>
+      <h2 data-i18n="gal.h">How it looks</h2>
+    </div>
+    <div class="gal">
+      <img src="img/g-hammock.jpg" alt="">
+      <img src="img/g-view.jpg" alt="">
+      <img src="img/night-cottage.jpg" alt="">
+      <img src="img/g-fire.jpg" alt="">
+      <img src="img/int-bed.jpg" alt="">
+      <img src="img/int-dining.jpg" alt="">
+      <img src="img/stay-tent-2.jpg" alt="">
+      <img src="img/g-terrace.jpg" alt="">
+      <img src="img/g-cove.jpg" alt="">
+      <img src="img/g-sunset.jpg" alt="">
+      <img src="img/stay-mobile-2.jpg" alt="">
+      <img src="img/g-bench.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow" data-i18n="ct.eb">Contact</p>
+        <h2 data-i18n="ct.h">Talk to the hosts</h2>
+        <p data-i18n="ct.p">Marijana and Ivan answer themselves — by phone, on WhatsApp or by e-mail.</p>
+        <div class="clines">
+          <a href="tel:+38269239025"><small>Marijana</small>+382 69 239 025</a>
+          <a href="tel:+38269695555"><small>Ivan</small>+382 69 695 555</a>
+          <a href="mailto:info@glampingmontenegro.com"><small data-i18n="ct.mail">E-mail</small>info@glampingmontenegro.com</a>
+        </div>
+        <div class="cacts">
+          <a class="btn btn-wa" href="https://wa.me/38269239025" target="_blank" rel="noopener" data-i18n="ct.wa">WhatsApp</a>
+          <a class="btn btn-out" href="https://maps.google.com/?q=42.371868,18.726084" target="_blank" rel="noopener" data-i18n="ct.map">Open in Google Maps ↗</a>
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow" data-i18n="ct.eb2">Where</p>
+        <h2 style="font-size:clamp(28px,3vw,38px)" data-i18n="ct.addr">Lješevići, Municipality of Kotor, Montenegro</h2>
+        <p data-i18n="ct.addr2">A hillside above the bay, between Kotor and Tivat — the last kilometre is a narrow local road, and the hosts will send you the exact pin when you book.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fin">
+      <div style="display:flex;align-items:center;gap:14px">
+        <img src="img/logo.png" alt="Glamping Montenegro">
+        <span>© 2026 Glamping Montenegro · Lješevići, Kotor</span>
+      </div>
+      <div class="lang" style="border-color:var(--line)">
+        <button type="button" data-lang="en" class="on">EN</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="sr">SR</button>
+      </div>
+    </div>
+    <p class="fineprint" data-i18n="ft.disc">This is a demonstration mock-up of a possible new website for Glamping Montenegro — it is not the official website. Photos, texts and prices belong to Glamping Montenegro and were taken from glampingmontenegro.com. The booking form stores nothing: it only opens WhatsApp or a ready e-mail.</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb"><img src="" alt=""></div>
+
+<script>
+(function(){
+  var EN = {};
+  document.querySelectorAll('[data-i18n]').forEach(function(e){ if(!(e.dataset.i18n in EN)) EN[e.dataset.i18n] = e.textContent; });
+
+  var RU = {
+    'title':'Glamping Montenegro — каменные домики и шатёр над Бокой',
+    'nav.stay':'Размещение','nav.property':'Территория','nav.around':'Рядом','nav.gallery':'Галерея','nav.contact':'Контакты','nav.book':'Бронировать',
+    'hero.eb':'Лешевичи · Бока-Которская бухта · Черногория','hero.h1':'Glamping Montenegro',
+    'hero.lead':'Уединённо над Бока-Которской бухтой — четыре тысячи квадратных метров склона, каменные домики, шатёр и вся бухта перед вами. Десять минут до Котора.',
+    'hero.cta1':'Проверить даты','hero.cta2':'Написать в WhatsApp',
+    'hero.f1':'4 000 м² частного склона','hero.f2':'Вид на море и горы','hero.f3':'9 км до аэропорта Тивата','hero.f4':'Солнечная энергия и дождевая вода',
+    'bk.ci':'Заезд','bk.co':'Выезд','bk.guests':'Гости','bk.stay':'Размещение','bk.check':'Проверить',
+    'g1':'1 гость','g2':'2 гостя','g3':'3 гостя','g4':'4 гостя','g5':'5 гостей','g6':'6 гостей',
+    'bk.o1':'Каменный домик — до 4 гостей','bk.o2':'Мобильный дом — до 3 гостей','bk.o3':'Шатёр — 20 € с человека',
+    'bk.wa':'Отправить в WhatsApp','bk.mail':'Отправить по почте',
+    'bk.note':'Цены взяты с текущего сайта glampingmontenegro.com; наличие мест и итоговую стоимость подтверждают хозяева. Здесь ничего не оплачивается — сообщение откроется в WhatsApp или в почтовом приложении, а отправите вы его сами.',
+    'stay.eb':'Размещение','stay.h':'Где вы будете жить','stay.p':'Три варианта на одном склоне: два каменных домика, мобильный дом и брезентовый шатёр. Везде настоящие кровати, горячая вода, свет и бухта перед окном.',
+    'stay.pick':'Выбрать в форме брони →',
+    's1.n':'Каменный домик','s1.pr':'от 120 € / ночь','s1.m':'До 4 гостей · минимум 2 ночи',
+    's1.t':'Каменный домик со стеклянной гостиной, кухней, ванной и спальней с двуспальной кроватью; в гостиной — два дивана-кровати. Днём из окна виден Тиватский залив, вечером — огни на том берегу. Таких домиков на участке два.',
+    's2.n':'Мобильный дом','s2.pr':'от 90 € / ночь','s2.m':'До 3 гостей · минимум 2 ночи',
+    's2.t':'Деревянный мобильный дом: двуспальная кровать, кухня, ванная и терраса под оливами. Вместе с шатром принимает до шести гостей.',
+    's3.n':'Шатёр (glamping tent)','s3.pr':'от 20 € с человека','s3.m':'До 6 гостей вместе с мобильным домом',
+    's3.t':'Брезентовый шатёр на деревянном настиле: настоящие кровати, электричество, а ночью — гирлянды в деревьях. Его берут в дополнение к мобильному дому.',
+    'prop.eb':'Территория','prop.h':'Четыре тысячи квадратных метров склона',
+    'prop.p':'Участок стоит особняком над деревней Лешевичи: два каменных домика, мобильный дом и шатёр — а вокруг только оливы, каменные террасы и бухта внизу. Электричество — от солнца, вода — дождевая. Велосипеды, стрельба из лука, бадминтон, снаряжение для снорклинга и барбекю — в вашем распоряжении; местные органические продукты — по запросу.',
+    'c1':'Горячая вода','c2':'Холодильник','c3':'Солнечная энергия','c4':'Дождевая вода','c5':'Велосипеды','c6':'Стрельба из лука','c7':'Бадминтон','c8':'Снаряжение для снорклинга','c9':'Барбекю','c10':'Местные продукты по запросу',
+    'ar.eb':'Рядом','ar.h':'Всё близко, но ничего лишнего','ar.i1':'Аэропорт Тивата и Porto Montenegro','ar.i2':'Старый город Котора','ar.i3':'Будва','ar.i4':'Рыбацкая деревня Бигова','ar.i5':'Магазин','ar.i6':'Пляж','ar.i6b':'≈ 10 минут на машине','ar.i7':'Заповедник Солила','ar.i7b':'через залив',
+    'ar.note':'Хозяева сдают 4×4, квадроциклы, каяки и велосипеды и подскажут приватные стоянки для кемпинга в округе.',
+    'gal.eb':'Галерея','gal.h':'Как это выглядит',
+    'ct.eb':'Контакты','ct.h':'Напишите хозяевам','ct.p':'Марийана и Иван отвечают сами — по телефону, в WhatsApp или на почту.','ct.mail':'Почта','ct.wa':'WhatsApp','ct.map':'Открыть в Google Maps ↗','ct.eb2':'Где это','ct.addr':'Лешевичи, община Котор, Черногория','ct.addr2':'Склон над бухтой, между Котором и Тиватом; последний километр — узкая местная дорога, и точную метку хозяева пришлют после брони.',
+    'ft.disc':'Это демонстрационный макет возможного нового сайта Glamping Montenegro — не официальный сайт. Фотографии, тексты и цены принадлежат Glamping Montenegro и взяты с сайта glampingmontenegro.com. Форма брони ничего не сохраняет: она только открывает WhatsApp или готовое письмо.'
+  };
+
+  var SR = {
+    'title':'Glamping Montenegro — kamene kuće i šator nad Bokom',
+    'nav.stay':'Smještaj','nav.property':'Teren','nav.around':'U blizini','nav.gallery':'Galerija','nav.contact':'Kontakt','nav.book':'Rezerviši',
+    'hero.eb':'Lješevići · Boka Kotorska · Crna Gora','hero.h1':'Glamping Montenegro',
+    'hero.lead':'Skriveno iznad Boke — četiri hiljade kvadrata brda, kamene kuće, šator i cijela boka pred vama. Deset minuta od Kotora.',
+    'hero.cta1':'Provjeri datume','hero.cta2':'Piši nam na WhatsApp',
+    'hero.f1':'4.000 m² privatnog brda','hero.f2':'Pogled na more i planine','hero.f3':'9 km do aerodroma Tivat','hero.f4':'Solarna energija i kišnica',
+    'bk.ci':'Prijava','bk.co':'Odjava','bk.guests':'Gosti','bk.stay':'Smještaj','bk.check':'Provjeri',
+    'g1':'1 gost','g2':'2 gosta','g3':'3 gosta','g4':'4 gosta','g5':'5 gostiju','g6':'6 gostiju',
+    'bk.o1':'Kamena kuća — do 4 gosta','bk.o2':'Mobilna kuća — do 3 gosta','bk.o3':'Šator — 20 € po osobi',
+    'bk.wa':'Pošalji na WhatsApp','bk.mail':'Pošalji e-mailom',
+    'bk.note':'Cijene su preuzete sa sadašnjeg sajta glampingmontenegro.com; slobodne termine i konačnu cijenu potvrđuju domaćini. Ovdje se ništa ne plaća — poruka se otvara u WhatsApp-u ili u vašoj pošti, a šaljete je sami.',
+    'stay.eb':'Smještaj','stay.h':'Gdje ćete boraviti','stay.p':'Tri opcije na istom brdu: dvije kamene kuće, mobilna kuća i šator. U svima pravi kreveti, topla voda, struja i boka pred prozorom.',
+    'stay.pick':'Izaberi u formi za rezervaciju →',
+    's1.n':'Kamena kuća','s1.pr':'od 120 € / noć','s1.m':'Do 4 gosta · minimum 2 noći',
+    's1.t':'Kamena kuća sa staklenim dnevnim boravkom, kuhinjom, kupatilom i spavaćom sobom sa bračnim krevetom; u dnevnoj sobi su dva ležaja. Danju se vidi Tivatski zaliv, noću svjetla na drugoj strani. Takve su dvije na imanju.',
+    's2.n':'Mobilna kuća','s2.pr':'od 90 € / noć','s2.m':'Do 3 gosta · minimum 2 noći',
+    's2.t':'Drvena mobilna kuća: bračni krevet, kuhinja, kupatilo i terasa pod maslinama. Zajedno sa šatorom prima do šest gostiju.',
+    's3.n':'Šator (glamping tent)','s3.pr':'od 20 € po osobi','s3.m':'Do 6 gostiju sa mobilnom kućom',
+    's3.t':'Šatorsko platno na drvenoj platformi: pravi kreveti, struja, a noću girlande u drveću. Dodaje se mobilnoj kući — zajedno primaju do šest gostiju.',
+    'prop.eb':'Teren','prop.h':'Četiri hiljade kvadrata brda',
+    'prop.p':'Imanje stoji samo iznad sela Lješevići: dvije kamene kuće, mobilna kuća i šator — a okolo samo masline, kamene terase i boka ispod. Struja je solarna, voda kišnica. Bicikli, streličarstvo, badminton, oprema za ronjenje i roštilj su vam na raspolaganju; domaća organska hrana na zahtjev.',
+    'c1':'Topla voda','c2':'Frižider','c3':'Solarna energija','c4':'Kišnica','c5':'Bicikli','c6':'Streličarstvo','c7':'Badminton','c8':'Oprema za ronjenje','c9':'Roštilj','c10':'Domaća hrana na zahtjev',
+    'ar.eb':'U blizini','ar.h':'Sve blizu, ništa suvišno','ar.i1':'Aerodrom Tivat i Porto Montenegro','ar.i2':'Stari grad Kotor','ar.i3':'Budva','ar.i4':'Ribarsko selo Bigova','ar.i5':'Prodavnica','ar.i6':'Plaža','ar.i6b':'≈ 10 min autom','ar.i7':'Rezervat Solila','ar.i7b':'preko boke',
+    'ar.note':'Domaćini iznajmljuju 4×4, quadove, kajake i bicikle i pokazat će vam privatna mjesta za kampovanje u okolini.',
+    'gal.eb':'Galerija','gal.h':'Kako to izgleda',
+    'ct.eb':'Kontakt','ct.h':'Pišite domaćinima','ct.p':'Marijana i Ivan odgovaraju lično — telefonom, na WhatsApp ili na e-mail.','ct.mail':'E-mail','ct.wa':'WhatsApp','ct.map':'Otvori u Google Maps ↗','ct.eb2':'Gdje je','ct.addr':'Lješevići, opština Kotor, Crna Gora','ct.addr2':'Brdo iznad boke, između Kotora i Tivta; zadnji kilometar je uska lokalna cesta, a tačnu lokaciju poslat će vam domaćini kad rezervišete.',
+    'ft.disc':'Ovo je demonstracioni maket mogućeg novog sajta Glamping Montenegro — nije zvanični sajt. Fotografije, tekstovi i cijene pripadaju Glamping Montenegro i preuzeti su sa sajta glampingmontenegro.com. Forma za rezervaciju ništa ne čuva: samo otvara WhatsApp ili gotov e-mail.'
+  };
+
+  var DESC = {
+    en:'Glamping Montenegro in Lješevići above Boka Bay: two stone cottages, a mobile home and a canvas tent on 4,000 m² with sea and mountain views, 10 km from Kotor.',
+    ru:'Glamping Montenegro в Лешевичах над Бока-Которской бухтой: два каменных домика, мобильный дом и шатёр на 4 000 м², вид на море и горы, 10 км до Котора.',
+    sr:'Glamping Montenegro u Lješevićima iznad Boke: dvije kamene kuće, mobilna kuća i šator na 4.000 m², pogled na more i planine, 10 km od Kotora.'
+  };
+
+  var lang = 'en';
+  var DIC = {en:EN, ru:RU, sr:SR};
+
+  function t(k){ var d = DIC[lang] || EN; return (k in d && d[k]) ? d[k] : (EN[k] || ''); }
+
+  function applyLang(l){
+    lang = l;
+    document.documentElement.lang = (l === 'ru') ? 'ru' : (l === 'sr' ? 'sr-Latn' : 'en');
+    document.querySelectorAll('[data-i18n]').forEach(function(e){ var v = t(e.dataset.i18n); if(v) e.textContent = v; });
+    document.querySelector('meta[name=description]').setAttribute('content', DESC[l] || DESC.en);
+    document.querySelectorAll('.lang button').forEach(function(b){ b.classList.toggle('on', b.dataset.lang === l); });
+    try{ localStorage.setItem('gm_lang', l); }catch(e){}
+    update();
+  }
+
+  document.querySelectorAll('.lang button').forEach(function(b){
+    b.addEventListener('click', function(){ applyLang(b.dataset.lang); });
+  });
+
+  // header solid on scroll
+  var hdr = document.getElementById('hdr');
+  function onScroll(){ hdr.classList.toggle('solid', window.scrollY > 60); }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // mobile menu
+  var mnav = document.getElementById('mnav'), burger = document.getElementById('burger');
+  burger.addEventListener('click', function(){ mnav.classList.toggle('open'); });
+  mnav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mnav.classList.remove('open'); }); });
+
+  // lightbox
+  var lb = document.getElementById('lb');
+  document.querySelectorAll('.gal img').forEach(function(im){
+    im.addEventListener('click', function(){ lb.querySelector('img').src = im.src; lb.classList.add('open'); });
+  });
+  lb.addEventListener('click', function(){ lb.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ lb.classList.remove('open'); mnav.classList.remove('open'); } });
+
+  // booking
+  var ci = document.getElementById('ci'), co = document.getElementById('co'),
+      guests = document.getElementById('guests'), stay = document.getElementById('stay'),
+      sum = document.getElementById('sum'), sumText = document.getElementById('sumText'),
+      wa = document.getElementById('wa'), mail = document.getElementById('mail'),
+      bkForm = document.getElementById('bk');
+
+  var NAMES = {
+    en:{cottage:'Stone cottage', mobile:'Mobile home', tent:'Glamping tent'},
+    ru:{cottage:'Каменный домик', mobile:'Мобильный дом', tent:'Шатёр'},
+    sr:{cottage:'Kamena kuća', mobile:'Mobilna kuća', tent:'Šator'}
+  };
+  var CAP = {cottage:4, mobile:3, tent:6};
+  var RATE = {cottage:120, mobile:90, tent:20};
+
+  function iso(d){ return d.toISOString().slice(0,10); }
+  function today(){ var d = new Date(); d.setHours(0,0,0,0); return d; }
+  function fmt(dateStr){ // 15.07.2027 style
+    if(!dateStr) return '';
+    var p = dateStr.split('-'); return p[2] + '.' + p[1] + '.' + p[0];
+  }
+  function nights(){ if(!ci.value || !co.value) return 0; var a = new Date(ci.value), b = new Date(co.value); return Math.round((b - a) / 86400000); }
+
+  function pluralN(n){
+    if(lang === 'ru'){ var m10 = n % 10, m100 = n % 100; var w = (m10 === 1 && m100 !== 11) ? 'ночь' : ((m10 >= 2 && m10 <= 4 && !(m100 >= 12 && m100 <= 14)) ? 'ночи' : 'ночей'); return n + ' ' + w; }
+    if(lang === 'sr'){ return n === 1 ? '1 noć' : (n + ' noći'); }
+    return n + (n === 1 ? ' night' : ' nights');
+  }
+
+  function guestWord(n){
+    if(lang === 'ru'){ var m10 = n % 10, m100 = n % 100; var w = (m10 === 1 && m100 !== 11) ? 'гость' : ((m10 >= 2 && m10 <= 4 && !(m100 >= 12 && m100 <= 14)) ? 'гостя' : 'гостей'); return n + ' ' + w; }
+    if(lang === 'sr'){ var w2 = (n % 10 === 1 && n % 100 !== 11) ? 'gost' : ((n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14)) ? 'gosta' : 'gostiju'); return n + ' ' + w2; }
+    return n + (n === 1 ? ' guest' : ' guests');
+  }
+
+  var TXT = {
+    en:{from:'from', minNights:'Minimum stay is 2 nights.', order:'Check-out must be after check-in.', cap:'{stay} sleeps up to {cap}. For a larger group pick the mobile home with the tent — up to six.', waSubj:'Booking request — Glamping Montenegro', wa:'Hello! I would like to book Glamping Montenegro: {stay}, {ci} to {co} ({nights}), {guests}. Website price from {total} €. Thank you!', mailSubj:'Booking request — Glamping Montenegro'},
+    ru:{from:'от', minNights:'Минимальный срок — 2 ночи.', order:'Дата выезда должна быть позже даты заезда.', cap:'«{stay}» вмещает до {cap} гостей. Для большей компании выберите мобильный дом с шатром — до шести.', waSubj:'Заявка на бронь — Glamping Montenegro', wa:'Здравствуйте! Хочу забронировать Glamping Montenegro: {stay}, {ci} — {co} ({nights}), {guests}. По цене с сайта: от {total} €. Спасибо!', mailSubj:'Заявка на бронь — Glamping Montenegro'},
+    sr:{from:'od', minNights:'Minimalni boravak je 2 noći.', order:'Datum odjave mora biti posle datuma prijave.', cap:'{stay} prima do {cap} gostiju. Za veće društvo izaberite mobilnu kuću sa šatorom — do šest.', waSubj:'Zahtjev za rezervaciju — Glamping Montenegro', wa:'Zdravo! Želio bih da rezervišem Glamping Montenegro: {stay}, {ci} do {co} ({nights}), {guests}. Cijena sa sajta: od {total} €. Hvala!', mailSubj:'Zahtjev za rezervaciju — Glamping Montenegro'}
+  };
+
+  function update(){
+    if(!ci.value || !co.value){ sum.hidden = true; return; }
+    var n = nights();
+    var g = parseInt(guests.value, 10);
+    var kind = stay.value;
+    var T = TXT[lang] || TXT.en;
+    sum.hidden = false;
+    if(n <= 0){ sumText.textContent = T.order; sum.querySelector('.acts').style.display = 'none'; return; }
+    if(n < 2){ sumText.textContent = T.minNights; sum.querySelector('.acts').style.display = 'none'; return; }
+    var total = RATE[kind] * n * (kind === 'tent' ? g : 1);
+    var name = (NAMES[lang] || NAMES.en)[kind];
+    var line = name + ' · ' + pluralN(n) + ' · ' + guestWord(g) + ' — ' + T.from + ' <b>' + total + ' €</b>';
+    var capNote = '';
+    if(g > CAP[kind]) capNote = '<br>' + T.cap.replace('{stay}', name).replace('{cap}', CAP[kind]);
+    sumText.innerHTML = line + capNote;
+    sum.querySelector('.acts').style.display = '';
+    var msg = T.wa.replace('{stay}', name).replace('{ci}', fmt(ci.value)).replace('{co}', fmt(co.value)).replace('{nights}', pluralN(n)).replace('{guests}', guestWord(g)).replace('{total}', String(total));
+    wa.href = 'https://wa.me/38269239025?text=' + encodeURIComponent(msg);
+    mail.href = 'mailto:info@glampingmontenegro.com?subject=' + encodeURIComponent(T.mailSubj) + '&body=' + encodeURIComponent(msg);
+  }
+
+  // limits on dates
+  (function(){
+    var t0 = today(); ci.min = iso(t0);
+    function syncCo(){ if(!ci.value){ co.min = iso(t0); return; } var d = new Date(ci.value); d.setDate(d.getDate() + 1); co.min = iso(d); if(co.value && co.value <= ci.value) co.value = ''; }
+    ci.addEventListener('change', function(){ syncCo(); if(ci.value && !co.value){ var d = new Date(ci.value); d.setDate(d.getDate() + 2); co.value = iso(d); } update(); });
+    co.addEventListener('change', update);
+    guests.addEventListener('change', update);
+    stay.addEventListener('change', update);
+    bkForm.addEventListener('submit', function(e){ e.preventDefault(); if(!ci.value || !co.value){ ci.focus(); return; } update(); sum.scrollIntoView({behavior:'smooth', block:'center'}); });
+  })();
+
+  // "Select in the booking form" buttons
+  document.querySelectorAll('[data-pick]').forEach(function(b){
+    b.addEventListener('click', function(){
+      stay.value = b.dataset.pick;
+      document.getElementById('booking').scrollIntoView({behavior:'smooth', block:'center'});
+      if(!ci.value){ ci.focus(); }
+      update();
+    });
+  });
+
+  var saved = null;
+  try{ saved = localStorage.getItem('gm_lang'); }catch(e){}
+  applyLang((saved === 'ru' || saved === 'sr') ? saved : 'en');
+})();
+</script>
+</body>
+</html>
