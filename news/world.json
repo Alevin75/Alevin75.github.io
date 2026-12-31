@@ -1,8 +1,134 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-31T07:50:47.554279+00:00",
+ "updated": "2026-12-31T16:08:12.259490+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "desyatkov-pokinul-amur-i-vozglavit-admiral",
+   "title": "Десятков покинул «Амур» и возглавит «Адмирал»",
+   "link": "https://lenta.ru/news/2026/12/31/desyatkov-pokinul-amur-i-vozglavit-admiral/",
+   "category": "Спорт",
+   "date": "2026-12-31T14:55:39+00:00"
+  },
+  {
+   "id": "fetisov-nazval-lyubimoe-mesto-otdyha-za-granitsey",
+   "title": "Фетисов назвал любимое место отдыха за границей",
+   "link": "https://lenta.ru/news/2026/12/31/fetisov-nazval-lyubimoe-mesto-otdyha-za-granitsey/",
+   "category": "Спорт",
+   "date": "2026-12-31T14:19:00+00:00"
+  },
+  {
+   "id": "profsoyuz-nhl-mozhet-osporit-otstranenie-kucherova",
+   "title": "Профсоюз НХЛ может оспорить отстранение Кучерова",
+   "link": "https://lenta.ru/news/2026/12/31/profsoyuz-nhl-mozhet-osporit-otstranenie-kucherova/",
+   "category": "Спорт",
+   "date": "2026-12-31T14:18:14+00:00"
+  },
+  {
+   "id": "olga-buzova-zayavila-o-zhelanii-stat-materyu-v-gryaduschem-godu",
+   "title": "Ольга Бузова заявила о желании стать матерью в грядущем году",
+   "link": "https://lenta.ru/news/2026/12/31/olga-buzova-zayavila-o-zhelanii-stat-materyu-v-gryaduschem-godu/",
+   "category": "Культура",
+   "date": "2026-12-31T14:13:13+00:00"
+  },
+  {
+   "id": "zastryavshih-v-peschere-podarok-spasli",
+   "title": "Застрявших в пещере Подарок спасли",
+   "link": "https://lenta.ru/news/2026/12/31/zastryavshih-v-peschere-podarok-spasli/",
+   "category": "Путешествия",
+   "date": "2026-12-31T13:43:16+00:00"
+  },
+  {
+   "id": "tretyak-nazval-glavnoe-sobytie-2026-goda-v-rossiyskom-sporte",
+   "title": "Третьяк назвал главное событие 2026 года в российском спорте",
+   "link": "https://lenta.ru/news/2026/12/31/tretyak-nazval-glavnoe-sobytie-2026-goda-v-rossiyskom-sporte/",
+   "category": "Спорт",
+   "date": "2026-12-31T13:20:08+00:00"
+  },
+  {
+   "id": "fssr-obzhalovala-nedopusk-ekipazhey-saney-dvoek",
+   "title": "ФССР обжаловала недопуск экипажей саней-двоек",
+   "link": "https://lenta.ru/news/2026/12/31/fssr-obzhalovala-nedopusk-ekipazhey-saney-dvoek/",
+   "category": "Спорт",
+   "date": "2026-12-31T13:10:56+00:00"
+  },
+  {
+   "id": "infantino-vyrazil-soboleznovaniya-v-svyazi-so-smertyu-vratarya-santosa",
+   "title": "Инфантино выразил соболезнования в связи со смертью вратаря «Сантоса»",
+   "link": "https://lenta.ru/news/2026/12/31/infantino-vyrazil-soboleznovaniya-v-svyazi-so-smertyu-vratarya-santosa/",
+   "category": "Спорт",
+   "date": "2026-12-31T13:07:39+00:00"
+  },
+  {
+   "id": "norvezhtsy-pobedili-v-rozhdestvenskoy-gonke-po-biatlonu",
+   "title": "Норвежцы победили в Рождественской гонке по биатлону",
+   "link": "https://lenta.ru/news/2026/12/31/norvezhtsy-pobedili-v-rozhdestvenskoy-gonke-po-biatlonu/",
+   "category": "Спорт",
+   "date": "2026-12-31T13:03:24+00:00"
+  },
+  {
+   "id": "zhena-pogibshego-v-more-brazilskogo-futbolista-podelilas-podrobnostyami-sluchivshegosya",
+   "title": "Жена погибшего в море бразильского футболиста поделилась подробностями случившегося",
+   "link": "https://lenta.ru/news/2026/12/31/zhena-pogibshego-v-more-brazilskogo-futbolista-podelilas-podrobnostyami-sluchivshegosya/",
+   "category": "Спорт",
+   "date": "2026-12-31T12:26:12+00:00"
+  },
+  {
+   "id": "nazvany-prichiny-nochnoy-boli-zubov",
+   "title": "Названы причины ночной зубной боли",
+   "link": "https://lenta.ru/news/2026/12/31/nazvany-prichiny-nochnoy-boli-zubov/",
+   "category": "Забота о себе",
+   "date": "2026-12-31T11:39:40+00:00"
+  },
+  {
+   "id": "smenivshiy-grazhdanstvo-rossiyskiy-figurist-otsenil-uhod-syna-plyuschenko-pod-flag-azerbaydzhana",
+   "title": "Сменивший гражданство российский фигурист оценил уход сына Плющенко под флаг Азербайджана",
+   "link": "https://lenta.ru/news/2026/12/31/smenivshiy-grazhdanstvo-rossiyskiy-figurist-otsenil-uhod-syna-plyuschenko-pod-flag-azerbaydzhana/",
+   "category": "Спорт",
+   "date": "2026-12-31T11:03:28+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-roste-svyazannyh-s-novogodnim-dosugom-moshennicheskih-shem",
+   "title": "Россиян предупредили о росте связанных с новогодним досугом мошеннических схем",
+   "link": "https://lenta.ru/news/2026/12/31/rossiyan-predupredili-o-roste-svyazannyh-s-novogodnim-dosugom-moshennicheskih-shem/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-31T10:00:41+00:00"
+  },
+  {
+   "id": "klub-nhl-otstranil-rossiyskogo-hokkeista",
+   "title": "Клуб НХЛ отстранил российского хоккеиста",
+   "link": "https://lenta.ru/news/2026/12/31/klub-nhl-otstranil-rossiyskogo-hokkeista/",
+   "category": "Спорт",
+   "date": "2026-12-31T09:20:00+00:00"
+  },
+  {
+   "id": "panarin-nabral-1000-e-ochko-v-nhl",
+   "title": "Панарин набрал 1000-е очко в НХЛ",
+   "link": "https://lenta.ru/news/2026/12/31/panarin-nabral-1000-e-ochko-v-nhl/",
+   "category": "Спорт",
+   "date": "2026-12-31T09:11:00+00:00"
+  },
+  {
+   "id": "raskryta-prichina-bolee-bystrogo-opyaneniya-ot-shampanskogo",
+   "title": "Раскрыта причина ускоренного опьянения от шампанского",
+   "link": "https://lenta.ru/news/2026/12/31/raskryta-prichina-bolee-bystrogo-opyaneniya-ot-shampanskogo/",
+   "category": "Забота о себе",
+   "date": "2026-12-31T08:51:10+00:00"
+  },
+  {
+   "id": "11-chelovek-zastryali-v-peschere-v-rossiyskom-regione",
+   "title": "11 человек застряли в пещере в российском регионе",
+   "link": "https://lenta.ru/news/2026/12/31/11-chelovek-zastryali-v-peschere-v-rossiyskom-regione/",
+   "category": "Путешествия",
+   "date": "2026-12-31T08:09:28+00:00"
+  },
+  {
+   "id": "goskorporatsiya-rosteh-izmenila-situatsiyu-na-mirovom-oruzheynom-rynke",
+   "title": "Госкорпорация «Ростех» изменила ситуацию на мировом оружейном рынке",
+   "link": "https://lenta.ru/news/2026/12/31/goskorporatsiya-rosteh-izmenila-situatsiyu-na-mirovom-oruzheynom-rynke/",
+   "category": "Наука и техника",
+   "date": "2026-12-31T07:55:16+00:00"
+  },
   {
    "id": "vrach-nazvala-dopustimuyu-normu-sladkogo-dlya-detey-v-prazdniki",
    "title": "Врач назвала допустимую норму сладкого для детей в праздники",
@@ -51,132 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/31/nazvany-luchshie-trenirovki-dlya-muzhchin-posle-50-let/",
    "category": "Спорт",
    "date": "2026-12-31T04:50:17+00:00"
-  },
-  {
-   "id": "rossiyanam-rasskazali-ob-opasnosti-pitya-shampanskogo-natoschak",
-   "title": "Россиянам рассказали об опасности питья шампанского натощак",
-   "link": "https://lenta.ru/news/2026/12/31/rossiyanam-rasskazali-ob-opasnosti-pitya-shampanskogo-natoschak/",
-   "category": "Наука и техника",
-   "date": "2026-12-31T04:46:00+00:00"
-  },
-  {
-   "id": "winter-autoadvice",
-   "title": "Автовладельцам дали зимний совет",
-   "link": "https://lenta.ru/news/2026/12/31/winter-autoadvice/",
-   "category": "Наука и техника",
-   "date": "2026-12-31T04:45:30+00:00"
-  },
-  {
-   "id": "narkolog-nazval-samye-opasnye-sochetaniya-alkogolya",
-   "title": "Нарколог назвал самые опасные сочетания алкоголя",
-   "link": "https://lenta.ru/news/2026/12/31/narkolog-nazval-samye-opasnye-sochetaniya-alkogolya/",
-   "category": "Забота о себе",
-   "date": "2026-12-31T04:30:46+00:00"
-  },
-  {
-   "id": "rossiyanam-napomnili-o-riske-narusheniy-serdechnogo-ritma-posle-zastoliy",
-   "title": "Россиянам напомнили о риске нарушений сердечного ритма после застолий",
-   "link": "https://lenta.ru/news/2026/12/31/rossiyanam-napomnili-o-riske-narusheniy-serdechnogo-ritma-posle-zastoliy/",
-   "category": "Наука и техника",
-   "date": "2026-12-31T04:04:00+00:00"
-  },
-  {
-   "id": "rossiyanam-nazvali-deystvennye-sposoby-izbavitsya-ot-pohmelya",
-   "title": "Россиянам назвали действенные способы избавиться от похмелья",
-   "link": "https://lenta.ru/news/2026/12/31/rossiyanam-nazvali-deystvennye-sposoby-izbavitsya-ot-pohmelya/",
-   "category": "Забота о себе",
-   "date": "2026-12-31T04:00:36+00:00"
-  },
-  {
-   "id": "windows-mystery",
-   "title": "Раскрыта старая тайна Windows",
-   "link": "https://lenta.ru/news/2026/12/31/windows-mystery/",
-   "category": "Наука и техника",
-   "date": "2026-12-31T03:30:46+00:00"
-  },
-  {
-   "id": "doshedshaya-iz-moskvy-do-vladivostoka-para-rasskazala-o-ssorah-v-puti",
-   "title": "Дошедшая из Москвы до Владивостока пара рассказала о ссорах в пути",
-   "link": "https://lenta.ru/news/2026/12/31/doshedshaya-iz-moskvy-do-vladivostoka-para-rasskazala-o-ssorah-v-puti/",
-   "category": "Путешествия",
-   "date": "2026-12-31T03:27:00+00:00"
-  },
-  {
-   "id": "zhenschiny-nazvali-istinnye-prichiny-postoyannyh-izmen-svoim-muzhyam",
-   "title": "Женщины назвали истинные причины постоянных измен своим мужьям",
-   "link": "https://lenta.ru/news/2026/12/31/zhenschiny-nazvali-istinnye-prichiny-postoyannyh-izmen-svoim-muzhyam/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-31T03:01:41+00:00"
-  },
-  {
-   "id": "analitik-wp-podelilsya-myslyami-trampa-o-tayvane",
-   "title": "Аналитик WP поделился мыслями Трампа о Тайване",
-   "link": "https://lenta.ru/news/2026/12/31/analitik-wp-podelilsya-myslyami-trampa-o-tayvane/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-31T01:51:00+00:00"
-  },
-  {
-   "id": "v-es-telekanaly-na-novyy-god-pokazhut-kontsert-s-prorossiyskim-dirizherom",
-   "title": "В ЕС телеканалы на Новый год покажут концерт с пророссийским дирижером",
-   "link": "https://lenta.ru/news/2026/12/31/v-es-telekanaly-na-novyy-god-pokazhut-kontsert-s-prorossiyskim-dirizherom/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-31T01:36:00+00:00"
-  },
-  {
-   "id": "sozdatel-gosrasstrela-perebralsya-v-bezopasnuyu-stranu",
-   "title": "Создатель «Госрасстрела» перебрался в «безопасную страну»",
-   "link": "https://lenta.ru/news/2026/12/30/sozdatel-gosrasstrela-perebralsya-v-bezopasnuyu-stranu/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-31T01:25:00+00:00"
-  },
-  {
-   "id": "v-rossii-priznali-prevraschenie-rogatok-v-ubiyts-bpla",
-   "title": "В России признали превращение «рогаток» в убийц БПЛА",
-   "link": "https://lenta.ru/news/2026/12/31/v-rossii-priznali-prevraschenie-rogatok-v-ubiyts-bpla/",
-   "category": "Наука и техника",
-   "date": "2026-12-31T01:16:40+00:00"
-  },
-  {
-   "id": "stalo-izvestno-o-planah-doshedshey-iz-moskvy-do-vladivostoka-pary",
-   "title": "Стало известно о планах дошедшей из Москвы до Владивостока пары",
-   "link": "https://lenta.ru/news/2026/12/31/stalo-izvestno-o-planah-doshedshey-iz-moskvy-do-vladivostoka-pary/",
-   "category": "Путешествия",
-   "date": "2026-12-31T01:06:00+00:00"
-  },
-  {
-   "id": "srazu-dva-samoleta-podali-signal-bedstviya-nad-evropoy",
-   "title": "Сразу два самолета подали сигнал бедствия над Европой",
-   "link": "https://lenta.ru/news/2026/12/31/srazu-dva-samoleta-podali-signal-bedstviya-nad-evropoy/",
-   "category": "Путешествия",
-   "date": "2026-12-31T00:41:00+00:00"
-  },
-  {
-   "id": "doshedshey-iz-moskvy-do-vladivostoka-pare-sdelali-dorogoy-podarok",
-   "title": "Дошедшей из Москвы до Владивостока паре сделали дорогой подарок",
-   "link": "https://lenta.ru/news/2026/12/31/doshedshey-iz-moskvy-do-vladivostoka-pare-sdelali-dorogoy-podarok/",
-   "category": "Путешествия",
-   "date": "2026-12-31T00:39:00+00:00"
-  },
-  {
-   "id": "laureata-vosmi-literaturnyh-premiy-zapodozrili-v-ispolzovanii-ii",
-   "title": "Лауреата восьми литературных премий заподозрили в использовании ИИ",
-   "link": "https://lenta.ru/news/2026/12/31/laureata-vosmi-literaturnyh-premiy-zapodozrili-v-ispolzovanii-ii/",
-   "category": "Культура",
-   "date": "2026-12-30T23:57:46+00:00"
-  },
-  {
-   "id": "raskryt-retsept-samogo-poleznogo-salata-na-novyy-god",
-   "title": "Раскрыт рецепт самого полезного салата на Новый год",
-   "link": "https://lenta.ru/news/2026/12/31/raskryt-retsept-samogo-poleznogo-salata-na-novyy-god/",
-   "category": "Наука и техника",
-   "date": "2026-12-30T23:22:00+00:00"
-  },
-  {
-   "id": "wired",
-   "title": "Назван способ сократить количество проводов дома",
-   "link": "https://lenta.ru/news/2026/12/31/wired/",
-   "category": "Наука и техника",
-   "date": "2026-12-30T23:01:39+00:00"
   }
  ]
 }
