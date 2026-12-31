@@ -1,8 +1,50 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-31T16:08:12.259490+00:00",
+ "updated": "2026-12-31T22:31:32.938781+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "rossiyanam-dali-sovety-po-pitaniyu-v-novogodnie-prazdniki",
+   "title": "Россиянам дали советы по питанию в новогодние праздники",
+   "link": "https://lenta.ru/news/2027/01/01/rossiyanam-dali-sovety-po-pitaniyu-v-novogodnie-prazdniki/",
+   "category": "Забота о себе",
+   "date": "2026-12-31T21:18:47+00:00"
+  },
+  {
+   "id": "umerla-stsenaristka-koshmara-pered-rozhdestvom-i-edvarda-ruki-nozhnitsy",
+   "title": "Умерла сценаристка «Кошмара перед Рождеством» и «Эдварда Руки-ножницы»",
+   "link": "https://lenta.ru/news/2026/12/31/umerla-stsenaristka-koshmara-pered-rozhdestvom-i-edvarda-ruki-nozhnitsy/",
+   "category": "Культура",
+   "date": "2026-12-31T21:12:00+00:00"
+  },
+  {
+   "id": "ovechkin-priblizilsya-k-snayperskomu-rekordu-nhl",
+   "title": "Овечкин приблизился к снайперскому рекорду НХЛ",
+   "link": "https://lenta.ru/news/2027/01/01/ovechkin-priblizilsya-k-snayperskomu-rekordu-nhl/",
+   "category": "Спорт",
+   "date": "2026-12-31T21:02:00+00:00"
+  },
+  {
+   "id": "long-mazik",
+   "title": "«В салатах он — не единственная проблема». Почему майонез демонизируют и можно ли есть его и быть здоровым? Отвечают врачи",
+   "link": "https://lenta.ru/news/2027/01/01/long-mazik/",
+   "category": "Забота о себе",
+   "date": "2026-12-31T21:01:48+00:00"
+  },
+  {
+   "id": "pered-matchem-nhl-v-nyu-yorke-vklyuchili-pesnyu-diskoteki-avarii",
+   "title": "Перед матчем НХЛ в Нью-Йорке включили песню «Дискотеки Аварии»",
+   "link": "https://lenta.ru/news/2026/12/31/pered-matchem-nhl-v-nyu-yorke-vklyuchili-pesnyu-diskoteki-avarii/",
+   "category": "Спорт",
+   "date": "2026-12-31T16:36:00+00:00"
+  },
+  {
+   "id": "kanadskiy-hokkeist-spartaka-nazval-samyy-slozhnyy-aspekt-zhizni-v-rossii",
+   "title": "Канадский хоккеист «Спартака» назвал самый сложный аспект жизни в России",
+   "link": "https://lenta.ru/news/2026/12/31/kanadskiy-hokkeist-spartaka-nazval-samyy-slozhnyy-aspekt-zhizni-v-rossii/",
+   "category": "Спорт",
+   "date": "2026-12-31T16:07:39+00:00"
+  },
   {
    "id": "desyatkov-pokinul-amur-i-vozglavit-admiral",
    "title": "Десятков покинул «Амур» и возглавит «Адмирал»",
@@ -135,48 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/31/vrach-nazvala-dopustimuyu-normu-sladkogo-dlya-detey-v-prazdniki/",
    "category": "Забота о себе",
    "date": "2026-12-31T07:02:49+00:00"
-  },
-  {
-   "id": "psihoterapevt-prizvala-rossiyan-ne-nachinat-novuyu-zhizn-s-1-yanvarya",
-   "title": "Психотерапевт призвала россиян не начинать новую жизнь с 1 января",
-   "link": "https://lenta.ru/news/2027/01/01/psihoterapevt-prizvala-rossiyan-ne-nachinat-novuyu-zhizn-s-1-yanvarya/",
-   "category": "Забота о себе",
-   "date": "2026-12-31T07:00:28+00:00"
-  },
-  {
-   "id": "rossiyanam-dali-sovet-po-trenirovkam-v-den-posle-zastolya",
-   "title": "Россиянам дали совет по тренировкам в день после застолья",
-   "link": "https://lenta.ru/news/2026/12/31/rossiyanam-dali-sovet-po-trenirovkam-v-den-posle-zastolya/",
-   "category": "Спорт",
-   "date": "2026-12-31T06:46:45+00:00"
-  },
-  {
-   "id": "v-turtsii-turisticheskiy-avtobus-upal-v-propast",
-   "title": "В Турции туристический автобус упал в пропасть",
-   "link": "https://lenta.ru/news/2026/12/31/v-turtsii-turisticheskiy-avtobus-upal-v-propast/",
-   "category": "Путешествия",
-   "date": "2026-12-31T05:55:27+00:00"
-  },
-  {
-   "id": "raskryta-neozhidannaya-opasnost-priema-obilnogo-novogodnego-uzhina",
-   "title": "Раскрыта неожиданная опасность обильного новогоднего ужина",
-   "link": "https://lenta.ru/news/2026/12/31/raskryta-neozhidannaya-opasnost-priema-obilnogo-novogodnego-uzhina/",
-   "category": "Наука и техника",
-   "date": "2026-12-31T05:32:00+00:00"
-  },
-  {
-   "id": "rossiyskiy-burlak-pod-vozdeystviem-ukrainskih-reb-proyavil-neozhidannuyu-sposobnost",
-   "title": "Российский «Бурлак» под воздействием украинских РЭБ проявил неожиданную способность",
-   "link": "https://lenta.ru/news/2026/12/31/rossiyskiy-burlak-pod-vozdeystviem-ukrainskih-reb-proyavil-neozhidannuyu-sposobnost/",
-   "category": "Наука и техника",
-   "date": "2026-12-31T05:11:00+00:00"
-  },
-  {
-   "id": "nazvany-luchshie-trenirovki-dlya-muzhchin-posle-50-let",
-   "title": "Названы лучшие тренировки для мужчин после 50 лет",
-   "link": "https://lenta.ru/news/2026/12/31/nazvany-luchshie-trenirovki-dlya-muzhchin-posle-50-let/",
-   "category": "Спорт",
-   "date": "2026-12-31T04:50:17+00:00"
   }
  ]
 }
