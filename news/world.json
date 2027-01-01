@@ -1,8 +1,43 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-31T22:31:32.938781+00:00",
+ "updated": "2027-01-01T03:37:36.417745+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "severnaya-koreya-zayavila-ob-uspeshnom-ispytanii-kompleksa-pvo-protiv-ballisticheskih-raket",
+   "title": "Северная Корея заявила об успешном испытании комплекса ПВО против баллистических ракет",
+   "link": "https://lenta.ru/news/2027/01/01/severnaya-koreya-zayavila-ob-uspeshnom-ispytanii-kompleksa-pvo-protiv-ballisticheskih-raket/",
+   "category": "Наука и техника",
+   "date": "2027-01-01T03:32:56+00:00"
+  },
+  {
+   "id": "vrach-nazvala-srok-bezopasnogo-hraneniya-novogodnih-salatov",
+   "title": "Врач назвала срок безопасного хранения новогодних салатов",
+   "link": "https://lenta.ru/news/2027/01/01/vrach-nazvala-srok-bezopasnogo-hraneniya-novogodnih-salatov/",
+   "category": "Забота о себе",
+   "date": "2027-01-01T02:04:00+00:00"
+  },
+  {
+   "id": "psiholog-nazvala-rossiyanam-osnovnuyu-prichinu-odinochestva",
+   "title": "Психолог назвала россиянам основную причину одиночества",
+   "link": "https://lenta.ru/news/2027/01/01/psiholog-nazvala-rossiyanam-osnovnuyu-prichinu-odinochestva/",
+   "category": "Забота о себе",
+   "date": "2027-01-01T00:30:00+00:00"
+  },
+  {
+   "id": "roskosmos-opublikoval-snimok-zemli-v-pervye-minuty-2027-goda",
+   "title": "«Роскосмос» опубликовал снимок Земли в первые минуты 2027 года",
+   "link": "https://lenta.ru/news/2027/01/01/roskosmos-opublikoval-snimok-zemli-v-pervye-minuty-2027-goda/",
+   "category": "Наука и техника",
+   "date": "2026-12-31T23:30:00+00:00"
+  },
+  {
+   "id": "bespoleznost-rassola-pri-pohmelie-ob-yasnila-vrach",
+   "title": "Бесполезность рассола при похмелье объяснила врач",
+   "link": "https://lenta.ru/news/2027/01/01/bespoleznost-rassola-pri-pohmelie-ob-yasnila-vrach/",
+   "category": "Забота о себе",
+   "date": "2026-12-31T23:22:52+00:00"
+  },
   {
    "id": "rossiyanam-dali-sovety-po-pitaniyu-v-novogodnie-prazdniki",
    "title": "Россиянам дали советы по питанию в новогодние праздники",
@@ -142,41 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/31/klub-nhl-otstranil-rossiyskogo-hokkeista/",
    "category": "Спорт",
    "date": "2026-12-31T09:20:00+00:00"
-  },
-  {
-   "id": "panarin-nabral-1000-e-ochko-v-nhl",
-   "title": "Панарин набрал 1000-е очко в НХЛ",
-   "link": "https://lenta.ru/news/2026/12/31/panarin-nabral-1000-e-ochko-v-nhl/",
-   "category": "Спорт",
-   "date": "2026-12-31T09:11:00+00:00"
-  },
-  {
-   "id": "raskryta-prichina-bolee-bystrogo-opyaneniya-ot-shampanskogo",
-   "title": "Раскрыта причина ускоренного опьянения от шампанского",
-   "link": "https://lenta.ru/news/2026/12/31/raskryta-prichina-bolee-bystrogo-opyaneniya-ot-shampanskogo/",
-   "category": "Забота о себе",
-   "date": "2026-12-31T08:51:10+00:00"
-  },
-  {
-   "id": "11-chelovek-zastryali-v-peschere-v-rossiyskom-regione",
-   "title": "11 человек застряли в пещере в российском регионе",
-   "link": "https://lenta.ru/news/2026/12/31/11-chelovek-zastryali-v-peschere-v-rossiyskom-regione/",
-   "category": "Путешествия",
-   "date": "2026-12-31T08:09:28+00:00"
-  },
-  {
-   "id": "goskorporatsiya-rosteh-izmenila-situatsiyu-na-mirovom-oruzheynom-rynke",
-   "title": "Госкорпорация «Ростех» изменила ситуацию на мировом оружейном рынке",
-   "link": "https://lenta.ru/news/2026/12/31/goskorporatsiya-rosteh-izmenila-situatsiyu-na-mirovom-oruzheynom-rynke/",
-   "category": "Наука и техника",
-   "date": "2026-12-31T07:55:16+00:00"
-  },
-  {
-   "id": "vrach-nazvala-dopustimuyu-normu-sladkogo-dlya-detey-v-prazdniki",
-   "title": "Врач назвала допустимую норму сладкого для детей в праздники",
-   "link": "https://lenta.ru/news/2026/12/31/vrach-nazvala-dopustimuyu-normu-sladkogo-dlya-detey-v-prazdniki/",
-   "category": "Забота о себе",
-   "date": "2026-12-31T07:02:49+00:00"
   }
  ]
 }
