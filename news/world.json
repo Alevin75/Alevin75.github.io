@@ -1,8 +1,64 @@
 {
  "source": "Lenta.ru",
- "updated": "2027-01-02T01:52:08.377025+00:00",
+ "updated": "2027-01-02T08:54:40.575048+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "profsoyuz-igrokov-nhl-vstupilsya-za-otstranennogo-kucherova",
+   "title": "Профсоюз игроков НХЛ вступился за отстраненного Кучерова",
+   "link": "https://lenta.ru/news/2027/01/02/profsoyuz-igrokov-nhl-vstupilsya-za-otstranennogo-kucherova/",
+   "category": "Спорт",
+   "date": "2027-01-02T08:23:13+00:00"
+  },
+  {
+   "id": "filadelfiya-obygrala-san-hose-v-matche-nhl",
+   "title": "Филадельфия обыграла Сан-Хосе в матче НХЛ",
+   "link": "https://lenta.ru/news/2027/01/02/filadelfiya-obygrala-san-hose-v-matche-nhl/",
+   "category": "Спорт",
+   "date": "2027-01-02T08:02:26+00:00"
+  },
+  {
+   "id": "sotni-rossiyan-zastryali-v-dubae-iz-za-raketnyh-atak-irana",
+   "title": "Сотни россиян застряли в Дубае из-за ракетных атак Ирана",
+   "link": "https://lenta.ru/news/2027/01/02/sotni-rossiyan-zastryali-v-dubae-iz-za-raketnyh-atak-irana/",
+   "category": "Путешествия",
+   "date": "2027-01-02T08:00:07+00:00"
+  },
+  {
+   "id": "makdevid-vozglavil-gonku-bombardirov-nhl",
+   "title": "Макдэвид возглавил гонку бомбардиров НХЛ",
+   "link": "https://lenta.ru/news/2027/01/02/makdevid-vozglavil-gonku-bombardirov-nhl/",
+   "category": "Спорт",
+   "date": "2027-01-02T07:52:04+00:00"
+  },
+  {
+   "id": "brazilskiy-futbolist-umer-v-25-let-posle-poluchennoy-na-trenirovke-travmy",
+   "title": "Бразильский футболист умер в 25 лет после полученной на тренировке травмы",
+   "link": "https://lenta.ru/news/2027/01/02/brazilskiy-futbolist-umer-v-25-let-posle-poluchennoy-na-trenirovke-travmy/",
+   "category": "Спорт",
+   "date": "2027-01-02T07:26:00+00:00"
+  },
+  {
+   "id": "narkolog-predupredil-o-tonkoy-grani-mezhdu-prazdnichnym-upotrebleniem-alkogolya-i-zapoem",
+   "title": "Нарколог предупредил о тонкой грани между праздничным употреблением алкоголя и запоем",
+   "link": "https://lenta.ru/news/2027/01/02/narkolog-predupredil-o-tonkoy-grani-mezhdu-prazdnichnym-upotrebleniem-alkogolya-i-zapoem/",
+   "category": "Забота о себе",
+   "date": "2027-01-02T07:01:03+00:00"
+  },
+  {
+   "id": "nevrolog-nazvala-neochevidnye-priznaki-serieznyh-problem-s-mozgom",
+   "title": "Невролог назвала неочевидные признаки серьезных проблем с мозгом",
+   "link": "https://lenta.ru/news/2027/01/02/nevrolog-nazvala-neochevidnye-priznaki-serieznyh-problem-s-mozgom/",
+   "category": "Забота о себе",
+   "date": "2027-01-02T05:00:35+00:00"
+  },
+  {
+   "id": "rossiyanam-dali-sovet-po-ispolzovaniyu-avto-zimoy",
+   "title": "Россиянам дали совет по использованию авто зимой",
+   "link": "https://lenta.ru/news/2027/01/02/rossiyanam-dali-sovet-po-ispolzovaniyu-avto-zimoy/",
+   "category": "Авто",
+   "date": "2027-01-02T04:00:51+00:00"
+  },
   {
    "id": "grok-napomnil-o-prestupleniyah-banderovtsev",
    "title": "Grok напомнил о преступлениях бандеровцев",
@@ -121,62 +177,6 @@
    "link": "https://lenta.ru/news/2027/01/01/byvshiy-futbolist-spartaka-nazval-raznitsu-v-prazdnovanii-novogo-goda-v-rossii-i-ssha/",
    "category": "Спорт",
    "date": "2027-01-01T11:03:20+00:00"
-  },
-  {
-   "id": "dve-rossiyanki-sestry-vyshli-v-chetvertfinal-sprinta-na-tur-de-ski",
-   "title": "Две россиянки-сестры вышли в четвертьфинал спринта на «Тур де Ски»",
-   "link": "https://lenta.ru/news/2027/01/01/dve-rossiyanki-sestry-vyshli-v-chetvertfinal-sprinta-na-tur-de-ski/",
-   "category": "Спорт",
-   "date": "2027-01-01T10:06:00+00:00"
-  },
-  {
-   "id": "rossiyanam-posovetovali-ne-doedat-novogodnie-salaty",
-   "title": "Россиянам посоветовали не доедать новогодние салаты",
-   "link": "https://lenta.ru/news/2027/01/01/rossiyanam-posovetovali-ne-doedat-novogodnie-salaty/",
-   "category": "Забота о себе",
-   "date": "2027-01-01T10:04:00+00:00"
-  },
-  {
-   "id": "mishin-rasskazal-za-chto-blagodaren-uhodyaschemu-godu",
-   "title": "Мишин рассказал, за что благодарен уходящему году",
-   "link": "https://lenta.ru/news/2027/01/01/mishin-rasskazal-za-chto-blagodaren-uhodyaschemu-godu/",
-   "category": "Спорт",
-   "date": "2027-01-01T09:53:22+00:00"
-  },
-  {
-   "id": "opredelilis-vse-pary-1-4-finala-molodezhnogo-chempionata-mira-po-hokkeyu",
-   "title": "Определились все пары 1/4 финала молодежного чемпионата мира по хоккею",
-   "link": "https://lenta.ru/news/2027/01/01/opredelilis-vse-pary-1-4-finala-molodezhnogo-chempionata-mira-po-hokkeyu/",
-   "category": "Спорт",
-   "date": "2027-01-01T09:49:03+00:00"
-  },
-  {
-   "id": "tampa-proigrala-pervyy-match-posle-otstraneniya-kucherova",
-   "title": "«Тампа» проиграла первый матч после отстранения Кучерова",
-   "link": "https://lenta.ru/news/2027/01/01/tampa-proigrala-pervyy-match-posle-otstraneniya-kucherova/",
-   "category": "Спорт",
-   "date": "2027-01-01T09:13:28+00:00"
-  },
-  {
-   "id": "chelovekopodobnye-roboty-maska-sygrali-v-futbol-i-edva-ne-ugodili-v-skandal",
-   "title": "Человекоподобные роботы Маска сыграли в футбол и едва не угодили в скандал",
-   "link": "https://lenta.ru/news/2027/01/01/chelovekopodobnye-roboty-maska-sygrali-v-futbol-i-edva-ne-ugodili-v-skandal/",
-   "category": "Наука и техника",
-   "date": "2027-01-01T08:43:22+00:00"
-  },
-  {
-   "id": "niderlandy-otkazalis-otmenyat-translyatsiyu-kontserta-s-rossiyskim-dirizherom",
-   "title": "Нидерланды отказались отменять трансляцию концерта с российским дирижером",
-   "link": "https://lenta.ru/news/2027/01/01/niderlandy-otkazalis-otmenyat-translyatsiyu-kontserta-s-rossiyskim-dirizherom/",
-   "category": "Культура",
-   "date": "2027-01-01T08:20:43+00:00"
-  },
-  {
-   "id": "rossiyan-predupredili-ob-opasnyh-preparatah-pri-pohmelie",
-   "title": "Россиян предупредили об опасных препаратах при похмелье",
-   "link": "https://lenta.ru/news/2027/01/01/rossiyan-predupredili-ob-opasnyh-preparatah-pri-pohmelie/",
-   "category": "Забота о себе",
-   "date": "2027-01-01T08:12:52+00:00"
   }
  ]
 }
